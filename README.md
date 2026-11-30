@@ -22,7 +22,7 @@ Les quatre longs PDF du cabinet sont conservés en fragments binaires sans recom
 
 [Inventaire du Tour 02](Nomenclature-T02.md) · [Registre de suivi et pistes du Tour 03](registre-tour-03.csv)
 
-L’intégrité de tout le lot se vérifie après extraction avec `sha256sum -c SHA256SUMS`.
+Après extraction ou clonage, exécuter `sha256sum -c SHA256SUMS` depuis la racine (sur macOS, `shasum -a 256 -c SHA256SUMS`). Le relevé couvre chaque autre fichier suivi, y compris les notices, les registres et les fragments. Pour transmettre le même état du fonds, joindre l’identifiant du commit Git à la copie.
 
 ## Versements du Tour 03
 
