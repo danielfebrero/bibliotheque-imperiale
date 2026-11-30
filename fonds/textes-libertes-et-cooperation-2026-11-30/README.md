@@ -8,6 +8,7 @@ Versement du 30 novembre 2026.
 | L02 | Charte des Nations Unies et Statut de la Cour internationale de Justice | [PDF · 54 vues](charte-nations-unies.pdf) | [Copie certifiée conforme, Nations Unies](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
 | L03 | Déclaration universelle des droits de l’homme | [PDF · 8 vues](declaration-universelle-1948-fr.pdf) | [Texte français, Haut-Commissariat aux droits de l’homme](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
 | L04 | Principes de Nuremberg · rapport de la Commission du droit international | [PDF · 30 vues](rapport-a-1316-1950-principes-nuremberg-fr.pdf) | [Rapport A/1316, Bibliothèque numérique de l’ONU](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
+| L05 | Traité sur l’espace extra-atmosphérique | [PDF · 64 vues](traite-espace-1967-unts-610.pdf) | [Recueil des traités, fichier anglais](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
 
 ## L01 · Kant · Principes métaphysiques du droit et Projet de paix perpétuelle
 
@@ -38,6 +39,14 @@ A/1316 · Documents officiels de l’Assemblée générale, 5e session, suppl. n
 Document officiel A/1316. Crédit aux Nations Unies et à la Commission du droit international.
 
 [Présentation des principes dans la publication de 2005](https://legal.un.org/ilc/texts/instruments/english/draft_articles/7_1_1950.pdf)
+
+## L05 · Traité sur l’espace extra-atmosphérique
+
+RTNU, vol. 610, nº 8843. Le fichier du Recueil en 64 vues, identique à l’exemplaire remis. Le fichier réunit le texte anglais et les pages de signatures de cette livraison. Poppler signale une anomalie d’index PDF également présente dans le fichier du dépositaire.
+
+Texte officiel du traité. Crédit au Recueil des traités des Nations Unies pour la reproduction historique.
+
+[Notice du traité et textes authentiques, Nations Unies](https://treaties.un.org/Pages/showDetails.aspx?clang=_fr&objid=0800000280128cbd)
 
 ## Intégrité
 
