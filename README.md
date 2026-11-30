@@ -23,3 +23,7 @@ Les quatre longs PDF du cabinet sont conservés en fragments binaires sans recom
 [Inventaire du Tour 02](Nomenclature-T02.md) · [Registre de suivi et pistes du Tour 03](registre-tour-03.csv)
 
 L’intégrité de tout le lot se vérifie après extraction avec `sha256sum -c SHA256SUMS`.
+
+## Sauvetage numérique du 30 novembre 2026
+
+[Registre des vingt références](fonds/sauvetage-numerique-2026-11-30/README.md) · [Empreintes du versement](fonds/sauvetage-numerique-2026-11-30/SHA256SUMS). Le dossier contient les copies versées, leurs provenances et les conditions d’accès aux pièces repérées.
