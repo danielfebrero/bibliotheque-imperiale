@@ -20,4 +20,6 @@ Les quatre longs PDF du cabinet sont conservés en fragments binaires sans recom
 - [G03 · Research Opportunities in Space Motion Sickness, rapport de 1983](fonds/G03-mal-espace/README.md)
 - [K01 · Au clair de la lune, phonautogramme du 9 avril 1860](fonds/K01-scott-martinville/README.md)
 
+[Inventaire du Tour 02](Nomenclature-T02.md) · [Registre de suivi et pistes du Tour 03](registre-tour-03.csv)
+
 L’intégrité de tout le lot se vérifie après extraction avec `sha256sum -c SHA256SUMS`.

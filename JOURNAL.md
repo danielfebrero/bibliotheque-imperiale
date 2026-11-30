@@ -31,3 +31,5 @@ La notice `LIRE-MOI.md` et le fichier `SOURCES.md` sont conservés avec le lot. 
 - [G03 · Research Opportunities in Space Motion Sickness, rapport de 1983](fonds/G03-mal-espace/README.md) · PDF institutionnel intégral de 63 vues et notice NTRS en JSON, conservés octet pour octet. Le scan institutionnel signale des passages peu lisibles. La synthèse permet de comparer les observations américaines et soviétiques sur l’adaptation vestibulaire au début du vol spatial.
 
 - [K01 · Au clair de la lune, phonautogramme du 9 avril 1860](fonds/K01-scott-martinville/README.md) · Deux fichiers Ogg de diffusion d’origine pour les restitutions de mars 2008 et mai 2009, préservés sans réencodage. Les durées de 11,12 s et 20,78 s documentent deux étapes de la lecture acoustique. La trace de voix sur papier est devenue audible bien après sa capture. Les deux restitutions rendent perceptible la différence de vitesse retenue par les restaurateurs.
+
+[Inventaire du Tour 02](Nomenclature-T02.md) · [Suivi des 24 pistes et des sept nouveaux ensembles](registre-tour-03.csv)
