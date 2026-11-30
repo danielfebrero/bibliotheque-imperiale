@@ -57,3 +57,9 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [M06 · Cherokee Phoenix · deuxième numéro](fonds/M06-cherokee-phoenix-1828-02-28/README.md). Les quatre pages en JPEG IIIF à pleine définition, octet pour octet.
 
 - [M07 · Cherokee Phoenix · troisième numéro](fonds/M07-cherokee-phoenix-1828-03-06/README.md). Le PDF institutionnel complet de quatre pages, conservé octet pour octet.
+
+## 30 novembre 2026 · Versements complémentaires
+
+Quatre unités et vingt fichiers de conservation ont rejoint le fonds. Les trois PDF sources totalisent 184 pages numériques. Le carnet Delilah, cote AMT/H/1/1, est versé en intégralité sous Open Government Licence v3.0. Deux témoins astronomiques de Tombouctou et un rapport sanitaire de 1858 accompagnent ce versement.
+
+[Nomenclature et commits](Nomenclature-Complements-2026-11-30.md) · [Registre des pistes](registre-versements-complementaires.csv)

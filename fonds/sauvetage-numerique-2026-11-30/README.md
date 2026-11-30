@@ -15,7 +15,7 @@ Le **19 septembre 2027** est l’échéance annoncée pour les dossiers d’inde
 | [Huit vidéos de terrain en kusunda, Népal](03-kusunda/README.md) | Métadonnées et trois lexiques conservés | Le dépôt des vidéos est à accès restreint. [Trois PDF du dépôt lexical ouvert](03-kusunda/README-lexiques.md) sont conservés à l’octet près. |
 | [Manuscrits de la bibliothèque Mamma Haïdara, Tombouctou](04-tombouctou/README.md) | Fac-similé déjà au fonds | Catalogue HMML et notice du manuscrit consultés. WDL 9658 est déjà dans le dépôt. |
 | [Correspondance de recherche d’Alexandre Grothendieck](05-grothendieck/README.md) | Inventaire et relais Web | Liasse 134-2 et description du fonds consultées. Correspondance non diffusée communicable sur demande. |
-| [Carnet Delilah de Turing et Bayley](06-turing-bayley/README.md) | Notice et cote exacte | Inventaire et annonce d’acquisition consultés. Cote du carnet AMT/H/1/1. |
+| [Carnet Delilah de Turing et Bayley](06-turing-bayley/README.md) | [Carnet intégral versé](../H03-turing-delilah/README.md) | Cote AMT/H/1/1. PDF de 47 pages sous Open Government Licence v3.0. |
 | [Tirage annoté de la Photo 51, recto et verso](07-photo-51/README.md) | Notice et TIFF source repérés | Annotations transcrites par le dépositaire consultées. Tirage sous droit d’auteur. |
 | [Brouillons de Vera Rubin sur la rotation des galaxies](08-vera-rubin/README.md) | Inventaire et cote | Inventaire consulté. Brouillons inédits à la Bibliothèque du Congrès. |
 | [Données du Continuous Plankton Recorder Survey](09-plancton/README.md) | Trois jeux de données archivés | Deux ZIP Darwin Core intacts et un CSV restituable par décompression. |

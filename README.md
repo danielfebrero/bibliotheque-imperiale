@@ -60,3 +60,5 @@ Cinq unités et dix copies de conservation ont rejoint le fonds. Le numéro inau
 - [F06 · Tombouctou · Kashf al-Ghummah fi Nafa al-Ummah](fonds/F06-tombouctou-kashf-al-ghummah/README.md)
 - [H03 · Alan Turing et Donald Bayley · carnet Delilah](fonds/H03-turing-delilah/README.md)
 - [G06 · Guerre de Crimée · rapport sanitaire signé « Non-Commissioner »](fonds/G06-rapport-sanitaire-1858/README.md)
+
+[Nomenclature des versements complémentaires](Nomenclature-Complements-2026-11-30.md) · [Pistes à poursuivre](registre-versements-complementaires.csv)
