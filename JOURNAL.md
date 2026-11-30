@@ -75,3 +75,7 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [L05 · Traité sur l’espace extra-atmosphérique](fonds/textes-libertes-et-cooperation-2026-11-30/traite-espace-1967-unts-610.pdf). Le fichier du Recueil en 64 vues, identique à l’exemplaire remis.
 
 - [L06 · Résolution 2625 (XXV) · relations amicales et coopération entre les États](fonds/textes-libertes-et-cooperation-2026-11-30/resolution-ag-2625-1970-records.pdf). Extrait anglais de quatre pages des Documents officiels, conservé octet pour octet.
+
+## Tour 06 · 30 novembre 2026
+
+- [D06 · Herculanum · le texte conservé du papyrus PHerc. 1667](fonds/D06-herculanum-pherc-1667/README.md). Panorama officiel de 12 000 × 924 pixels, copié à l’octet près. La notice délimite la portion du rouleau qui a survécu et renvoie à la transcription révisée.
