@@ -33,3 +33,9 @@ La notice `LIRE-MOI.md` et le fichier `SOURCES.md` sont conservés avec le lot. 
 - [K01 · Au clair de la lune, phonautogramme du 9 avril 1860](fonds/K01-scott-martinville/README.md) · Deux fichiers Ogg de diffusion d’origine pour les restitutions de mars 2008 et mai 2009, préservés sans réencodage. Les durées de 11,12 s et 20,78 s documentent deux étapes de la lecture acoustique. La trace de voix sur papier est devenue audible bien après sa capture. Les deux restitutions rendent perceptible la différence de vitesse retenue par les restaurateurs.
 
 [Inventaire du Tour 02](Nomenclature-T02.md) · [Suivi des 24 pistes et des sept nouveaux ensembles](registre-tour-03.csv)
+
+## Tour 03 · 30 novembre 2026
+
+Huit feuilles de Te Tiriti o Waitangi complètent le témoin A02. Le tour ajoute la carte d’Oztoticpac, le télégramme Secto 10009 sur Berlin et deux détails du *Stomachion*. Les fichiers de diffusion sont conservés avec leur provenance et leurs droits. Les deux grands JPEG de Te Tiriti sont répartis en fragments contrôlés à la reconstitution.
+
+Trois lexiques kusunda rejoignent le fonds de sauvetage numérique. Les listes PDF complètent la notice des huit vidéos de terrain et le repérage des deux jeux audio. [Nomenclature du Tour 03](Nomenclature-T03.md) · [Lexiques et empreintes](fonds/sauvetage-numerique-2026-11-30/03-kusunda/README-lexiques.md).

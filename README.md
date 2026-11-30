@@ -2,7 +2,7 @@
 
 Fonds documentaire de Dani · état au 30 novembre 2026.
 
-Le catalogue compte 27 unités · 20 au Tour 01, 6 au Tour 02 et J01, un cabinet de 12 pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
+Le catalogue principal compte 31 unités · 20 au Tour 01, 6 au Tour 02, 4 au Tour 03 et J01, un cabinet de 12 pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -23,6 +23,15 @@ Les quatre longs PDF du cabinet sont conservés en fragments binaires sans recom
 [Inventaire du Tour 02](Nomenclature-T02.md) · [Registre de suivi et pistes du Tour 03](registre-tour-03.csv)
 
 L’intégrité de tout le lot se vérifie après extraction avec `sha256sum -c SHA256SUMS`.
+
+## Versements du Tour 03
+
+- [Te Tiriti o Waitangi · huit feuilles](fonds/A03-waitangi/README.md)
+- [Carte judiciaire d’Oztoticpac](fonds/M03-oztoticpac/README.md)
+- [Démarche alliée sur la circulation à Berlin](fonds/B04-berlin-demarche/README.md)
+- [Stomachion · vues avant et après traitement](fonds/F02-stomachion/README.md)
+
+[Nomenclature du Tour 03](Nomenclature-T03.md) · [Registre et pistes de recherche](registre-tour-03.csv).
 
 ## Sauvetage numérique du 30 novembre 2026
 

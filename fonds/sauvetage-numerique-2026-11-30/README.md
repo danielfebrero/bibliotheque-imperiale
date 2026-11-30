@@ -2,7 +2,7 @@
 
 Versement du 30 novembre 2026 · Bibliothèque impériale.
 
-**27 fichiers de conservation**, pour 146 322 440 octets, avec un [registre CSV](registre.csv) et des [empreintes SHA-256](SHA256SUMS). Les grands fichiers sont répartis en fragments réassemblables à l’identique.
+**30 fichiers de conservation**  pour 148 072 875 octets, avec un [registre CSV](registre.csv) et des [empreintes SHA-256](SHA256SUMS). Les grands fichiers sont répartis en fragments réassemblables à l’identique.
 
 Le **19 septembre 2027** est l’échéance annoncée pour les dossiers d’indemnisation des pensionnats autochtones au Canada. Chaque survivant peut demander son dossier et choisir sa conservation. [Consignes du CNVR](https://nctr.ca/archives-et-collections/documents-du-pei-ou-du-marc/?lang=fr)
 
@@ -12,7 +12,7 @@ Le **19 septembre 2027** est l’échéance annoncée pour les dossiers d’inde
 |---|---|---|
 | [Dossiers d’indemnisation des pensionnats autochtones, Canada](01-pensionnats-canada/README.md) | Arrêt public archivé | Arrêt Fontaine consulté. Dossiers individuels confidentiels, préservation possible à l’initiative des survivants. |
 | [Papyrus d’Herculanum PHerc. 172](02-pherc-172/README.md) | 55 images archivées | Deux rendus et les 53 JPEG de détection d’encre répertoriés. Volumes tomographiques référencés. |
-| [Huit vidéos de terrain en kusunda, Népal](03-kusunda/README.md) | Métadonnées conservées | Notice et conditions d’accès lues. Les vidéos sont sur accès restreint. |
+| [Huit vidéos de terrain en kusunda, Népal](03-kusunda/README.md) | Métadonnées et trois lexiques conservés | Le dépôt des vidéos est à accès restreint. [Trois PDF du dépôt lexical ouvert](03-kusunda/README-lexiques.md) sont conservés à l’octet près. |
 | [Manuscrits de la bibliothèque Mamma Haïdara, Tombouctou](04-tombouctou/README.md) | Fac-similé déjà au fonds | Catalogue HMML et notice du manuscrit consultés. WDL 9658 est déjà dans le dépôt. |
 | [Correspondance de recherche d’Alexandre Grothendieck](05-grothendieck/README.md) | Inventaire et relais Web | Liasse 134-2 et description du fonds consultées. Correspondance non diffusée communicable sur demande. |
 | [Carnet Delilah de Turing et Bayley](06-turing-bayley/README.md) | Notice et cote exacte | Inventaire et annonce d’acquisition consultés. Cote du carnet AMT/H/1/1. |
