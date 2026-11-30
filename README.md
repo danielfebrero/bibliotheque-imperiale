@@ -2,7 +2,7 @@
 
 Fonds documentaire de Dani · état au 30 novembre 2026.
 
-Le catalogue principal compte 43 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
+Le catalogue principal compte 44 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -58,3 +58,4 @@ Cinq unités et dix copies de conservation ont rejoint le fonds. Le numéro inau
 
 - [F05 · Tombouctou · le calcul dans la science astronomique](fonds/F05-tombouctou-calcul-astronomique/README.md)
 - [F06 · Tombouctou · Kashf al-Ghummah fi Nafa al-Ummah](fonds/F06-tombouctou-kashf-al-ghummah/README.md)
+- [H03 · Alan Turing et Donald Bayley · carnet Delilah](fonds/H03-turing-delilah/README.md)
