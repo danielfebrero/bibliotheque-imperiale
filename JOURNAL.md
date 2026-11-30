@@ -51,3 +51,15 @@ Cinq autres unités et dix fichiers de conservation (32 160 536 octets). Les
 Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les reproductions NARA de la feuille Zimmermann et les fichiers EpiDoc sont identifiés par version. [Nomenclature, copies déposées et commits](Nomenclature-T04.md) · [Pistes issues de la collecte](registre-tour-04.csv)
 
 [Inventaire du Tour 04](Nomenclature-T04.md).
+
+## Tour 05 · 30 novembre 2026
+
+- [M06 · Cherokee Phoenix, édition du 6 mars 1828](fonds/M06-cherokee-phoenix-1828-03-06/README.md). Quatre JPEG IIIF pleine définition du lot `batch_gua_cph_ver02` ; le site de consultation de Georgia Historic Newspapers est protégé par Turnstile, le serveur IIIF répond directement. Deux lots de mêmes dimensions coexistent, la version la plus récente est déposée.
+- [D05 · Logia d'Oxyrhynque, P.Oxy. I 1](fonds/D05-logia-oxyrhynque/README.md). Édition DCLP en vigueur (TM 62838) et état historique du corpus. Le répertoire `DDB_EpiDoc_XML` du dépôt idp.data est réduit au seul `p.koeln` depuis la migration ; la suite des séries Oxyrhynque est une piste de première priorité.
+- [C05 · Première réunion d'ExComm, 16 octobre 1962](fonds/C05-excomm-16-10-1962/README.md). Division TEI complète FRUS d18 du volume XI, transcription des enregistrements du Bureau ovale, copie de lecture comprise.
+- [G05 · Nightingale, diagramme de 1859](fonds/G05-nightingale-1859/README.md). Reproduction NLM du second état imprimé. Le fac-similé intégral de l'édition de 1859 (Wellcome fecwftff) reste à réunir.
+- [H03 · RFC 1, Host Software](fonds/H03-rfc1/README.md). Fichier de référence de l'RFC Editor, 7 avril 1969.
+- [I02 · Vostok, 420 000 ans](fonds/I02-vostok/README.md). Deutérium, CO₂, méthane et notices NOAA, version Petit et al. 1999.
+- [F04 · Manuscrit de Voynich](fonds/F04-voynich/README.md). Les 213 vues IIIF pleine définition de la Beinecke, reliure comprise, 560 960 374 octets, et le manifeste IIIF.
+
+Sept unités, toutes dans le domaine public ou sous licence ouverte. La collecte a rencontré des protections automatiques sur loc.gov, chroniclingamerica.loc.gov et gahistoricnewspapers.galileo.usg.edu ; les voies de contournement utilisées et les ensembles repérés sans être versés figurent dans le registre. [Nomenclature du Tour 05](Nomenclature-T05.md) · [Pistes issues de la collecte](registre-tour-05.csv).
