@@ -1,0 +1,2956 @@
+{
+    "@context": "http://iiif.io/api/presentation/2/context.json",
+    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/manifest.json",
+    "@type": "sc:Manifest",
+    "label": "Codex Dresdensis - Mscr.Dresd.R.310",
+    "metadata": [
+        {
+            "label": "Titel",
+            "value": "Codex Dresdensis - Mscr.Dresd.R.310"
+        },
+        {
+            "label": "Untertitel",
+            "value": "Mayahandschrift in der SLUB Dresden"
+        },
+        {
+            "label": "Eigent\u00fcmer",
+            "value": "SLUB Dresden"
+        },
+        {
+            "label": "Erscheinungsort",
+            "value": "[S.l.]"
+        },
+        {
+            "label": "Erscheinungsdatum",
+            "value": "1521"
+        },
+        {
+            "label": "Umfang",
+            "value": "39 Bl.: Ill.; Gesamtl\u00e4nge 356 cm (zweigeteilt 182 cm bzw. 174 cm), urspr\u00fcngl. als Leporello gefaltet"
+        },
+        {
+            "label": "Signatur",
+            "value": "Mscr.Dresd.R.310"
+        },
+        {
+            "label": "Sprache",
+            "value": "Maya-Sprachen"
+        },
+        {
+            "label": "Rechteinformationen",
+            "value": "<a target=\"_blank\" href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public Domain Mark 1.0</a><br />"
+        },
+        {
+            "label": "URN",
+            "value": "<a target=\"_blank\" href=\"https://nbn-resolving.org/process-urn-form?verb=FULL&identifier=urn:nbn:de:bsz:14-db-id2807428273\">urn:nbn:de:bsz:14-db-id2807428273</a>"
+        },
+        {
+            "label": "PURL",
+            "value": "<a target=\"_blank\" href=\"http://digital.slub-dresden.de/id280742827\">http://digital.slub-dresden.de/id280742827</a>"
+        },
+        {
+            "label": "OAI-Identifier",
+            "value": "<a target=\"_blank\" href=\"https://digital.slub-dresden.de/oai/?verb=GetRecord&metadataPrefix=mets&identifier=oai:de:slub-dresden:db:id-280742827\">oai:de:slub-dresden:db:id-280742827</a>"
+        },
+        {
+            "label": "Sammlungen",
+            "value": "Virtuelle Schatzkammer<br />Saxonica<br />Handschriften<br />"
+        },
+        {
+            "label": "Bemerkung",
+            "value": "Paginierung nach F\u00f6rstemann (1892). - Sprache: yukatekisch.<br />"
+        },
+        {
+            "label": "Strukturtyp",
+            "value": "Handschrift"
+        }
+    ],
+    "attribution": "<a href=\"https://www.slub-dresden.de/\" target=\"_blank\"><img src=\"https://digital.slub-dresden.de/fileadmin/images/dfgviewer_logo_slub.gif\" /></a><br />S\u00e4chsische Landesbibliothek - Staats- und Universit\u00e4tsbibliothek Dresden<br /><a href=\"http://www.slub-dresden.de/\" target=\"_blank\"><img src=\"http://digital.slub-dresden.de/fileadmin/images/dfgviewer_logo_slub.gif\" /></a><br />S\u00e4chsische Landesbibliothek - Staats- und Universit\u00e4tsbibliothek Dresden<br /><br /><i>Rechteinformationen:</i><br /><a target=\"_blank\" href=\"https://creativecommons.org/publicdomain/mark/1.0/\">Public Domain Mark 1.0</a><br />",
+    "sequences": [
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/sequence/2",
+            "@type": "sc:Sequence",
+            "canvases": [
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0001",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 1",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000001.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0001",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000001.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000001.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0002",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 2",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000002.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0002",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000002.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000002.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0003",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 3",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000003.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0003",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000003.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000003.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0004",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 4",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000004.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0004",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000004.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000004.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0005",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 5",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000005.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0005",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000005.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000005.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0006",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 6",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000006.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0006",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000006.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000006.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0007",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 7",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000007.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0007",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000007.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000007.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0008",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 8",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000008.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0008",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000008.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000008.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0009",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 9",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000009.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0009",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000009.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000009.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0010",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 10",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000010.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0010",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000010.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000010.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0011",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 11",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000011.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0011",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000011.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000011.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0012",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 12",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000012.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0012",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000012.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000012.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0013",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 13",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000013.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0013",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000013.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000013.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0014",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 14",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000014.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0014",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000014.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000014.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0015",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 15",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000015.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0015",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000015.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000015.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0016",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 16",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000016.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0016",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000016.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000016.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0017",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 17",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000017.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0017",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000017.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000017.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0018",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 18",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000018.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0018",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000018.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000018.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0019",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 19",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000019.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0019",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000019.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000019.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0020",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 20",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000020.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0020",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000020.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000020.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0021",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 21",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000021.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0021",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000021.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000021.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0022",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 22",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000022.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0022",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000022.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000022.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0023",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 23",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000023.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0023",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000023.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000023.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0024",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 24",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000024.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0024",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000024.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000024.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0025",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 25",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000025.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0025",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000025.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000025.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0026",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 26",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000026.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0026",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000026.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000026.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0027",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 27",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000027.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0027",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000027.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000027.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0028",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 28",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000028.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0028",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000028.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000028.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0029",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite [0]",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000029.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0029",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000029.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000029.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0030",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite [0]",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000030.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0030",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000030.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000030.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0031",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite [0]",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000031.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0031",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000031.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000031.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0032",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 29",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000032.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0032",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000032.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000032.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0033",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 30",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000033.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0033",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000033.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000033.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0034",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 31",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000034.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0034",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000034.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000034.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0035",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 32",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000035.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0035",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000035.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000035.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0036",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 33",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000036.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0036",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000036.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000036.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0037",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 34",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000037.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0037",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000037.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000037.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0038",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 35",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000038.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0038",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000038.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000038.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0039",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 36",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000039.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0039",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000039.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000039.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0040",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 37",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000040.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0040",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000040.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000040.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0041",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 38",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000041.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0041",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000041.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000041.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0042",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 39",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000042.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0042",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000042.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000042.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0043",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 40",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000043.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0043",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000043.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000043.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0044",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 41",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000044.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0044",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000044.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000044.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0045",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 42",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000045.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0045",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000045.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000045.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 43",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000046.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000046.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000046.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 44",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000047.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000047.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000047.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 45",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000048.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000048.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000048.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0049",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 46",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000049.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0049",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000049.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000049.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0050",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 47",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000050.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0050",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000050.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000050.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0051",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 48",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000051.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0051",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000051.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000051.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0052",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 49",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000052.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0052",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000052.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000052.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0053",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 50",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000053.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0053",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000053.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000053.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0054",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 51",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000054.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0054",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000054.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000054.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0055",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 52",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000055.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0055",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000055.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000055.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0056",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 53",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000056.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0056",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000056.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000056.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0057",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 54",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000057.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0057",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000057.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000057.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0058",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 55",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000058.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0058",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000058.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000058.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0059",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 56",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000059.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0059",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000059.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000059.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0060",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 57",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000060.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0060",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000060.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000060.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0061",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 58",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000061.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0061",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000061.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000061.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0062",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 59",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000062.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0062",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000062.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000062.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0063",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 60",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000063.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0063",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000063.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000063.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0064",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite [0]",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000064.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0064",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000064.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000064.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0065",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 61",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000065.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0065",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000065.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000065.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0066",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 62",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000066.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0066",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000066.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000066.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0067",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 63",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000067.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0067",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000067.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000067.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0068",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 64",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000068.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0068",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000068.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000068.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0069",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 65",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000069.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0069",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000069.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000069.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0070",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 66",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000070.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0070",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000070.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000070.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0071",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 67",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000071.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0071",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000071.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000071.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0072",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 68",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000072.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0072",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000072.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000072.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0073",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 69",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000073.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0073",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000073.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000073.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0074",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 70",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000074.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0074",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000074.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000074.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0075",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 71",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000075.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0075",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000075.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000075.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0076",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 72",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000076.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0076",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000076.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000076.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0077",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 73",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000077.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0077",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000077.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000077.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0078",
+                    "@type": "sc:Canvas",
+                    "height": 2024,
+                    "width": 1000,
+                    "label": "Seite 74",
+                    "thumbnail": {
+                        "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000078.tif.medium.jpg/full/,150/0/default.jpg",
+                        "@type": "dctypes:Image"
+                    },
+                    "images": [
+                        {
+                            "@type": "oa:Annotation",
+                            "motivation": "sc:painting",
+                            "on": "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0078",
+                            "resource": {
+                                "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000078.tif.medium.jpg/full/full/0/default.jpg",
+                                "@type": "dctypes:Image",
+                                "format": "images/jpeg",
+                                "height": 2024,
+                                "width": 1000,
+                                "service": {
+                                    "@context": "http://iiif.io/api/image/2/context.json",
+                                    "@id": "https://images.iiif.slub-dresden.de/iiif/2/data%2Fkitodo%2Fcodedrm_280742827%2Fcodedrm_280742827_tif%2Fjpegs%2F00000078.tif.medium.jpg",
+                                    "profile": "http://iiif.io/api/image/2/level2.json"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "structures": [
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/2",
+            "@type": "sc:Range",
+            "viewingHint": "top",
+            "label": "Codex Dresdensis - Mscr.Dresd.R.310",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0001",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0002",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0003",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0004",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0005",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0006",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0007",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0008",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0009",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0010",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0011",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0012",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0013",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0014",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0015",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0016",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0017",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0018",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0019",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0020",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0021",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0022",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0023",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0024",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0025",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0026",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0027",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0028",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0029",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0030",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0031",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0032",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0033",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0034",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0035",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0036",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0037",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0038",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0039",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0040",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0041",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0042",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0043",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0044",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0045",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0049",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0050",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0051",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0052",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0053",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0054",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0055",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0056",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0057",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0058",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0059",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0060",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0061",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0062",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0063",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0064",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0065",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0066",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0067",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0068",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0069",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0070",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0071",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0072",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0073",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0074",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0075",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0076",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0077",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0078"
+            ],
+            "ranges": [
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/3",
+                    "@type": "sc:Range",
+                    "label": "1-3: Die Bekleidung der G\u00f6tterfiguren",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0001",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0002",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0003"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/4",
+                    "@type": "sc:Range",
+                    "label": "4-15: Einleitung: Anrufung der G\u00f6tter; Vorbereitung von Prophezeiungen",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0004",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0005",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0006",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0007",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0008",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0009",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0010",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0011",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0012",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0013",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0014",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0015"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/5",
+                    "@type": "sc:Range",
+                    "label": "16-23: Die Mondg\u00f6ttin; Krankheit und Geburt",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0016",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0017",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0018",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0019",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0020",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0021",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0022",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0023"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/6",
+                    "@type": "sc:Range",
+                    "label": "24: Venustafel",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0024"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/7",
+                    "@type": "sc:Range",
+                    "label": "25-28: Zeremonien zu Beginn des Neuen Jahres",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0025",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0026",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0027",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0028"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/8",
+                    "@type": "sc:Range",
+                    "label": "29-45: Speiseopfer f\u00fcr den Regengott",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0032",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0033",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0034",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0035",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0036",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0037",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0038",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0039",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0040",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0041",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0042",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0043",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0044",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0045",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                    ],
+                    "ranges": [
+                        {
+                            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/9",
+                            "@type": "sc:Range",
+                            "label": "42c-45c: Die Reisen des Regengottes",
+                            "canvases": [
+                                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0045",
+                                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                            ],
+                            "ranges": [
+                                {
+                                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/10",
+                                    "@type": "sc:Range",
+                                    "label": "43b-45b: Marstafel",
+                                    "canvases": [
+                                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                                    ],
+                                    "ranges": [
+                                        {
+                                            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/11",
+                                            "@type": "sc:Range",
+                                            "label": "45a: Das arithmetische Jahr zu 364 Tagen",
+                                            "canvases": [
+                                                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/12",
+                    "@type": "sc:Range",
+                    "label": "46-50: Venustafeln",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0049",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0050",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0051",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0052",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0053"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/13",
+                    "@type": "sc:Range",
+                    "label": "51-58: Eklipse-Tafeln",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0054",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0055",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0056",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0057",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0058",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0059",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0060",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0061"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/14",
+                    "@type": "sc:Range",
+                    "label": "58-59: Multiplikationstafeln: Vielfache von 78",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0061",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0062"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/15",
+                    "@type": "sc:Range",
+                    "label": "60: Eine K\u2018atun-Prophezeiung",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0063"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/16",
+                    "@type": "sc:Range",
+                    "label": "61-73: Schlangenzahlen; die S\u00e4ulen des Kosmos; Manifestationen des Regengottes",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0065",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0066",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0067",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0068",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0069",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0070",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0071",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0072",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0073",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0074",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0075",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0076",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0077"
+                    ]
+                },
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/17",
+                    "@type": "sc:Range",
+                    "label": "74: Die Gro\u00dfe Flut",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0078"
+                    ]
+                }
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/3",
+            "@type": "sc:Range",
+            "label": "1-3: Die Bekleidung der G\u00f6tterfiguren",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0001",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0002",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0003"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/4",
+            "@type": "sc:Range",
+            "label": "4-15: Einleitung: Anrufung der G\u00f6tter; Vorbereitung von Prophezeiungen",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0004",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0005",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0006",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0007",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0008",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0009",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0010",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0011",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0012",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0013",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0014",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0015"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/5",
+            "@type": "sc:Range",
+            "label": "16-23: Die Mondg\u00f6ttin; Krankheit und Geburt",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0016",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0017",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0018",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0019",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0020",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0021",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0022",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0023"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/6",
+            "@type": "sc:Range",
+            "label": "24: Venustafel",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0024"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/7",
+            "@type": "sc:Range",
+            "label": "25-28: Zeremonien zu Beginn des Neuen Jahres",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0025",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0026",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0027",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0028"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/8",
+            "@type": "sc:Range",
+            "label": "29-45: Speiseopfer f\u00fcr den Regengott",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0032",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0033",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0034",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0035",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0036",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0037",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0038",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0039",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0040",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0041",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0042",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0043",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0044",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0045",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+            ],
+            "ranges": [
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/9",
+                    "@type": "sc:Range",
+                    "label": "42c-45c: Die Reisen des Regengottes",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0045",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                    ],
+                    "ranges": [
+                        {
+                            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/10",
+                            "@type": "sc:Range",
+                            "label": "43b-45b: Marstafel",
+                            "canvases": [
+                                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                            ],
+                            "ranges": [
+                                {
+                                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/11",
+                                    "@type": "sc:Range",
+                                    "label": "45a: Das arithmetische Jahr zu 364 Tagen",
+                                    "canvases": [
+                                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/9",
+            "@type": "sc:Range",
+            "label": "42c-45c: Die Reisen des Regengottes",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0045",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+            ],
+            "ranges": [
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/10",
+                    "@type": "sc:Range",
+                    "label": "43b-45b: Marstafel",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                    ],
+                    "ranges": [
+                        {
+                            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/11",
+                            "@type": "sc:Range",
+                            "label": "45a: Das arithmetische Jahr zu 364 Tagen",
+                            "canvases": [
+                                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/10",
+            "@type": "sc:Range",
+            "label": "43b-45b: Marstafel",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0046",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0047",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+            ],
+            "ranges": [
+                {
+                    "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/11",
+                    "@type": "sc:Range",
+                    "label": "45a: Das arithmetische Jahr zu 364 Tagen",
+                    "canvases": [
+                        "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+                    ]
+                }
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/11",
+            "@type": "sc:Range",
+            "label": "45a: Das arithmetische Jahr zu 364 Tagen",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0048"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/12",
+            "@type": "sc:Range",
+            "label": "46-50: Venustafeln",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0049",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0050",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0051",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0052",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0053"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/13",
+            "@type": "sc:Range",
+            "label": "51-58: Eklipse-Tafeln",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0054",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0055",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0056",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0057",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0058",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0059",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0060",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0061"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/14",
+            "@type": "sc:Range",
+            "label": "58-59: Multiplikationstafeln: Vielfache von 78",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0061",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0062"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/15",
+            "@type": "sc:Range",
+            "label": "60: Eine K\u2018atun-Prophezeiung",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0063"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/16",
+            "@type": "sc:Range",
+            "label": "61-73: Schlangenzahlen; die S\u00e4ulen des Kosmos; Manifestationen des Regengottes",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0065",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0066",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0067",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0068",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0069",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0070",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0071",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0072",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0073",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0074",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0075",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0076",
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0077"
+            ]
+        },
+        {
+            "@id": "https://iiif.slub-dresden.de/iiif/2/280742827/range/17",
+            "@type": "sc:Range",
+            "label": "74: Die Gro\u00dfe Flut",
+            "canvases": [
+                "https://iiif.slub-dresden.de/iiif/2/280742827/canvas/PHYS_0078"
+            ]
+        }
+    ]
+}

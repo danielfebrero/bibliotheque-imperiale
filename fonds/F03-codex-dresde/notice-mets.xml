@@ -1,0 +1,1919 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="https://sachsen.digital/_assets/007831ab53eafe3f6be2b9b1baf2a8d6/Stylesheets/OaiPmh.xsl"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-11-30T17:52:25Z</responseDate>
+  <request verb="GetRecord" identifier="oai:de:slub-dresden:db:id-280742827" metadataPrefix="mets">https://sachsen.digital/oai</request>
+  <GetRecord>
+    <record>
+      <header>
+        <identifier>oai:de:slub-dresden:db:id-280742827</identifier>
+        <datestamp>2026-10-08T13:47:37Z</datestamp>
+        <setSpec>manuscripts</setSpec>
+        <setSpec>saxonica</setSpec>
+        <setSpec>virtual-treasure-chamber</setSpec>
+      </header>
+      <metadata>
+        <mets:mets xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:mets="http://www.loc.gov/METS/" xmlns:dv="http://dfg-viewer.de/" xmlns:mods="http://www.loc.gov/mods/v3" xmlns:slub="http://www.slub-dresden.de/namespace" xmlns:slubarchiv="http://slubarchiv.slub-dresden.de/rights1" xsi:schemaLocation="http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/mods.xsd http://www.loc.gov/METS/ http://www.loc.gov/standards/mets/mets.xsd">
+          <mets:metsHdr CREATEDATE="2021-10-10T13:02:54.000+02:00" LASTMODDATE="2026-05-21T11:59:14.913+02:00"/>
+          <mets:dmdSec ID="uuid-017a6d80-fde9-3445-a239-bc86ba0c9f14">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>Codex Dresdensis - Mscr.Dresd.R.310</mods:title>
+                    <mods:subTitle>Mayahandschrift in der SLUB Dresden</mods:subTitle>
+                  </mods:titleInfo>
+                  <mods:name type="corporate">
+                    <mods:displayForm>SLUB Dresden</mods:displayForm>
+                    <mods:role>
+                      <mods:roleTerm authority="marcrelator" type="code">own</mods:roleTerm>
+                    </mods:role>
+                    <mods:role>
+                      <mods:roleTerm authority="marcrelator" type="code">len</mods:roleTerm>
+                    </mods:role>
+                  </mods:name>
+                  <mods:originInfo eventType="publication">
+                    <mods:place>
+                      <mods:placeTerm type="text">[S.l.]</mods:placeTerm>
+                    </mods:place>
+                    <mods:dateIssued encoding="iso8601" keyDate="yes">1521</mods:dateIssued>
+                    <mods:displayDate>[ca. 1300 - 1521]</mods:displayDate>
+                  </mods:originInfo>
+                  <mods:language>
+                    <mods:languageTerm type="code" authority="rfc3066">myn</mods:languageTerm>
+                  </mods:language>
+                  <mods:physicalDescription>
+                    <mods:extent>39 Bl.: Ill.; Gesamtlänge 356 cm (zweigeteilt 182 cm bzw. 174 cm), ursprüngl. als Leporello gefaltet</mods:extent>
+                    <mods:digitalOrigin>reformatted digital</mods:digitalOrigin>
+                  </mods:physicalDescription>
+                  <mods:note type="comment">Paginierung nach Förstemann (1892). - Sprache: yukatekisch.</mods:note>
+                  <mods:relatedItem type="series">
+                    <mods:titleInfo>
+                      <mods:title lang="ger">Virtuelle Schatzkammer</mods:title>
+                    </mods:titleInfo>
+                  </mods:relatedItem>
+                  <mods:relatedItem type="series">
+                    <mods:titleInfo>
+                      <mods:title lang="ger">Saxonica</mods:title>
+                    </mods:titleInfo>
+                  </mods:relatedItem>
+                  <mods:relatedItem type="series">
+                    <mods:titleInfo>
+                      <mods:title lang="ger">Handschriften</mods:title>
+                    </mods:titleInfo>
+                  </mods:relatedItem>
+                  <mods:identifier type="purl">http://digital.slub-dresden.de/id280742827</mods:identifier>
+                  <mods:identifier type="urn">urn:nbn:de:bsz:14-db-id2807428273</mods:identifier>
+                  <mods:identifier type="swb-ppn-digital">280742827</mods:identifier>
+                  <mods:identifier type="kitodo">1893</mods:identifier>
+                  <mods:location>
+                    <mods:physicalLocation valueURI="https://ld.zdb-services.de/resource/organisations/DE-14">Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden</mods:physicalLocation>
+                    <mods:shelfLocator>Mscr.Dresd.R.310</mods:shelfLocator>
+                  </mods:location>
+                  <mods:accessCondition type="use and reproduction" xlink:href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</mods:accessCondition>
+                  <mods:accessCondition type="restriction on access" xlink:href="http://purl.org/coar/access_right/c_abf2" displayLabel="Access Status">Open Access</mods:accessCondition>
+                  <mods:accessCondition type="slubRightsRecord">
+                    <slubarchiv:rightsRecord>
+                      <slubarchiv:copyrightStatus>publicdomain</slubarchiv:copyrightStatus>
+                    </slubarchiv:rightsRecord>
+                  </mods:accessCondition>
+                  <mods:extension>
+                    <slub:slub>
+                      <slub:id type="digital">280742827</slub:id>
+                      <slub:id type="tsl-ats">codedrm</slub:id>
+                      <slub:catalog displayLabel="Königliche Öffentliche Bibliothek &lt;Dresden&gt;: Katalog der Handschriften der Königlichen Öffentlichen Bibliothek zu Dresden / bearb. von Franz Schnorr zu Carolsfeld, Bd. 3. - Nachdr. [der Ausg.] 1906. Dresden, Sächs. Landesbibliothek, 1982, S. 381">
+                        <slub:anchor type="image">391</slub:anchor>
+                        <slub:identifier type="http://digital.slub-dresden.de/oai/">275356027</slub:identifier>
+                      </slub:catalog>
+                      <slub:facsimile displayLabel="Codex Dresdensis : Sächsische Landesbibliothek (Mscr. Dresd. R 310)">
+                        <slub:identifier type="http://digital.slub-dresden.de/oai/">028652746</slub:identifier>
+                      </slub:facsimile>
+                      <slub:link displayLabel="Informationsseite">
+                        <slub:target>https://www.slub-dresden.de/entdecken/handschriften/maya-handschrift-codex-dresdensis</slub:target>
+                      </slub:link>
+                    </slub:slub>
+                  </mods:extension>
+                  <mods:recordInfo>
+                    <mods:recordIdentifier source="http://digital.slub-dresden.de/oai/">oai:de:slub-dresden:db:id-280742827</mods:recordIdentifier>
+                  </mods:recordInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-349aaab5-14aa-3cb1-a8f0-d673996c45cc">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>1-3: Die Bekleidung der Götterfiguren</mods:title>
+                    <mods:subTitle>Clothing the figures of the Gods</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-75a7f51c-0493-3860-8bed-12adf2882b2e">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>4-15: Einleitung: Anrufung der Götter; Vorbereitung von Prophezeiungen</mods:title>
+                    <mods:subTitle>Introduction: Invocation of the gods; preparation of prophecies</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-76157dfe-172d-3087-9203-6ae6809c2cb5">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>16-23: Die Mondgöttin; Krankheit und Geburt</mods:title>
+                    <mods:subTitle>The Moon Goddess; illness and birth</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-9d866665-94c2-3bc6-9298-ee9b44b8947c">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>24: Venustafel</mods:title>
+                    <mods:subTitle>Table for the planet Venus</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-5550ea93-b326-37ec-ab29-afd2c43a7ecf">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>25-28: Zeremonien zu Beginn des Neuen Jahres</mods:title>
+                    <mods:subTitle>Rituals at the beginning of the New Year</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-08f3c7fb-7fd6-33f9-a282-531781923e9d">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>29-45: Speiseopfer für den Regengott</mods:title>
+                    <mods:subTitle>Food offerings to the Rain God</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-c0f27d42-d114-3d6c-895a-8bfb6b5f6154">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>42c-45c: Die Reisen des Regengottes</mods:title>
+                    <mods:subTitle>The travels of the Rain God</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-04c693c1-bb12-3fab-872e-1842420d7777">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>43b-45b: Marstafel</mods:title>
+                    <mods:subTitle>Table for the planet Mars</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-524960b3-12e0-3464-86a4-8f05c3418937">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>45a: Das arithmetische Jahr zu 364 Tagen</mods:title>
+                    <mods:subTitle>The arithmetical year of 364 days</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-2830c02c-9b3d-341e-b9d0-31d43d8af684">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>46-50: Venustafeln</mods:title>
+                    <mods:subTitle>Tables for the planet Venus</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-b6cf1e58-29a9-3a16-9a91-f0998a104007">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>51-58: Eklipse-Tafeln</mods:title>
+                    <mods:subTitle>Eclipse tables</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-afd93245-05cd-3145-b28f-84601a5bf627">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>58-59: Multiplikationstafeln: Vielfache von 78</mods:title>
+                    <mods:subTitle>Tables of multiples of 78</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-6abe16e8-103a-3064-b710-f550a179f662">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>60: Eine K‘atun-Prophezeiung</mods:title>
+                    <mods:subTitle>A prophecy for the K‘atun period</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-5d6c0447-4562-3d61-b052-a19a449f5f71">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>61-73: Schlangenzahlen; die Säulen des Kosmos; Manifestationen des Regengottes</mods:title>
+                    <mods:subTitle>Serpent numbers; the columns of the universe; manifestations of the Rain God</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:dmdSec ID="uuid-be55e14c-8adf-3654-b855-20fbb0bf2394">
+            <mets:mdWrap MDTYPE="MODS">
+              <mets:xmlData>
+                <mods:mods>
+                  <mods:titleInfo>
+                    <mods:title>74: Die Große Flut</mods:title>
+                    <mods:subTitle>The Grand Deluge</mods:subTitle>
+                  </mods:titleInfo>
+                </mods:mods>
+              </mets:xmlData>
+            </mets:mdWrap>
+          </mets:dmdSec>
+          <mets:amdSec ID="AMD">
+            <mets:rightsMD ID="uuid-2e47d8d8-cb0b-339c-9907-27cc3a0fe9ea">
+              <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVRIGHTS">
+                <mets:xmlData>
+                  <dv:rights>
+                    <dv:owner>Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden</dv:owner>
+                    <dv:ownerLogo>https://digital.slub-dresden.de/fileadmin/images/dfgviewer_logo_slub.gif</dv:ownerLogo>
+                    <dv:ownerSiteURL>https://www.slub-dresden.de/</dv:ownerSiteURL>
+                    <dv:ownerContact>mailto:digital@slub-dresden.de</dv:ownerContact>
+                    <dv:license>pdm</dv:license>
+                  </dv:rights>
+                </mets:xmlData>
+              </mets:mdWrap>
+            </mets:rightsMD>
+            <mets:digiprovMD ID="uuid-32a3c6af-54ef-3770-85ce-5b03238cc663">
+              <mets:mdWrap MDTYPE="OTHER" MIMETYPE="text/xml" OTHERMDTYPE="DVLINKS">
+                <mets:xmlData>
+                  <dv:links>
+                    <dv:presentation>https://digital.slub-dresden.de/id280742827</dv:presentation>
+                    <dv:reference>https://katalog.slub-dresden.de/ppn/280742827</dv:reference>
+                  </dv:links>
+                </mets:xmlData>
+              </mets:mdWrap>
+            </mets:digiprovMD>
+          </mets:amdSec>
+          <mets:fileSec>
+            <mets:fileGrp USE="DEFAULT">
+              <mets:file ID="uuid-6eb9d8b1-6fa6-43bd-8738-b17e2bb40e7c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000001.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-809a96b6-d21d-4824-91b9-7f22f28454e8" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000002.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6ad5722d-48d1-46b0-853a-ab8f09bf5460" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000003.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6a73c8c8-f8c1-4471-afb3-1a330dd5527f" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000004.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-58dd3362-1876-4399-b3c9-c1b18fd0302f" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000005.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-a67893df-c1fd-4e96-ae28-a7dfef1b95c9" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000006.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-80b17d41-e320-46df-a1a9-415f1e4e97bf" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000007.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-7840b11c-48b0-48a7-99f3-a0e1dbe7d47b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000008.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-36bd97ac-0744-4d41-8425-f1d5d1d86641" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000009.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-062565a9-ae0d-400c-8a94-459198712f28" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000010.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e9c87c67-552a-4b7e-9458-e8666bae1bef" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000011.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-1e0acf6f-79b5-49eb-a3ce-fd3d15a43fe7" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000012.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d328bb70-55c3-4631-8dc2-9eb02b57c52a" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000013.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-fa620e0d-7b99-42f3-83ad-43ebf7376352" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000014.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-01e1f175-e83c-43fa-93e0-bd03752f57ad" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000015.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6adbb70a-2f8b-491e-ae5c-a42c8fc949eb" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000016.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-38a14f32-ddea-477b-9518-dfadf052de75" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000017.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-74373131-50df-4c61-976a-63196bff892b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000018.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-9b211f0c-49a7-464a-89d5-abe1b821779f" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000019.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ca5fdf5f-6b10-4cf7-b3ed-47201b7ce7ce" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000020.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-deb40629-879c-49b1-8ac6-dcd249d814a1" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000021.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f4fc42a4-a76b-4c11-b0de-4a88f812d453" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000022.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-5dbd6c38-50db-4f54-9e02-07a8c58fd9de" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000023.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-5cc3839b-af06-43a4-8812-9c784aec8f50" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000024.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-1935885d-a900-4631-8d6c-de5cb7f4cf65" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000025.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f9cc5b1b-f1c8-4982-a375-bb106edb0aef" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000026.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-b7e76692-0962-44b4-bef5-2b95ea96f240" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000027.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-10b3e91d-8a3c-49c5-bb20-4bb4232cb3b1" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000028.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-393b7698-3a14-4cf6-ab42-2318d50b39bf" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000029.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-8128d90b-735e-4b0b-88b2-904904f47455" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000030.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ef4c7b7a-9747-4cc1-8fd3-8f3ba1b39059" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000031.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-22483213-eea6-4a6c-8a8e-896f41a98df7" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000032.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-776e1717-fe66-4b24-91cd-5a0d0a99ad71" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000033.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e15fea2a-006a-4fa0-ac72-42a426269828" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000034.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e92e1947-6ac7-48d5-8aef-79fbb87e814d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000035.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d76ddfad-7901-4702-ae60-165380816e67" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000036.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-322b664f-82d9-4356-9516-c8d0aeea8ab0" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000037.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-4150f1ea-89a3-4d1b-9091-aa24896d14b0" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000038.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-5baae9ac-ed2d-4910-973c-c8b448975b3b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000039.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-3f0bd1b4-984f-4aad-ac1c-ba543bb3cb67" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000040.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-af92b0a3-8ab0-4a24-a177-871bd846dde9" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000041.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-c8f22c17-71fc-457c-875d-a44ed0127af7" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000042.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-b96240e4-a273-4355-b1cc-78d3d538790a" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000043.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-90f60665-ff03-4635-9b32-73408eb094d9" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000044.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-1ce5d044-c460-4c25-81aa-07003ec45144" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000045.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-40637f9f-8082-4b54-b2c1-4ba139dc2b81" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000046.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-74d684fa-9add-4028-93db-b0f6d2e5f8e8" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000047.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-3f86a219-9d92-4df8-ac93-0e6fb0bc91b3" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000048.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-32fb097a-8aca-4fbb-9289-bc82967507b8" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000049.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-bc98f943-05b2-449d-9aa6-80b7c2ea00a0" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000050.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f30212e3-f405-4ba6-bbae-3bfa16121bcc" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000051.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6eaada22-8d4c-4193-8b85-83199b98ff86" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000052.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d01dbc92-afc5-4837-b890-202de1f41630" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000053.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-5ece9d8f-e17f-4ee0-bc46-fff4ef4381a5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000054.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-fbe64bce-1618-441d-9a8f-9474b643bf8b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000055.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-cc5d5c31-0e69-4dac-a46c-ada581c42572" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000056.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6a58ccbe-32f1-49a3-aca4-de8376abaeb5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000057.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-24181d7f-9443-4993-8fe0-8f9037069eeb" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000058.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-999f872d-3067-422a-964c-f757101fad8e" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000059.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-183a4027-f589-4427-b1e2-d1329ff5996b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000060.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d487cf63-164d-4e41-bca3-d39ebb9de883" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000061.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f9c901c6-a9ba-49db-b03e-f2d3ad6e6cd2" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000062.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-361dde22-cd87-4ff8-9a82-85119e19fc0b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000063.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-69c2e21f-497f-46bb-9e44-a08cbd07c45f" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000064.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d6f5befa-e4f6-4419-a1bf-c8e327f06ac9" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000065.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-205cbd6e-5ff7-4904-a81f-f7a9e951d206" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000066.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-163cfb62-641f-4bc6-af20-e5e5b0a45da1" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000067.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-33d6cd23-e5e1-4f52-a5ae-2b86b3c3f6b5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000068.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-3fa3a025-f1be-4a4b-8f6e-1f1e6743fefe" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000069.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-badfbcc0-f9ad-46b0-83e8-40a992342edd" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000070.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-7174008f-2224-4ae2-baa6-2f35102f5a30" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000071.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-59eaab40-cb07-42b9-ba92-75758dd12c3c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000072.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ff74b5d3-ea7b-47fc-98f3-d1633adbaf6b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000073.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-c76556da-8b8b-4d91-9b45-fd5c7c40786c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000074.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-8fb3ad79-c46b-4044-bd04-3290aad7ac10" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000075.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-7e6460c5-2bf2-4f15-8267-5f8a41d34fa5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000076.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d639d206-b03f-4c40-bea8-e4100e73defd" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000077.tif.medium.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6a2d1334-6a75-46cc-8c91-113e50b5ce7d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000078.tif.medium.jpg"/>
+              </mets:file>
+            </mets:fileGrp>
+            <mets:fileGrp USE="DOWNLOAD">
+              <mets:file ID="uuid-f9403403-140f-42b2-bd6e-80002603f762" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000001.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-40478464-ec1c-46f1-8146-c00ff6a7be68" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000002.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-282842cd-93a4-4269-9d08-2e3157e345bf" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000003.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-035f9c9c-152d-4004-bbce-aedfdb9f6ef2" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000004.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-e46fe555-f92e-44fe-9609-28294c8a9b57" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000005.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-c5d3b9fa-3898-4282-b1a6-bbb1fd3b2515" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000006.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-f2caef63-99c6-4104-826e-05f0355e6839" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000007.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-71d1e696-adc1-4c9c-8132-881bc5b7fdcb" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000008.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-9c1b8c3c-1f08-45b0-8c81-3eb58ccbb23e" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000009.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-7c562bc7-77b8-47ee-b90a-10972d1a1124" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000010.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-aaf054e9-e9c5-42a8-92e9-1060902589a0" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000011.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-d6e662bc-50f5-41c4-b5e2-4c6ddd87981a" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000012.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-abc40dac-c646-4c23-a533-9225ae4571ef" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000013.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-ab518449-1420-45a4-adf0-6eb273ad7d9d" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000014.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-cb5254d9-86fc-476c-ad97-829b79df25ff" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000015.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-2d9b723e-e33b-4714-8d14-805458c22935" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000016.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-885f4537-23b9-4e42-8360-bba7c8ea6fe8" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000017.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-0cf9ae2b-ac2c-4bd8-be03-05a0c9217a12" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000018.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-d2cecff3-089a-4cae-9100-df0b9c073bc4" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000019.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-7a1b39d3-5c33-473f-9871-8c51cd9aba46" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000020.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-db7beba6-4a45-4e9e-83b5-45e2aa6381bf" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000021.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-71edc2aa-51f3-44d5-933b-46dbb0c93597" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000022.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-fb268f95-c609-4711-bf3f-e2b79f8764c6" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000023.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-3c9c4f89-a00a-45c5-ae1c-dcb11b52c875" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000024.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-0eabb0a6-0102-4cb2-9d25-8baa2ecb36f1" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000025.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-043b3065-c9b1-4875-a4ef-95c68a2b3341" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000026.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-b51a5ba1-3ac4-4360-a30b-9c4a8234096d" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000027.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-9d5eb0c7-fab8-4300-bcdc-e03b86449fdf" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000028.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-57251199-24a2-49d3-84f5-e1ef5061a391" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000029.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-1a753f26-98f0-4f93-aab4-062dac736210" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000030.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-9c01bc34-828f-45d7-9cb0-fb1217799cb8" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000031.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-5a329bc2-7aa3-4234-a69f-a4d4ac836879" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000032.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-097bba86-08b3-49e7-9f06-98915cf0060f" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000033.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-ccc2afc0-a48d-45ce-a486-3c7bf4d00d49" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000034.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-62c68d6b-64cc-4ea3-823e-ded501c7541a" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000035.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-4ab61f1d-7b63-4914-a2aa-06685016c883" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000036.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-38e89521-3020-4e38-a43b-97b9cd87d805" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000037.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-4fda3944-5b33-4a61-8321-f7f807eb1243" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000038.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-cf6cbacf-5c3b-49fc-931e-b10f213a249b" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000039.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-7d03eaa2-df45-4fe2-b2b5-6595322cf18c" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000040.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-a9761a42-f868-46a4-b252-7f16311d8470" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000041.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-5d90fa9a-f406-45e4-a816-d0a2c3c6c745" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000042.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-ad8159b5-1f27-4022-8134-0c5acb74207a" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000043.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-85fd99eb-566c-4ce6-bbfb-81ad79271dd6" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000044.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-894cc19b-4534-40db-ba80-ad6fa9a2da66" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000045.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-aeb825ca-11ed-4c8c-856b-65f7e811f8f2" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000046.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-a1be0540-53ad-4d25-b5ff-5387a2e5ced0" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000047.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-6492e271-aedd-469e-9411-23dc9ce85018" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000048.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-b2685c50-c030-4ad6-a505-b68a2a40d2a1" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000049.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-a949f91b-9d71-462b-ac89-2298730d0f8c" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000050.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-0a1de0ec-2729-4708-8814-004df90e7425" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000051.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-9b0ad5dd-fe1f-4f8d-85bc-5b1fd1f8218c" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000052.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-2457e670-38eb-46d6-9b1b-0538254e27a5" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000053.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-8ba3d815-1768-4a21-bac6-68c90b086523" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000054.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-80102fa2-d7fc-4e84-ab2e-9229165fa66a" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000055.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-ec2225fe-f7df-48e2-a464-6d0878d27404" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000056.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-6ccda116-f291-4ede-90b9-cc81a0044dbe" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000057.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-60b85cbf-8a65-4d1d-adea-61d960431fcf" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000058.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-38f11d0c-781d-41c6-9f2d-4dd258180b51" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000059.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-672a35e5-4731-450f-946a-35ff7cd1f769" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000060.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-64e4ac8f-c954-46a3-bd54-46be3ff932f8" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000061.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-870f90bd-1cfd-4d6d-a6e2-277a97cdc3cd" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000062.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-dce7d132-8fca-4c8a-a358-3d197a9eb102" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000063.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-60b0a485-da07-4951-8dc0-02ac7b2e6a72" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000064.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-c2568628-cc6b-4bbd-824f-d02acdd1fcb2" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000065.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-7b258046-0560-4bbe-8338-286321a08d41" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000066.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-089a5c68-6e09-48e8-92e9-af71ec296aef" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000067.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-96ab792c-e583-4dd7-a6d6-15e6bbab34aa" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000068.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-972e0a09-c643-45e4-913a-8005a0622ccb" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000069.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-9f8bf44b-cdc8-423c-9389-186a7e9c54a4" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000070.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-95a13296-d917-47bb-adcf-7cce55fdca4f" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000071.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-3d07a819-ca1c-4547-84a4-8c9fc5345fbc" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000072.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-26715045-a395-4a4e-8247-926c522bfd16" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000073.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-d1e3c8ef-6f41-470e-ba12-fb6a06a7e44b" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000074.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-0ef533ef-4595-40ce-83dd-a876b306368d" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000075.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-ccbfb1c2-d1e9-424a-aa1b-0c5a960a0b1c" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000076.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-8e9276e6-8239-468f-b429-ec0f7a8375f6" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000077.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="uuid-d03f6e58-e26d-4084-b62e-cbce4fff8f52" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000078.tif.pdf"/>
+              </mets:file>
+              <mets:file ID="FULLDOWNLOAD" MIMETYPE="application/pdf">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/codedrm_280742827.pdf"/>
+              </mets:file>
+            </mets:fileGrp>
+            <mets:fileGrp USE="ORIGINAL">
+              <mets:file ID="uuid-d072de56-4157-4a1b-a83c-fe6e52befa0d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000001.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ca99d2b9-0e92-4e07-8a61-045d4f250dc4" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000002.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f23a6a51-6574-47e6-a518-57afe6591c3c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000003.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-43e78cf0-bf78-455a-9683-210087bc896d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000004.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-c6603e63-dd8d-405d-9018-cce6c3e20aa3" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000005.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ec29cf38-632f-47e8-adff-46274c35557b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000006.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-11f7f98c-cf83-4a4a-b9b4-72617d8f777d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000007.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-0856c410-25d9-4c26-930d-ead6071a81e6" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000008.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6dec67a4-3286-42a9-bfa7-5b7a108f3e05" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000009.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-46aa6896-5f40-4232-b412-e4f25628536e" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000010.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-86a74f52-7042-413e-9a64-936f4f447973" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000011.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-8fa63cd8-ebf7-4e24-a975-c0cc3ec780d5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000012.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-35adb349-6473-44ea-b6fe-5e0333a4a03e" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000013.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f8a35d1e-68aa-4352-8895-b608f65d1568" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000014.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-73731d00-0d25-4f68-834a-941f054231a5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000015.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-48a855cb-74d2-4120-b254-c2df8d115d84" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000016.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-211e9b55-ea24-4621-8d57-0e600b07c34e" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000017.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-18651d84-7b4c-4f9b-a2ba-a26970df273b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000018.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-82c95cd9-420b-4595-9d7e-58f5a24e3456" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000019.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-9a68260e-3e71-4293-a7c5-00a78a371545" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000020.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e784f672-7156-4494-948a-03d402e2ac1b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000021.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d234f766-058f-4f76-9c29-f3d1b07a96da" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000022.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-98809d4c-50a5-46a2-ac52-4cee9bd18ba9" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000023.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-92892c51-55a1-4445-82a5-275ea40cd139" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000024.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-3087a6dc-c7d6-44b8-9756-e0047c339d57" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000025.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-2d7c8f9c-5c0d-4a86-ab30-f1ea4937d97a" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000026.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f5a144f6-df0a-44f5-952e-2b90d7183edc" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000027.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-cfc37605-80c1-404a-9cd7-eee0fb39542c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000028.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-8deec869-1573-4714-bf24-a4b07e73c073" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000029.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f423e871-679e-4171-af35-b7ed74c392e4" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000030.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-5c174fb4-133d-4830-a86d-99dae2429747" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000031.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-bc9f0732-888d-4a4b-8abe-645c3504b873" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000032.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-1362f7de-a150-4414-b7e5-af386399b3f3" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000033.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f91d4749-44e5-4bf1-80b4-e2dedc62c655" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000034.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-7c2cb7f8-2b83-4e05-bfff-3db8cac0c33d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000035.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-62122a4b-d8ad-4d4c-822e-924f208340b5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000036.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-a4e3fb52-3187-4afa-8ecf-c880f0bbf22b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000037.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-8ec4dc36-3240-43d1-a17f-e6ad161785e0" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000038.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-9da62220-6eaa-46af-a82b-a5a64131a1ab" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000039.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-a972c3c0-2f3e-41e0-a0fd-c3b41795c6bb" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000040.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-95f82e91-1d34-4573-b408-eac5960e31ec" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000041.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-2e2b048c-2dbd-4d01-9cc3-0ca76c665f4c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000042.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-55ae6b70-36bb-4441-8a5c-f503b0990313" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000043.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-a503edad-b578-439e-a84c-0a4ae09f5943" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000044.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-1feef55f-45ea-4ccd-a3f3-d1bb7a805625" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000045.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-3e770a54-45c2-4e6b-a77c-532275190585" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000046.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-10c0922e-7b30-459e-a3c5-7c5908b07091" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000047.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-092cd475-614c-486d-811f-7298ffc12130" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000048.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-c9051441-787a-4266-b355-1aaa31ae3c3a" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000049.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-a46fb979-fe8d-4ca5-89ca-be89fed7318c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000050.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-35974a83-4b42-4f31-b2f2-f443adf33973" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000051.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-7a75395d-17cd-47be-ab32-ffe9b5e0533d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000052.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6e5a3ff4-2180-4a89-a614-e6cb131a53f1" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000053.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ebc1cdd3-2e96-41a1-a4a8-0bcb1c9eec4c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000054.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-1b8eb134-5ac7-4aed-b511-f810f3c6bdd7" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000055.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f300f5d2-ae29-41bd-b967-a90e2d29ded9" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000056.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-84f54c85-3252-426f-ad7a-5d8e128aea33" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000057.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-03c3b496-e108-4dda-b739-6f521d2a0676" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000058.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f0d64f17-4d22-44db-8749-7e161c190776" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000059.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-902ae1bf-b373-427f-ac83-ea9a2b9bfc37" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000060.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-8cb1c799-ec01-479f-b7a7-cc68b2783d60" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000061.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ac4bbf2e-5100-4289-a4a2-8ba77e4f9778" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000062.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-7acd4bcd-7d87-4361-9c2f-8f7c1fdf0c59" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000063.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-9e7efb8f-235a-43bd-8aaf-810d724b3acc" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000064.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6bc35d1d-f249-4378-b94f-74e72ce2cf29" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000065.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-101d6956-a229-4808-a8ec-c1b1d907b89a" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000066.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-18173127-83a2-43e9-8edb-58cf781b1143" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000067.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ae8f071b-ea79-4135-a783-9f74157ec3fa" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000068.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f28bba8b-1437-4e28-a90a-09d71a868601" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000069.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-4696a412-335e-44be-9ab9-2f26dc2cfccf" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000070.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e6acf554-774d-40df-9084-3aa3a866b646" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000071.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-abb231b4-d3b4-4f3b-9cda-64cc8ea5cf73" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000072.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-69039b29-079a-4416-a0aa-1a0ba4b35d32" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000073.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-bf2a0c94-83e9-44cd-8e95-1c6396f082d6" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000074.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-8ee78ed7-124e-4fb4-b6af-b82b6a91f3e5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000075.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ced4a74a-e420-4d1a-a62e-2ee89597161b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000076.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-fee90489-359c-458e-a2ea-41c0b0541ff6" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000077.tif.original.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-899d3e22-6e94-4c58-a1a7-94ed10e0b81b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000078.tif.original.jpg"/>
+              </mets:file>
+            </mets:fileGrp>
+            <mets:fileGrp USE="THUMBS">
+              <mets:file ID="uuid-65241c5c-346b-458f-8a61-3ad1420ee9c1" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000001.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ba52fea1-1001-432f-844b-265bd4e6ebed" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000002.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-766b380d-a814-4c9c-a06e-a67727d8b241" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000003.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-40ec5ecd-9880-48f6-a401-8e831aaf774d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000004.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-3d3fffe7-90b3-4b44-9aab-ae93e031248e" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000005.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-fa376b8b-4dc9-473b-99fd-ef276c8a1eb5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000006.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-52e0b37c-76f8-4d8e-9228-58698c32c55a" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000007.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-0b39f4f7-0555-4fe0-88cf-7832e6393a28" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000008.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-af38d26b-fee9-43a6-9231-6c61f0eda397" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000009.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-a6fc0e0f-3d71-4425-a6a5-449ea74f91ec" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000010.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-173f7b68-bbf7-4d65-9569-0f403a31d889" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000011.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-98d9fe0a-7a76-4ed8-a942-7c1988ffc923" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000012.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e1758bbd-5ce7-42dc-a459-3eab6fa75b81" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000013.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-db2b3baa-caa5-4152-a5f6-716d3e0d7199" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000014.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-b7663da1-65ca-4f80-b6f0-cbf9370f6f3e" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000015.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-cd65fcaa-20cd-42c2-9e66-79549030e151" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000016.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e1978a75-d08f-4021-bdae-8eb197ec257e" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000017.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-3515b710-db8a-40be-8d72-5e2c170c963a" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000018.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-dd003d3e-0df1-47be-9131-0b03509562ba" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000019.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-84f7bfe7-857b-4dd6-92ff-790cb612f42d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000020.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ef418ed1-8adc-4650-aea9-b5513ab47cdf" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000021.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-7cb41eca-26d7-4421-a902-21e0ef7a2c35" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000022.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ee0dc110-7efc-458f-b9c0-fb1857d7e964" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000023.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-13d0c491-2e30-4c09-912e-32c7c3c9aef5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000024.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e322a95b-fe2a-4c09-afef-8106b9907c6f" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000025.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ae1ee5a1-a570-4c1c-9da3-1cce569f0f87" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000026.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6644c466-b4b2-48d2-a89e-79b80e7911c6" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000027.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-173293d6-c6b0-4ba8-89b0-63261a454b38" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000028.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-531b508e-009b-4282-b017-c0c4e075e91b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000029.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-dc2a5663-ad3c-4bec-bca0-6a1fa0ad9c1e" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000030.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-8d072361-79fa-46f8-ac33-d3d24c284893" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000031.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-2ea4d9c8-55bb-468c-b4c8-3ce0201e97b0" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000032.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f3f2e6ec-b27a-44c5-92b2-eef4a8aa3a88" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000033.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-5dff307e-c558-4669-9fa5-f418055e2abb" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000034.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6ba75f45-bbc6-4173-9ae8-7efa8d14840c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000035.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-07fe5542-62e9-438c-b0db-1ddd37a7f8ed" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000036.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6cdf9e8f-b35c-442f-8d8b-0f93e816173a" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000037.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-b51d4928-06d4-455c-96c7-6a18d2a79108" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000038.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-7e61c5c6-f567-4076-8849-13b95f8480ca" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000039.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-7a1951bf-f4c2-42b4-bc81-94e1926f4e16" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000040.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-f6f4964b-c154-40e9-83fd-fe5d04a012e3" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000041.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ed544132-b2c0-4b27-9634-548c51e26fba" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000042.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-731e6680-b401-433a-a6a5-83893a6c0931" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000043.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-dc59eeea-5a01-47e3-abcf-c792fca631e8" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000044.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-89e20efe-9a93-408d-b9e4-8012170e3ad2" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000045.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-ecf12a29-46e9-4e60-9845-5b55e21047a7" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000046.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-14d3f51f-34c7-43c6-beb2-5f4a14f951c0" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000047.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-73865454-abdc-442c-926b-a683a95f60c2" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000048.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-671a91e3-825b-45c2-a49d-6582553e20fc" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000049.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-52b1eeea-1c20-4c2d-acb6-d3e9b034f31d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000050.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-c0ada9af-aa3a-4f8e-a2b9-854011c2264d" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000051.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e6ee758e-77ba-4240-bb10-77b2a1224c60" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000052.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-86637335-c39b-40dc-a34a-a16d0691a6cc" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000053.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-58101f6b-8415-41b3-82af-2ceaeff6b8af" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000054.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-3fbaa32b-0eec-4ea2-8b6a-101bba8f04b5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000055.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-2c7cdd06-1fd8-46f9-a365-fb94485aa8f5" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000056.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d8733255-2adf-4aff-b36f-aab992204ee6" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000057.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-47fc97d7-69d3-4f42-a0fe-fbcaab1eeee3" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000058.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d129b5b0-2c47-42ce-ba91-34933c4b37eb" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000059.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-68604658-3190-4191-82d7-938fb4b9676c" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000060.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-62a0d11c-255f-4127-9502-43c66de74c88" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000061.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-c8a1e0ec-d880-43d4-99d1-a032c421abc7" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000062.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-78c387a4-c6e4-4e95-9d58-3dab321fdfce" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000063.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-a2c99e09-dc2c-4dd3-8e2e-ad82c94b43be" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000064.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-14ecb481-728c-4f07-9901-aa760f7416bf" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000065.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-25195e7f-1097-48a5-b9ad-bb8424b22362" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000066.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e3bcd10e-9b96-4ab2-b50b-94e48e70cf8b" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000067.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-d70c70c7-beca-437e-874b-16dde3437e34" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000068.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-6ba031a5-71ea-4571-8e05-0ed873524e7f" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000069.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-3f808da4-b3f5-44fa-bafa-892c04b25acc" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000070.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-e999cb41-2b9c-4fb4-a2c5-bbd80dbbe101" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000071.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-88b74b5e-3f6d-4bcb-86f2-d5d20b3e552e" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000072.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-5909d661-7263-49d0-be1c-7f30cd7bd460" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000073.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-31f8ca9a-2b3e-48ac-a432-5e3a323d0c97" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000074.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-8a6b4e7d-e23e-4cd7-ab9c-425f2be2d558" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000075.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-252c87cf-8ece-4f23-93f0-529d117cdbf3" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000076.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-888db067-7642-4afe-b23a-4396434ca3e4" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000077.tif.thumbnail.jpg"/>
+              </mets:file>
+              <mets:file ID="uuid-003058b7-85d7-43bb-b2e1-e874c47e3e81" MIMETYPE="image/jpeg">
+                <mets:FLocat LOCTYPE="URL" xlink:href="https://digital.slub-dresden.de/data/kitodo/codedrm_280742827/codedrm_280742827_tif/jpegs/00000078.tif.thumbnail.jpg"/>
+              </mets:file>
+            </mets:fileGrp>
+          </mets:fileSec>
+          <mets:structMap TYPE="PHYSICAL">
+            <mets:div TYPE="physSequence" ID="PHYS_0000">
+              <mets:fptr FILEID="FULLDOWNLOAD"/>
+              <mets:div ID="PHYS_0001" TYPE="page" ORDER="1" ORDERLABEL="1">
+                <mets:fptr FILEID="uuid-d072de56-4157-4a1b-a83c-fe6e52befa0d"/>
+                <mets:fptr FILEID="uuid-65241c5c-346b-458f-8a61-3ad1420ee9c1"/>
+                <mets:fptr FILEID="uuid-6eb9d8b1-6fa6-43bd-8738-b17e2bb40e7c"/>
+                <mets:fptr FILEID="uuid-f9403403-140f-42b2-bd6e-80002603f762"/>
+              </mets:div>
+              <mets:div ID="PHYS_0002" TYPE="page" ORDER="2" ORDERLABEL="2">
+                <mets:fptr FILEID="uuid-ca99d2b9-0e92-4e07-8a61-045d4f250dc4"/>
+                <mets:fptr FILEID="uuid-ba52fea1-1001-432f-844b-265bd4e6ebed"/>
+                <mets:fptr FILEID="uuid-809a96b6-d21d-4824-91b9-7f22f28454e8"/>
+                <mets:fptr FILEID="uuid-40478464-ec1c-46f1-8146-c00ff6a7be68"/>
+              </mets:div>
+              <mets:div ID="PHYS_0003" TYPE="page" ORDER="3" ORDERLABEL="3">
+                <mets:fptr FILEID="uuid-f23a6a51-6574-47e6-a518-57afe6591c3c"/>
+                <mets:fptr FILEID="uuid-766b380d-a814-4c9c-a06e-a67727d8b241"/>
+                <mets:fptr FILEID="uuid-6ad5722d-48d1-46b0-853a-ab8f09bf5460"/>
+                <mets:fptr FILEID="uuid-282842cd-93a4-4269-9d08-2e3157e345bf"/>
+              </mets:div>
+              <mets:div ID="PHYS_0004" TYPE="page" ORDER="4" ORDERLABEL="4">
+                <mets:fptr FILEID="uuid-43e78cf0-bf78-455a-9683-210087bc896d"/>
+                <mets:fptr FILEID="uuid-40ec5ecd-9880-48f6-a401-8e831aaf774d"/>
+                <mets:fptr FILEID="uuid-6a73c8c8-f8c1-4471-afb3-1a330dd5527f"/>
+                <mets:fptr FILEID="uuid-035f9c9c-152d-4004-bbce-aedfdb9f6ef2"/>
+              </mets:div>
+              <mets:div ID="PHYS_0005" TYPE="page" ORDER="5" ORDERLABEL="5">
+                <mets:fptr FILEID="uuid-c6603e63-dd8d-405d-9018-cce6c3e20aa3"/>
+                <mets:fptr FILEID="uuid-3d3fffe7-90b3-4b44-9aab-ae93e031248e"/>
+                <mets:fptr FILEID="uuid-58dd3362-1876-4399-b3c9-c1b18fd0302f"/>
+                <mets:fptr FILEID="uuid-e46fe555-f92e-44fe-9609-28294c8a9b57"/>
+              </mets:div>
+              <mets:div ID="PHYS_0006" TYPE="page" ORDER="6" ORDERLABEL="6">
+                <mets:fptr FILEID="uuid-ec29cf38-632f-47e8-adff-46274c35557b"/>
+                <mets:fptr FILEID="uuid-fa376b8b-4dc9-473b-99fd-ef276c8a1eb5"/>
+                <mets:fptr FILEID="uuid-a67893df-c1fd-4e96-ae28-a7dfef1b95c9"/>
+                <mets:fptr FILEID="uuid-c5d3b9fa-3898-4282-b1a6-bbb1fd3b2515"/>
+              </mets:div>
+              <mets:div ID="PHYS_0007" TYPE="page" ORDER="7" ORDERLABEL="7">
+                <mets:fptr FILEID="uuid-11f7f98c-cf83-4a4a-b9b4-72617d8f777d"/>
+                <mets:fptr FILEID="uuid-52e0b37c-76f8-4d8e-9228-58698c32c55a"/>
+                <mets:fptr FILEID="uuid-80b17d41-e320-46df-a1a9-415f1e4e97bf"/>
+                <mets:fptr FILEID="uuid-f2caef63-99c6-4104-826e-05f0355e6839"/>
+              </mets:div>
+              <mets:div ID="PHYS_0008" TYPE="page" ORDER="8" ORDERLABEL="8">
+                <mets:fptr FILEID="uuid-0856c410-25d9-4c26-930d-ead6071a81e6"/>
+                <mets:fptr FILEID="uuid-0b39f4f7-0555-4fe0-88cf-7832e6393a28"/>
+                <mets:fptr FILEID="uuid-7840b11c-48b0-48a7-99f3-a0e1dbe7d47b"/>
+                <mets:fptr FILEID="uuid-71d1e696-adc1-4c9c-8132-881bc5b7fdcb"/>
+              </mets:div>
+              <mets:div ID="PHYS_0009" TYPE="page" ORDER="9" ORDERLABEL="9">
+                <mets:fptr FILEID="uuid-6dec67a4-3286-42a9-bfa7-5b7a108f3e05"/>
+                <mets:fptr FILEID="uuid-af38d26b-fee9-43a6-9231-6c61f0eda397"/>
+                <mets:fptr FILEID="uuid-36bd97ac-0744-4d41-8425-f1d5d1d86641"/>
+                <mets:fptr FILEID="uuid-9c1b8c3c-1f08-45b0-8c81-3eb58ccbb23e"/>
+              </mets:div>
+              <mets:div ID="PHYS_0010" TYPE="page" ORDER="10" ORDERLABEL="10">
+                <mets:fptr FILEID="uuid-46aa6896-5f40-4232-b412-e4f25628536e"/>
+                <mets:fptr FILEID="uuid-a6fc0e0f-3d71-4425-a6a5-449ea74f91ec"/>
+                <mets:fptr FILEID="uuid-062565a9-ae0d-400c-8a94-459198712f28"/>
+                <mets:fptr FILEID="uuid-7c562bc7-77b8-47ee-b90a-10972d1a1124"/>
+              </mets:div>
+              <mets:div ID="PHYS_0011" TYPE="page" ORDER="11" ORDERLABEL="11">
+                <mets:fptr FILEID="uuid-86a74f52-7042-413e-9a64-936f4f447973"/>
+                <mets:fptr FILEID="uuid-173f7b68-bbf7-4d65-9569-0f403a31d889"/>
+                <mets:fptr FILEID="uuid-e9c87c67-552a-4b7e-9458-e8666bae1bef"/>
+                <mets:fptr FILEID="uuid-aaf054e9-e9c5-42a8-92e9-1060902589a0"/>
+              </mets:div>
+              <mets:div ID="PHYS_0012" TYPE="page" ORDER="12" ORDERLABEL="12">
+                <mets:fptr FILEID="uuid-8fa63cd8-ebf7-4e24-a975-c0cc3ec780d5"/>
+                <mets:fptr FILEID="uuid-98d9fe0a-7a76-4ed8-a942-7c1988ffc923"/>
+                <mets:fptr FILEID="uuid-1e0acf6f-79b5-49eb-a3ce-fd3d15a43fe7"/>
+                <mets:fptr FILEID="uuid-d6e662bc-50f5-41c4-b5e2-4c6ddd87981a"/>
+              </mets:div>
+              <mets:div ID="PHYS_0013" TYPE="page" ORDER="13" ORDERLABEL="13">
+                <mets:fptr FILEID="uuid-35adb349-6473-44ea-b6fe-5e0333a4a03e"/>
+                <mets:fptr FILEID="uuid-e1758bbd-5ce7-42dc-a459-3eab6fa75b81"/>
+                <mets:fptr FILEID="uuid-d328bb70-55c3-4631-8dc2-9eb02b57c52a"/>
+                <mets:fptr FILEID="uuid-abc40dac-c646-4c23-a533-9225ae4571ef"/>
+              </mets:div>
+              <mets:div ID="PHYS_0014" TYPE="page" ORDER="14" ORDERLABEL="14">
+                <mets:fptr FILEID="uuid-f8a35d1e-68aa-4352-8895-b608f65d1568"/>
+                <mets:fptr FILEID="uuid-db2b3baa-caa5-4152-a5f6-716d3e0d7199"/>
+                <mets:fptr FILEID="uuid-fa620e0d-7b99-42f3-83ad-43ebf7376352"/>
+                <mets:fptr FILEID="uuid-ab518449-1420-45a4-adf0-6eb273ad7d9d"/>
+              </mets:div>
+              <mets:div ID="PHYS_0015" TYPE="page" ORDER="15" ORDERLABEL="15">
+                <mets:fptr FILEID="uuid-73731d00-0d25-4f68-834a-941f054231a5"/>
+                <mets:fptr FILEID="uuid-b7663da1-65ca-4f80-b6f0-cbf9370f6f3e"/>
+                <mets:fptr FILEID="uuid-01e1f175-e83c-43fa-93e0-bd03752f57ad"/>
+                <mets:fptr FILEID="uuid-cb5254d9-86fc-476c-ad97-829b79df25ff"/>
+              </mets:div>
+              <mets:div ID="PHYS_0016" TYPE="page" ORDER="16" ORDERLABEL="16">
+                <mets:fptr FILEID="uuid-48a855cb-74d2-4120-b254-c2df8d115d84"/>
+                <mets:fptr FILEID="uuid-cd65fcaa-20cd-42c2-9e66-79549030e151"/>
+                <mets:fptr FILEID="uuid-6adbb70a-2f8b-491e-ae5c-a42c8fc949eb"/>
+                <mets:fptr FILEID="uuid-2d9b723e-e33b-4714-8d14-805458c22935"/>
+              </mets:div>
+              <mets:div ID="PHYS_0017" TYPE="page" ORDER="17" ORDERLABEL="17">
+                <mets:fptr FILEID="uuid-211e9b55-ea24-4621-8d57-0e600b07c34e"/>
+                <mets:fptr FILEID="uuid-e1978a75-d08f-4021-bdae-8eb197ec257e"/>
+                <mets:fptr FILEID="uuid-38a14f32-ddea-477b-9518-dfadf052de75"/>
+                <mets:fptr FILEID="uuid-885f4537-23b9-4e42-8360-bba7c8ea6fe8"/>
+              </mets:div>
+              <mets:div ID="PHYS_0018" TYPE="page" ORDER="18" ORDERLABEL="18">
+                <mets:fptr FILEID="uuid-18651d84-7b4c-4f9b-a2ba-a26970df273b"/>
+                <mets:fptr FILEID="uuid-3515b710-db8a-40be-8d72-5e2c170c963a"/>
+                <mets:fptr FILEID="uuid-74373131-50df-4c61-976a-63196bff892b"/>
+                <mets:fptr FILEID="uuid-0cf9ae2b-ac2c-4bd8-be03-05a0c9217a12"/>
+              </mets:div>
+              <mets:div ID="PHYS_0019" TYPE="page" ORDER="19" ORDERLABEL="19">
+                <mets:fptr FILEID="uuid-82c95cd9-420b-4595-9d7e-58f5a24e3456"/>
+                <mets:fptr FILEID="uuid-dd003d3e-0df1-47be-9131-0b03509562ba"/>
+                <mets:fptr FILEID="uuid-9b211f0c-49a7-464a-89d5-abe1b821779f"/>
+                <mets:fptr FILEID="uuid-d2cecff3-089a-4cae-9100-df0b9c073bc4"/>
+              </mets:div>
+              <mets:div ID="PHYS_0020" TYPE="page" ORDER="20" ORDERLABEL="20">
+                <mets:fptr FILEID="uuid-9a68260e-3e71-4293-a7c5-00a78a371545"/>
+                <mets:fptr FILEID="uuid-84f7bfe7-857b-4dd6-92ff-790cb612f42d"/>
+                <mets:fptr FILEID="uuid-ca5fdf5f-6b10-4cf7-b3ed-47201b7ce7ce"/>
+                <mets:fptr FILEID="uuid-7a1b39d3-5c33-473f-9871-8c51cd9aba46"/>
+              </mets:div>
+              <mets:div ID="PHYS_0021" TYPE="page" ORDER="21" ORDERLABEL="21">
+                <mets:fptr FILEID="uuid-e784f672-7156-4494-948a-03d402e2ac1b"/>
+                <mets:fptr FILEID="uuid-ef418ed1-8adc-4650-aea9-b5513ab47cdf"/>
+                <mets:fptr FILEID="uuid-deb40629-879c-49b1-8ac6-dcd249d814a1"/>
+                <mets:fptr FILEID="uuid-db7beba6-4a45-4e9e-83b5-45e2aa6381bf"/>
+              </mets:div>
+              <mets:div ID="PHYS_0022" TYPE="page" ORDER="22" ORDERLABEL="22">
+                <mets:fptr FILEID="uuid-d234f766-058f-4f76-9c29-f3d1b07a96da"/>
+                <mets:fptr FILEID="uuid-7cb41eca-26d7-4421-a902-21e0ef7a2c35"/>
+                <mets:fptr FILEID="uuid-f4fc42a4-a76b-4c11-b0de-4a88f812d453"/>
+                <mets:fptr FILEID="uuid-71edc2aa-51f3-44d5-933b-46dbb0c93597"/>
+              </mets:div>
+              <mets:div ID="PHYS_0023" TYPE="page" ORDER="23" ORDERLABEL="23">
+                <mets:fptr FILEID="uuid-98809d4c-50a5-46a2-ac52-4cee9bd18ba9"/>
+                <mets:fptr FILEID="uuid-ee0dc110-7efc-458f-b9c0-fb1857d7e964"/>
+                <mets:fptr FILEID="uuid-5dbd6c38-50db-4f54-9e02-07a8c58fd9de"/>
+                <mets:fptr FILEID="uuid-fb268f95-c609-4711-bf3f-e2b79f8764c6"/>
+              </mets:div>
+              <mets:div ID="PHYS_0024" TYPE="page" ORDER="24" ORDERLABEL="24">
+                <mets:fptr FILEID="uuid-92892c51-55a1-4445-82a5-275ea40cd139"/>
+                <mets:fptr FILEID="uuid-13d0c491-2e30-4c09-912e-32c7c3c9aef5"/>
+                <mets:fptr FILEID="uuid-5cc3839b-af06-43a4-8812-9c784aec8f50"/>
+                <mets:fptr FILEID="uuid-3c9c4f89-a00a-45c5-ae1c-dcb11b52c875"/>
+              </mets:div>
+              <mets:div ID="PHYS_0025" TYPE="page" ORDER="25" ORDERLABEL="25">
+                <mets:fptr FILEID="uuid-3087a6dc-c7d6-44b8-9756-e0047c339d57"/>
+                <mets:fptr FILEID="uuid-e322a95b-fe2a-4c09-afef-8106b9907c6f"/>
+                <mets:fptr FILEID="uuid-1935885d-a900-4631-8d6c-de5cb7f4cf65"/>
+                <mets:fptr FILEID="uuid-0eabb0a6-0102-4cb2-9d25-8baa2ecb36f1"/>
+              </mets:div>
+              <mets:div ID="PHYS_0026" TYPE="page" ORDER="26" ORDERLABEL="26">
+                <mets:fptr FILEID="uuid-2d7c8f9c-5c0d-4a86-ab30-f1ea4937d97a"/>
+                <mets:fptr FILEID="uuid-ae1ee5a1-a570-4c1c-9da3-1cce569f0f87"/>
+                <mets:fptr FILEID="uuid-f9cc5b1b-f1c8-4982-a375-bb106edb0aef"/>
+                <mets:fptr FILEID="uuid-043b3065-c9b1-4875-a4ef-95c68a2b3341"/>
+              </mets:div>
+              <mets:div ID="PHYS_0027" TYPE="page" ORDER="27" ORDERLABEL="27">
+                <mets:fptr FILEID="uuid-f5a144f6-df0a-44f5-952e-2b90d7183edc"/>
+                <mets:fptr FILEID="uuid-6644c466-b4b2-48d2-a89e-79b80e7911c6"/>
+                <mets:fptr FILEID="uuid-b7e76692-0962-44b4-bef5-2b95ea96f240"/>
+                <mets:fptr FILEID="uuid-b51a5ba1-3ac4-4360-a30b-9c4a8234096d"/>
+              </mets:div>
+              <mets:div ID="PHYS_0028" TYPE="page" ORDER="28" ORDERLABEL="28">
+                <mets:fptr FILEID="uuid-cfc37605-80c1-404a-9cd7-eee0fb39542c"/>
+                <mets:fptr FILEID="uuid-173293d6-c6b0-4ba8-89b0-63261a454b38"/>
+                <mets:fptr FILEID="uuid-10b3e91d-8a3c-49c5-bb20-4bb4232cb3b1"/>
+                <mets:fptr FILEID="uuid-9d5eb0c7-fab8-4300-bcdc-e03b86449fdf"/>
+              </mets:div>
+              <mets:div ID="PHYS_0029" TYPE="page" ORDER="29" ORDERLABEL="[0]">
+                <mets:fptr FILEID="uuid-8deec869-1573-4714-bf24-a4b07e73c073"/>
+                <mets:fptr FILEID="uuid-531b508e-009b-4282-b017-c0c4e075e91b"/>
+                <mets:fptr FILEID="uuid-393b7698-3a14-4cf6-ab42-2318d50b39bf"/>
+                <mets:fptr FILEID="uuid-57251199-24a2-49d3-84f5-e1ef5061a391"/>
+              </mets:div>
+              <mets:div ID="PHYS_0030" TYPE="page" ORDER="30" ORDERLABEL="[0]">
+                <mets:fptr FILEID="uuid-f423e871-679e-4171-af35-b7ed74c392e4"/>
+                <mets:fptr FILEID="uuid-dc2a5663-ad3c-4bec-bca0-6a1fa0ad9c1e"/>
+                <mets:fptr FILEID="uuid-8128d90b-735e-4b0b-88b2-904904f47455"/>
+                <mets:fptr FILEID="uuid-1a753f26-98f0-4f93-aab4-062dac736210"/>
+              </mets:div>
+              <mets:div ID="PHYS_0031" TYPE="page" ORDER="31" ORDERLABEL="[0]">
+                <mets:fptr FILEID="uuid-5c174fb4-133d-4830-a86d-99dae2429747"/>
+                <mets:fptr FILEID="uuid-8d072361-79fa-46f8-ac33-d3d24c284893"/>
+                <mets:fptr FILEID="uuid-ef4c7b7a-9747-4cc1-8fd3-8f3ba1b39059"/>
+                <mets:fptr FILEID="uuid-9c01bc34-828f-45d7-9cb0-fb1217799cb8"/>
+              </mets:div>
+              <mets:div ID="PHYS_0032" TYPE="page" ORDER="32" ORDERLABEL="29">
+                <mets:fptr FILEID="uuid-bc9f0732-888d-4a4b-8abe-645c3504b873"/>
+                <mets:fptr FILEID="uuid-2ea4d9c8-55bb-468c-b4c8-3ce0201e97b0"/>
+                <mets:fptr FILEID="uuid-22483213-eea6-4a6c-8a8e-896f41a98df7"/>
+                <mets:fptr FILEID="uuid-5a329bc2-7aa3-4234-a69f-a4d4ac836879"/>
+              </mets:div>
+              <mets:div ID="PHYS_0033" TYPE="page" ORDER="33" ORDERLABEL="30">
+                <mets:fptr FILEID="uuid-1362f7de-a150-4414-b7e5-af386399b3f3"/>
+                <mets:fptr FILEID="uuid-f3f2e6ec-b27a-44c5-92b2-eef4a8aa3a88"/>
+                <mets:fptr FILEID="uuid-776e1717-fe66-4b24-91cd-5a0d0a99ad71"/>
+                <mets:fptr FILEID="uuid-097bba86-08b3-49e7-9f06-98915cf0060f"/>
+              </mets:div>
+              <mets:div ID="PHYS_0034" TYPE="page" ORDER="34" ORDERLABEL="31">
+                <mets:fptr FILEID="uuid-f91d4749-44e5-4bf1-80b4-e2dedc62c655"/>
+                <mets:fptr FILEID="uuid-5dff307e-c558-4669-9fa5-f418055e2abb"/>
+                <mets:fptr FILEID="uuid-e15fea2a-006a-4fa0-ac72-42a426269828"/>
+                <mets:fptr FILEID="uuid-ccc2afc0-a48d-45ce-a486-3c7bf4d00d49"/>
+              </mets:div>
+              <mets:div ID="PHYS_0035" TYPE="page" ORDER="35" ORDERLABEL="32">
+                <mets:fptr FILEID="uuid-7c2cb7f8-2b83-4e05-bfff-3db8cac0c33d"/>
+                <mets:fptr FILEID="uuid-6ba75f45-bbc6-4173-9ae8-7efa8d14840c"/>
+                <mets:fptr FILEID="uuid-e92e1947-6ac7-48d5-8aef-79fbb87e814d"/>
+                <mets:fptr FILEID="uuid-62c68d6b-64cc-4ea3-823e-ded501c7541a"/>
+              </mets:div>
+              <mets:div ID="PHYS_0036" TYPE="page" ORDER="36" ORDERLABEL="33">
+                <mets:fptr FILEID="uuid-62122a4b-d8ad-4d4c-822e-924f208340b5"/>
+                <mets:fptr FILEID="uuid-07fe5542-62e9-438c-b0db-1ddd37a7f8ed"/>
+                <mets:fptr FILEID="uuid-d76ddfad-7901-4702-ae60-165380816e67"/>
+                <mets:fptr FILEID="uuid-4ab61f1d-7b63-4914-a2aa-06685016c883"/>
+              </mets:div>
+              <mets:div ID="PHYS_0037" TYPE="page" ORDER="37" ORDERLABEL="34">
+                <mets:fptr FILEID="uuid-a4e3fb52-3187-4afa-8ecf-c880f0bbf22b"/>
+                <mets:fptr FILEID="uuid-6cdf9e8f-b35c-442f-8d8b-0f93e816173a"/>
+                <mets:fptr FILEID="uuid-322b664f-82d9-4356-9516-c8d0aeea8ab0"/>
+                <mets:fptr FILEID="uuid-38e89521-3020-4e38-a43b-97b9cd87d805"/>
+              </mets:div>
+              <mets:div ID="PHYS_0038" TYPE="page" ORDER="38" ORDERLABEL="35">
+                <mets:fptr FILEID="uuid-8ec4dc36-3240-43d1-a17f-e6ad161785e0"/>
+                <mets:fptr FILEID="uuid-b51d4928-06d4-455c-96c7-6a18d2a79108"/>
+                <mets:fptr FILEID="uuid-4150f1ea-89a3-4d1b-9091-aa24896d14b0"/>
+                <mets:fptr FILEID="uuid-4fda3944-5b33-4a61-8321-f7f807eb1243"/>
+              </mets:div>
+              <mets:div ID="PHYS_0039" TYPE="page" ORDER="39" ORDERLABEL="36">
+                <mets:fptr FILEID="uuid-9da62220-6eaa-46af-a82b-a5a64131a1ab"/>
+                <mets:fptr FILEID="uuid-7e61c5c6-f567-4076-8849-13b95f8480ca"/>
+                <mets:fptr FILEID="uuid-5baae9ac-ed2d-4910-973c-c8b448975b3b"/>
+                <mets:fptr FILEID="uuid-cf6cbacf-5c3b-49fc-931e-b10f213a249b"/>
+              </mets:div>
+              <mets:div ID="PHYS_0040" TYPE="page" ORDER="40" ORDERLABEL="37">
+                <mets:fptr FILEID="uuid-a972c3c0-2f3e-41e0-a0fd-c3b41795c6bb"/>
+                <mets:fptr FILEID="uuid-7a1951bf-f4c2-42b4-bc81-94e1926f4e16"/>
+                <mets:fptr FILEID="uuid-3f0bd1b4-984f-4aad-ac1c-ba543bb3cb67"/>
+                <mets:fptr FILEID="uuid-7d03eaa2-df45-4fe2-b2b5-6595322cf18c"/>
+              </mets:div>
+              <mets:div ID="PHYS_0041" TYPE="page" ORDER="41" ORDERLABEL="38">
+                <mets:fptr FILEID="uuid-95f82e91-1d34-4573-b408-eac5960e31ec"/>
+                <mets:fptr FILEID="uuid-f6f4964b-c154-40e9-83fd-fe5d04a012e3"/>
+                <mets:fptr FILEID="uuid-af92b0a3-8ab0-4a24-a177-871bd846dde9"/>
+                <mets:fptr FILEID="uuid-a9761a42-f868-46a4-b252-7f16311d8470"/>
+              </mets:div>
+              <mets:div ID="PHYS_0042" TYPE="page" ORDER="42" ORDERLABEL="39">
+                <mets:fptr FILEID="uuid-2e2b048c-2dbd-4d01-9cc3-0ca76c665f4c"/>
+                <mets:fptr FILEID="uuid-ed544132-b2c0-4b27-9634-548c51e26fba"/>
+                <mets:fptr FILEID="uuid-c8f22c17-71fc-457c-875d-a44ed0127af7"/>
+                <mets:fptr FILEID="uuid-5d90fa9a-f406-45e4-a816-d0a2c3c6c745"/>
+              </mets:div>
+              <mets:div ID="PHYS_0043" TYPE="page" ORDER="43" ORDERLABEL="40">
+                <mets:fptr FILEID="uuid-55ae6b70-36bb-4441-8a5c-f503b0990313"/>
+                <mets:fptr FILEID="uuid-731e6680-b401-433a-a6a5-83893a6c0931"/>
+                <mets:fptr FILEID="uuid-b96240e4-a273-4355-b1cc-78d3d538790a"/>
+                <mets:fptr FILEID="uuid-ad8159b5-1f27-4022-8134-0c5acb74207a"/>
+              </mets:div>
+              <mets:div ID="PHYS_0044" TYPE="page" ORDER="44" ORDERLABEL="41">
+                <mets:fptr FILEID="uuid-a503edad-b578-439e-a84c-0a4ae09f5943"/>
+                <mets:fptr FILEID="uuid-dc59eeea-5a01-47e3-abcf-c792fca631e8"/>
+                <mets:fptr FILEID="uuid-90f60665-ff03-4635-9b32-73408eb094d9"/>
+                <mets:fptr FILEID="uuid-85fd99eb-566c-4ce6-bbfb-81ad79271dd6"/>
+              </mets:div>
+              <mets:div ID="PHYS_0045" TYPE="page" ORDER="45" ORDERLABEL="42">
+                <mets:fptr FILEID="uuid-1feef55f-45ea-4ccd-a3f3-d1bb7a805625"/>
+                <mets:fptr FILEID="uuid-89e20efe-9a93-408d-b9e4-8012170e3ad2"/>
+                <mets:fptr FILEID="uuid-1ce5d044-c460-4c25-81aa-07003ec45144"/>
+                <mets:fptr FILEID="uuid-894cc19b-4534-40db-ba80-ad6fa9a2da66"/>
+              </mets:div>
+              <mets:div ID="PHYS_0046" TYPE="page" ORDER="46" ORDERLABEL="43">
+                <mets:fptr FILEID="uuid-3e770a54-45c2-4e6b-a77c-532275190585"/>
+                <mets:fptr FILEID="uuid-ecf12a29-46e9-4e60-9845-5b55e21047a7"/>
+                <mets:fptr FILEID="uuid-40637f9f-8082-4b54-b2c1-4ba139dc2b81"/>
+                <mets:fptr FILEID="uuid-aeb825ca-11ed-4c8c-856b-65f7e811f8f2"/>
+              </mets:div>
+              <mets:div ID="PHYS_0047" TYPE="page" ORDER="47" ORDERLABEL="44">
+                <mets:fptr FILEID="uuid-10c0922e-7b30-459e-a3c5-7c5908b07091"/>
+                <mets:fptr FILEID="uuid-14d3f51f-34c7-43c6-beb2-5f4a14f951c0"/>
+                <mets:fptr FILEID="uuid-74d684fa-9add-4028-93db-b0f6d2e5f8e8"/>
+                <mets:fptr FILEID="uuid-a1be0540-53ad-4d25-b5ff-5387a2e5ced0"/>
+              </mets:div>
+              <mets:div ID="PHYS_0048" TYPE="page" ORDER="48" ORDERLABEL="45">
+                <mets:fptr FILEID="uuid-092cd475-614c-486d-811f-7298ffc12130"/>
+                <mets:fptr FILEID="uuid-73865454-abdc-442c-926b-a683a95f60c2"/>
+                <mets:fptr FILEID="uuid-3f86a219-9d92-4df8-ac93-0e6fb0bc91b3"/>
+                <mets:fptr FILEID="uuid-6492e271-aedd-469e-9411-23dc9ce85018"/>
+              </mets:div>
+              <mets:div ID="PHYS_0049" TYPE="page" ORDER="49" ORDERLABEL="46">
+                <mets:fptr FILEID="uuid-c9051441-787a-4266-b355-1aaa31ae3c3a"/>
+                <mets:fptr FILEID="uuid-671a91e3-825b-45c2-a49d-6582553e20fc"/>
+                <mets:fptr FILEID="uuid-32fb097a-8aca-4fbb-9289-bc82967507b8"/>
+                <mets:fptr FILEID="uuid-b2685c50-c030-4ad6-a505-b68a2a40d2a1"/>
+              </mets:div>
+              <mets:div ID="PHYS_0050" TYPE="page" ORDER="50" ORDERLABEL="47">
+                <mets:fptr FILEID="uuid-a46fb979-fe8d-4ca5-89ca-be89fed7318c"/>
+                <mets:fptr FILEID="uuid-52b1eeea-1c20-4c2d-acb6-d3e9b034f31d"/>
+                <mets:fptr FILEID="uuid-bc98f943-05b2-449d-9aa6-80b7c2ea00a0"/>
+                <mets:fptr FILEID="uuid-a949f91b-9d71-462b-ac89-2298730d0f8c"/>
+              </mets:div>
+              <mets:div ID="PHYS_0051" TYPE="page" ORDER="51" ORDERLABEL="48">
+                <mets:fptr FILEID="uuid-35974a83-4b42-4f31-b2f2-f443adf33973"/>
+                <mets:fptr FILEID="uuid-c0ada9af-aa3a-4f8e-a2b9-854011c2264d"/>
+                <mets:fptr FILEID="uuid-f30212e3-f405-4ba6-bbae-3bfa16121bcc"/>
+                <mets:fptr FILEID="uuid-0a1de0ec-2729-4708-8814-004df90e7425"/>
+              </mets:div>
+              <mets:div ID="PHYS_0052" TYPE="page" ORDER="52" ORDERLABEL="49">
+                <mets:fptr FILEID="uuid-7a75395d-17cd-47be-ab32-ffe9b5e0533d"/>
+                <mets:fptr FILEID="uuid-e6ee758e-77ba-4240-bb10-77b2a1224c60"/>
+                <mets:fptr FILEID="uuid-6eaada22-8d4c-4193-8b85-83199b98ff86"/>
+                <mets:fptr FILEID="uuid-9b0ad5dd-fe1f-4f8d-85bc-5b1fd1f8218c"/>
+              </mets:div>
+              <mets:div ID="PHYS_0053" TYPE="page" ORDER="53" ORDERLABEL="50">
+                <mets:fptr FILEID="uuid-6e5a3ff4-2180-4a89-a614-e6cb131a53f1"/>
+                <mets:fptr FILEID="uuid-86637335-c39b-40dc-a34a-a16d0691a6cc"/>
+                <mets:fptr FILEID="uuid-d01dbc92-afc5-4837-b890-202de1f41630"/>
+                <mets:fptr FILEID="uuid-2457e670-38eb-46d6-9b1b-0538254e27a5"/>
+              </mets:div>
+              <mets:div ID="PHYS_0054" TYPE="page" ORDER="54" ORDERLABEL="51">
+                <mets:fptr FILEID="uuid-ebc1cdd3-2e96-41a1-a4a8-0bcb1c9eec4c"/>
+                <mets:fptr FILEID="uuid-58101f6b-8415-41b3-82af-2ceaeff6b8af"/>
+                <mets:fptr FILEID="uuid-5ece9d8f-e17f-4ee0-bc46-fff4ef4381a5"/>
+                <mets:fptr FILEID="uuid-8ba3d815-1768-4a21-bac6-68c90b086523"/>
+              </mets:div>
+              <mets:div ID="PHYS_0055" TYPE="page" ORDER="55" ORDERLABEL="52">
+                <mets:fptr FILEID="uuid-1b8eb134-5ac7-4aed-b511-f810f3c6bdd7"/>
+                <mets:fptr FILEID="uuid-3fbaa32b-0eec-4ea2-8b6a-101bba8f04b5"/>
+                <mets:fptr FILEID="uuid-fbe64bce-1618-441d-9a8f-9474b643bf8b"/>
+                <mets:fptr FILEID="uuid-80102fa2-d7fc-4e84-ab2e-9229165fa66a"/>
+              </mets:div>
+              <mets:div ID="PHYS_0056" TYPE="page" ORDER="56" ORDERLABEL="53">
+                <mets:fptr FILEID="uuid-f300f5d2-ae29-41bd-b967-a90e2d29ded9"/>
+                <mets:fptr FILEID="uuid-2c7cdd06-1fd8-46f9-a365-fb94485aa8f5"/>
+                <mets:fptr FILEID="uuid-cc5d5c31-0e69-4dac-a46c-ada581c42572"/>
+                <mets:fptr FILEID="uuid-ec2225fe-f7df-48e2-a464-6d0878d27404"/>
+              </mets:div>
+              <mets:div ID="PHYS_0057" TYPE="page" ORDER="57" ORDERLABEL="54">
+                <mets:fptr FILEID="uuid-84f54c85-3252-426f-ad7a-5d8e128aea33"/>
+                <mets:fptr FILEID="uuid-d8733255-2adf-4aff-b36f-aab992204ee6"/>
+                <mets:fptr FILEID="uuid-6a58ccbe-32f1-49a3-aca4-de8376abaeb5"/>
+                <mets:fptr FILEID="uuid-6ccda116-f291-4ede-90b9-cc81a0044dbe"/>
+              </mets:div>
+              <mets:div ID="PHYS_0058" TYPE="page" ORDER="58" ORDERLABEL="55">
+                <mets:fptr FILEID="uuid-03c3b496-e108-4dda-b739-6f521d2a0676"/>
+                <mets:fptr FILEID="uuid-47fc97d7-69d3-4f42-a0fe-fbcaab1eeee3"/>
+                <mets:fptr FILEID="uuid-24181d7f-9443-4993-8fe0-8f9037069eeb"/>
+                <mets:fptr FILEID="uuid-60b85cbf-8a65-4d1d-adea-61d960431fcf"/>
+              </mets:div>
+              <mets:div ID="PHYS_0059" TYPE="page" ORDER="59" ORDERLABEL="56">
+                <mets:fptr FILEID="uuid-f0d64f17-4d22-44db-8749-7e161c190776"/>
+                <mets:fptr FILEID="uuid-d129b5b0-2c47-42ce-ba91-34933c4b37eb"/>
+                <mets:fptr FILEID="uuid-999f872d-3067-422a-964c-f757101fad8e"/>
+                <mets:fptr FILEID="uuid-38f11d0c-781d-41c6-9f2d-4dd258180b51"/>
+              </mets:div>
+              <mets:div ID="PHYS_0060" TYPE="page" ORDER="60" ORDERLABEL="57">
+                <mets:fptr FILEID="uuid-902ae1bf-b373-427f-ac83-ea9a2b9bfc37"/>
+                <mets:fptr FILEID="uuid-68604658-3190-4191-82d7-938fb4b9676c"/>
+                <mets:fptr FILEID="uuid-183a4027-f589-4427-b1e2-d1329ff5996b"/>
+                <mets:fptr FILEID="uuid-672a35e5-4731-450f-946a-35ff7cd1f769"/>
+              </mets:div>
+              <mets:div ID="PHYS_0061" TYPE="page" ORDER="61" ORDERLABEL="58">
+                <mets:fptr FILEID="uuid-8cb1c799-ec01-479f-b7a7-cc68b2783d60"/>
+                <mets:fptr FILEID="uuid-62a0d11c-255f-4127-9502-43c66de74c88"/>
+                <mets:fptr FILEID="uuid-d487cf63-164d-4e41-bca3-d39ebb9de883"/>
+                <mets:fptr FILEID="uuid-64e4ac8f-c954-46a3-bd54-46be3ff932f8"/>
+              </mets:div>
+              <mets:div ID="PHYS_0062" TYPE="page" ORDER="62" ORDERLABEL="59">
+                <mets:fptr FILEID="uuid-ac4bbf2e-5100-4289-a4a2-8ba77e4f9778"/>
+                <mets:fptr FILEID="uuid-c8a1e0ec-d880-43d4-99d1-a032c421abc7"/>
+                <mets:fptr FILEID="uuid-f9c901c6-a9ba-49db-b03e-f2d3ad6e6cd2"/>
+                <mets:fptr FILEID="uuid-870f90bd-1cfd-4d6d-a6e2-277a97cdc3cd"/>
+              </mets:div>
+              <mets:div ID="PHYS_0063" TYPE="page" ORDER="63" ORDERLABEL="60">
+                <mets:fptr FILEID="uuid-7acd4bcd-7d87-4361-9c2f-8f7c1fdf0c59"/>
+                <mets:fptr FILEID="uuid-78c387a4-c6e4-4e95-9d58-3dab321fdfce"/>
+                <mets:fptr FILEID="uuid-361dde22-cd87-4ff8-9a82-85119e19fc0b"/>
+                <mets:fptr FILEID="uuid-dce7d132-8fca-4c8a-a358-3d197a9eb102"/>
+              </mets:div>
+              <mets:div ID="PHYS_0064" TYPE="page" ORDER="64" ORDERLABEL="[0]">
+                <mets:fptr FILEID="uuid-9e7efb8f-235a-43bd-8aaf-810d724b3acc"/>
+                <mets:fptr FILEID="uuid-a2c99e09-dc2c-4dd3-8e2e-ad82c94b43be"/>
+                <mets:fptr FILEID="uuid-69c2e21f-497f-46bb-9e44-a08cbd07c45f"/>
+                <mets:fptr FILEID="uuid-60b0a485-da07-4951-8dc0-02ac7b2e6a72"/>
+              </mets:div>
+              <mets:div ID="PHYS_0065" TYPE="page" ORDER="65" ORDERLABEL="61">
+                <mets:fptr FILEID="uuid-6bc35d1d-f249-4378-b94f-74e72ce2cf29"/>
+                <mets:fptr FILEID="uuid-14ecb481-728c-4f07-9901-aa760f7416bf"/>
+                <mets:fptr FILEID="uuid-d6f5befa-e4f6-4419-a1bf-c8e327f06ac9"/>
+                <mets:fptr FILEID="uuid-c2568628-cc6b-4bbd-824f-d02acdd1fcb2"/>
+              </mets:div>
+              <mets:div ID="PHYS_0066" TYPE="page" ORDER="66" ORDERLABEL="62">
+                <mets:fptr FILEID="uuid-101d6956-a229-4808-a8ec-c1b1d907b89a"/>
+                <mets:fptr FILEID="uuid-25195e7f-1097-48a5-b9ad-bb8424b22362"/>
+                <mets:fptr FILEID="uuid-205cbd6e-5ff7-4904-a81f-f7a9e951d206"/>
+                <mets:fptr FILEID="uuid-7b258046-0560-4bbe-8338-286321a08d41"/>
+              </mets:div>
+              <mets:div ID="PHYS_0067" TYPE="page" ORDER="67" ORDERLABEL="63">
+                <mets:fptr FILEID="uuid-18173127-83a2-43e9-8edb-58cf781b1143"/>
+                <mets:fptr FILEID="uuid-e3bcd10e-9b96-4ab2-b50b-94e48e70cf8b"/>
+                <mets:fptr FILEID="uuid-163cfb62-641f-4bc6-af20-e5e5b0a45da1"/>
+                <mets:fptr FILEID="uuid-089a5c68-6e09-48e8-92e9-af71ec296aef"/>
+              </mets:div>
+              <mets:div ID="PHYS_0068" TYPE="page" ORDER="68" ORDERLABEL="64">
+                <mets:fptr FILEID="uuid-ae8f071b-ea79-4135-a783-9f74157ec3fa"/>
+                <mets:fptr FILEID="uuid-d70c70c7-beca-437e-874b-16dde3437e34"/>
+                <mets:fptr FILEID="uuid-33d6cd23-e5e1-4f52-a5ae-2b86b3c3f6b5"/>
+                <mets:fptr FILEID="uuid-96ab792c-e583-4dd7-a6d6-15e6bbab34aa"/>
+              </mets:div>
+              <mets:div ID="PHYS_0069" TYPE="page" ORDER="69" ORDERLABEL="65">
+                <mets:fptr FILEID="uuid-f28bba8b-1437-4e28-a90a-09d71a868601"/>
+                <mets:fptr FILEID="uuid-6ba031a5-71ea-4571-8e05-0ed873524e7f"/>
+                <mets:fptr FILEID="uuid-3fa3a025-f1be-4a4b-8f6e-1f1e6743fefe"/>
+                <mets:fptr FILEID="uuid-972e0a09-c643-45e4-913a-8005a0622ccb"/>
+              </mets:div>
+              <mets:div ID="PHYS_0070" TYPE="page" ORDER="70" ORDERLABEL="66">
+                <mets:fptr FILEID="uuid-4696a412-335e-44be-9ab9-2f26dc2cfccf"/>
+                <mets:fptr FILEID="uuid-3f808da4-b3f5-44fa-bafa-892c04b25acc"/>
+                <mets:fptr FILEID="uuid-badfbcc0-f9ad-46b0-83e8-40a992342edd"/>
+                <mets:fptr FILEID="uuid-9f8bf44b-cdc8-423c-9389-186a7e9c54a4"/>
+              </mets:div>
+              <mets:div ID="PHYS_0071" TYPE="page" ORDER="71" ORDERLABEL="67">
+                <mets:fptr FILEID="uuid-e6acf554-774d-40df-9084-3aa3a866b646"/>
+                <mets:fptr FILEID="uuid-e999cb41-2b9c-4fb4-a2c5-bbd80dbbe101"/>
+                <mets:fptr FILEID="uuid-7174008f-2224-4ae2-baa6-2f35102f5a30"/>
+                <mets:fptr FILEID="uuid-95a13296-d917-47bb-adcf-7cce55fdca4f"/>
+              </mets:div>
+              <mets:div ID="PHYS_0072" TYPE="page" ORDER="72" ORDERLABEL="68">
+                <mets:fptr FILEID="uuid-abb231b4-d3b4-4f3b-9cda-64cc8ea5cf73"/>
+                <mets:fptr FILEID="uuid-88b74b5e-3f6d-4bcb-86f2-d5d20b3e552e"/>
+                <mets:fptr FILEID="uuid-59eaab40-cb07-42b9-ba92-75758dd12c3c"/>
+                <mets:fptr FILEID="uuid-3d07a819-ca1c-4547-84a4-8c9fc5345fbc"/>
+              </mets:div>
+              <mets:div ID="PHYS_0073" TYPE="page" ORDER="73" ORDERLABEL="69">
+                <mets:fptr FILEID="uuid-69039b29-079a-4416-a0aa-1a0ba4b35d32"/>
+                <mets:fptr FILEID="uuid-5909d661-7263-49d0-be1c-7f30cd7bd460"/>
+                <mets:fptr FILEID="uuid-ff74b5d3-ea7b-47fc-98f3-d1633adbaf6b"/>
+                <mets:fptr FILEID="uuid-26715045-a395-4a4e-8247-926c522bfd16"/>
+              </mets:div>
+              <mets:div ID="PHYS_0074" TYPE="page" ORDER="74" ORDERLABEL="70">
+                <mets:fptr FILEID="uuid-bf2a0c94-83e9-44cd-8e95-1c6396f082d6"/>
+                <mets:fptr FILEID="uuid-31f8ca9a-2b3e-48ac-a432-5e3a323d0c97"/>
+                <mets:fptr FILEID="uuid-c76556da-8b8b-4d91-9b45-fd5c7c40786c"/>
+                <mets:fptr FILEID="uuid-d1e3c8ef-6f41-470e-ba12-fb6a06a7e44b"/>
+              </mets:div>
+              <mets:div ID="PHYS_0075" TYPE="page" ORDER="75" ORDERLABEL="71">
+                <mets:fptr FILEID="uuid-8ee78ed7-124e-4fb4-b6af-b82b6a91f3e5"/>
+                <mets:fptr FILEID="uuid-8a6b4e7d-e23e-4cd7-ab9c-425f2be2d558"/>
+                <mets:fptr FILEID="uuid-8fb3ad79-c46b-4044-bd04-3290aad7ac10"/>
+                <mets:fptr FILEID="uuid-0ef533ef-4595-40ce-83dd-a876b306368d"/>
+              </mets:div>
+              <mets:div ID="PHYS_0076" TYPE="page" ORDER="76" ORDERLABEL="72">
+                <mets:fptr FILEID="uuid-ced4a74a-e420-4d1a-a62e-2ee89597161b"/>
+                <mets:fptr FILEID="uuid-252c87cf-8ece-4f23-93f0-529d117cdbf3"/>
+                <mets:fptr FILEID="uuid-7e6460c5-2bf2-4f15-8267-5f8a41d34fa5"/>
+                <mets:fptr FILEID="uuid-ccbfb1c2-d1e9-424a-aa1b-0c5a960a0b1c"/>
+              </mets:div>
+              <mets:div ID="PHYS_0077" TYPE="page" ORDER="77" ORDERLABEL="73">
+                <mets:fptr FILEID="uuid-fee90489-359c-458e-a2ea-41c0b0541ff6"/>
+                <mets:fptr FILEID="uuid-888db067-7642-4afe-b23a-4396434ca3e4"/>
+                <mets:fptr FILEID="uuid-d639d206-b03f-4c40-bea8-e4100e73defd"/>
+                <mets:fptr FILEID="uuid-8e9276e6-8239-468f-b429-ec0f7a8375f6"/>
+              </mets:div>
+              <mets:div ID="PHYS_0078" TYPE="page" ORDER="78" ORDERLABEL="74">
+                <mets:fptr FILEID="uuid-899d3e22-6e94-4c58-a1a7-94ed10e0b81b"/>
+                <mets:fptr FILEID="uuid-003058b7-85d7-43bb-b2e1-e874c47e3e81"/>
+                <mets:fptr FILEID="uuid-6a2d1334-6a75-46cc-8c91-113e50b5ce7d"/>
+                <mets:fptr FILEID="uuid-d03f6e58-e26d-4084-b62e-cbce4fff8f52"/>
+              </mets:div>
+            </mets:div>
+          </mets:structMap>
+          <mets:structMap TYPE="LOGICAL">
+            <mets:div ID="LOG_0000" LABEL="Codex Dresdensis - Mscr.Dresd.R.310" ORDERLABEL="Codex Dresdensis - Mscr.Dresd.R.310" DMDID="uuid-017a6d80-fde9-3445-a239-bc86ba0c9f14" ADMID="AMD" TYPE="manuscript">
+              <mets:div ID="LOG_0001" LABEL="1-3: Die Bekleidung der Götterfiguren" ORDERLABEL="1-3: Die Bekleidung der Götterfiguren" DMDID="uuid-349aaab5-14aa-3cb1-a8f0-d673996c45cc" TYPE="other" ORDER="1"/>
+              <mets:div ID="LOG_0002" LABEL="4-15: Einleitung: Anrufung der Götter; Vorbereitung von Prophezeiungen" ORDERLABEL="4-15: Einleitung: Anrufung der Götter; Vorbereitung von Prophezeiungen" DMDID="uuid-75a7f51c-0493-3860-8bed-12adf2882b2e" TYPE="other" ORDER="2"/>
+              <mets:div ID="LOG_0003" LABEL="16-23: Die Mondgöttin; Krankheit und Geburt" ORDERLABEL="16-23: Die Mondgöttin; Krankheit und Geburt" DMDID="uuid-76157dfe-172d-3087-9203-6ae6809c2cb5" TYPE="other" ORDER="3"/>
+              <mets:div ID="LOG_0004" LABEL="24: Venustafel" ORDERLABEL="24: Venustafel" DMDID="uuid-9d866665-94c2-3bc6-9298-ee9b44b8947c" TYPE="other" ORDER="4"/>
+              <mets:div ID="LOG_0005" LABEL="25-28: Zeremonien zu Beginn des Neuen Jahres" ORDERLABEL="25-28: Zeremonien zu Beginn des Neuen Jahres" DMDID="uuid-5550ea93-b326-37ec-ab29-afd2c43a7ecf" TYPE="other" ORDER="5"/>
+              <mets:div ID="LOG_0006" LABEL="29-45: Speiseopfer für den Regengott" ORDERLABEL="29-45: Speiseopfer für den Regengott" DMDID="uuid-08f3c7fb-7fd6-33f9-a282-531781923e9d" TYPE="other" ORDER="6">
+                <mets:div ID="LOG_0007" LABEL="42c-45c: Die Reisen des Regengottes" ORDERLABEL="42c-45c: Die Reisen des Regengottes" DMDID="uuid-c0f27d42-d114-3d6c-895a-8bfb6b5f6154" TYPE="other" ORDER="1">
+                  <mets:div ID="LOG_0008" LABEL="43b-45b: Marstafel" ORDERLABEL="43b-45b: Marstafel" DMDID="uuid-04c693c1-bb12-3fab-872e-1842420d7777" TYPE="other" ORDER="1">
+                    <mets:div ID="LOG_0009" LABEL="45a: Das arithmetische Jahr zu 364 Tagen" ORDERLABEL="45a: Das arithmetische Jahr zu 364 Tagen" DMDID="uuid-524960b3-12e0-3464-86a4-8f05c3418937" TYPE="other" ORDER="1"/>
+                  </mets:div>
+                </mets:div>
+              </mets:div>
+              <mets:div ID="LOG_0010" LABEL="46-50: Venustafeln" ORDERLABEL="46-50: Venustafeln" DMDID="uuid-2830c02c-9b3d-341e-b9d0-31d43d8af684" TYPE="other" ORDER="7"/>
+              <mets:div ID="LOG_0011" LABEL="51-58: Eklipse-Tafeln" ORDERLABEL="51-58: Eklipse-Tafeln" DMDID="uuid-b6cf1e58-29a9-3a16-9a91-f0998a104007" TYPE="other" ORDER="8"/>
+              <mets:div ID="LOG_0012" LABEL="58-59: Multiplikationstafeln: Vielfache von 78" ORDERLABEL="58-59: Multiplikationstafeln: Vielfache von 78" DMDID="uuid-afd93245-05cd-3145-b28f-84601a5bf627" TYPE="other" ORDER="9"/>
+              <mets:div ID="LOG_0013" LABEL="60: Eine K‘atun-Prophezeiung" ORDERLABEL="60: Eine K‘atun-Prophezeiung" DMDID="uuid-6abe16e8-103a-3064-b710-f550a179f662" TYPE="other" ORDER="10"/>
+              <mets:div ID="LOG_0014" LABEL="61-73: Schlangenzahlen; die Säulen des Kosmos; Manifestationen des Regengottes" ORDERLABEL="61-73: Schlangenzahlen; die Säulen des Kosmos; Manifestationen des Regengottes" DMDID="uuid-5d6c0447-4562-3d61-b052-a19a449f5f71" TYPE="other" ORDER="11"/>
+              <mets:div ID="LOG_0015" LABEL="74: Die Große Flut" ORDERLABEL="74: Die Große Flut" DMDID="uuid-be55e14c-8adf-3654-b855-20fbb0bf2394" TYPE="other" ORDER="12"/>
+            </mets:div>
+          </mets:structMap>
+          <mets:structLink>
+            <mets:smLink xlink:to="PHYS_0001" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0002" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0003" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0004" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0005" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0006" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0007" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0008" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0009" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0010" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0011" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0012" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0013" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0014" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0015" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0016" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0017" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0018" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0019" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0020" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0021" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0022" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0023" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0024" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0025" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0026" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0027" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0028" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0029" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0030" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0031" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0032" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0033" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0034" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0035" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0036" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0037" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0038" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0039" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0040" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0041" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0042" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0043" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0044" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0045" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0046" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0047" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0048" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0049" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0050" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0051" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0052" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0053" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0054" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0055" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0056" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0057" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0058" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0059" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0060" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0061" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0062" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0063" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0064" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0065" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0066" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0067" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0068" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0069" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0070" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0071" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0072" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0073" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0074" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0075" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0076" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0077" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0078" xlink:from="LOG_0000"/>
+            <mets:smLink xlink:to="PHYS_0001" xlink:from="LOG_0001"/>
+            <mets:smLink xlink:to="PHYS_0002" xlink:from="LOG_0001"/>
+            <mets:smLink xlink:to="PHYS_0003" xlink:from="LOG_0001"/>
+            <mets:smLink xlink:to="PHYS_0004" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0005" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0006" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0007" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0008" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0009" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0010" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0011" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0012" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0013" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0014" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0015" xlink:from="LOG_0002"/>
+            <mets:smLink xlink:to="PHYS_0016" xlink:from="LOG_0003"/>
+            <mets:smLink xlink:to="PHYS_0017" xlink:from="LOG_0003"/>
+            <mets:smLink xlink:to="PHYS_0018" xlink:from="LOG_0003"/>
+            <mets:smLink xlink:to="PHYS_0019" xlink:from="LOG_0003"/>
+            <mets:smLink xlink:to="PHYS_0020" xlink:from="LOG_0003"/>
+            <mets:smLink xlink:to="PHYS_0021" xlink:from="LOG_0003"/>
+            <mets:smLink xlink:to="PHYS_0022" xlink:from="LOG_0003"/>
+            <mets:smLink xlink:to="PHYS_0023" xlink:from="LOG_0003"/>
+            <mets:smLink xlink:to="PHYS_0024" xlink:from="LOG_0004"/>
+            <mets:smLink xlink:to="PHYS_0025" xlink:from="LOG_0005"/>
+            <mets:smLink xlink:to="PHYS_0026" xlink:from="LOG_0005"/>
+            <mets:smLink xlink:to="PHYS_0027" xlink:from="LOG_0005"/>
+            <mets:smLink xlink:to="PHYS_0028" xlink:from="LOG_0005"/>
+            <mets:smLink xlink:to="PHYS_0032" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0033" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0034" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0035" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0036" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0037" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0038" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0039" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0040" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0041" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0042" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0043" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0044" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0045" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0046" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0047" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0048" xlink:from="LOG_0006"/>
+            <mets:smLink xlink:to="PHYS_0045" xlink:from="LOG_0007"/>
+            <mets:smLink xlink:to="PHYS_0046" xlink:from="LOG_0007"/>
+            <mets:smLink xlink:to="PHYS_0047" xlink:from="LOG_0007"/>
+            <mets:smLink xlink:to="PHYS_0048" xlink:from="LOG_0007"/>
+            <mets:smLink xlink:to="PHYS_0046" xlink:from="LOG_0008"/>
+            <mets:smLink xlink:to="PHYS_0047" xlink:from="LOG_0008"/>
+            <mets:smLink xlink:to="PHYS_0048" xlink:from="LOG_0008"/>
+            <mets:smLink xlink:to="PHYS_0048" xlink:from="LOG_0009"/>
+            <mets:smLink xlink:to="PHYS_0049" xlink:from="LOG_0010"/>
+            <mets:smLink xlink:to="PHYS_0050" xlink:from="LOG_0010"/>
+            <mets:smLink xlink:to="PHYS_0051" xlink:from="LOG_0010"/>
+            <mets:smLink xlink:to="PHYS_0052" xlink:from="LOG_0010"/>
+            <mets:smLink xlink:to="PHYS_0053" xlink:from="LOG_0010"/>
+            <mets:smLink xlink:to="PHYS_0054" xlink:from="LOG_0011"/>
+            <mets:smLink xlink:to="PHYS_0055" xlink:from="LOG_0011"/>
+            <mets:smLink xlink:to="PHYS_0056" xlink:from="LOG_0011"/>
+            <mets:smLink xlink:to="PHYS_0057" xlink:from="LOG_0011"/>
+            <mets:smLink xlink:to="PHYS_0058" xlink:from="LOG_0011"/>
+            <mets:smLink xlink:to="PHYS_0059" xlink:from="LOG_0011"/>
+            <mets:smLink xlink:to="PHYS_0060" xlink:from="LOG_0011"/>
+            <mets:smLink xlink:to="PHYS_0061" xlink:from="LOG_0011"/>
+            <mets:smLink xlink:to="PHYS_0061" xlink:from="LOG_0012"/>
+            <mets:smLink xlink:to="PHYS_0062" xlink:from="LOG_0012"/>
+            <mets:smLink xlink:to="PHYS_0063" xlink:from="LOG_0013"/>
+            <mets:smLink xlink:to="PHYS_0065" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0066" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0067" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0068" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0069" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0070" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0071" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0072" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0073" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0074" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0075" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0076" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0077" xlink:from="LOG_0014"/>
+            <mets:smLink xlink:to="PHYS_0078" xlink:from="LOG_0015"/>
+          </mets:structLink>
+        </mets:mets>
+      </metadata>
+    </record>
+  </GetRecord>
+</OAI-PMH>
