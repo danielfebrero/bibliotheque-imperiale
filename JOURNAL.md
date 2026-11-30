@@ -51,3 +51,7 @@ Cinq autres unités et dix fichiers de conservation (32 160 536 octets). Les
 Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les reproductions NARA de la feuille Zimmermann et les fichiers EpiDoc sont identifiés par version. [Nomenclature, copies déposées et commits](Nomenclature-T04.md) · [Pistes issues de la collecte](registre-tour-04.csv)
 
 [Inventaire du Tour 04](Nomenclature-T04.md).
+
+## Tour 05 · 30 novembre 2026
+
+- [M06 · Cherokee Phoenix · deuxième numéro](fonds/M06-cherokee-phoenix-1828-02-28/README.md). Les quatre pages en JPEG IIIF à pleine définition, octet pour octet.
