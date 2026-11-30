@@ -2,7 +2,7 @@
 
 Fonds documentaire de Dani · état au 30 novembre 2026.
 
-Le catalogue principal compte 41 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
+Le catalogue principal compte 42 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -53,3 +53,7 @@ Cinq unités et dix copies de conservation ont rejoint le fonds. Le numéro inau
 
 - [M06 · Cherokee Phoenix · deuxième numéro](fonds/M06-cherokee-phoenix-1828-02-28/README.md)
 - [M07 · Cherokee Phoenix · troisième numéro](fonds/M07-cherokee-phoenix-1828-03-06/README.md)
+
+## Versements complémentaires du 30 novembre 2026
+
+- [F05 · Tombouctou · le calcul dans la science astronomique](fonds/F05-tombouctou-calcul-astronomique/README.md)
