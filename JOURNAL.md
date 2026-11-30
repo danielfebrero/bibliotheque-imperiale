@@ -67,3 +67,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [L01 · Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](fonds/textes-libertes-et-cooperation-2026-11-30/kant-principes-et-paix-1837.pdf). Fac-similé de l’exemplaire remis, 491 vues, conservé octet pour octet.
 
 - [L02 · Charte des Nations Unies et Statut de la Cour internationale de Justice](fonds/textes-libertes-et-cooperation-2026-11-30/charte-nations-unies.pdf). Copie certifiée conforme de 54 vues, identique au PDF remis et au fichier du dépositaire.
+
+- [L03 · Déclaration universelle des droits de l’homme](fonds/textes-libertes-et-cooperation-2026-11-30/declaration-universelle-1948-fr.pdf). Exemplaire français remis, 8 pages, conservé octet pour octet.
