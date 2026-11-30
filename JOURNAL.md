@@ -23,3 +23,5 @@ La notice `LIRE-MOI.md` et le fichier `SOURCES.md` sont conservés avec le lot. 
 ## Suite du Tour 02 · 30 novembre 2026
 
 - [B03 · Les Soviétiques et Berlin, mémorandum à George Shultz](fonds/B03-berlin-1986/README.md) · Division TEI complète d284, tirée de la révision `07d3b195e27c6ccf52bf142383cc46780fb00764` du volume officiel, avec déclarations d’espaces de noms pour une lecture autonome. Cette analyse américaine éclaire les tensions sur la circulation diplomatique à Berlin et les désaccords de lecture visibles dans les annotations marginales.
+
+- [M01 · Codex de Huexotzinco, huit planches de 1531](fonds/M01-huexotzinco/README.md) · Fac-similé PDF institutionnel de huit pages, conservé octet pour octet. Les planches couvrent la série publiée sous cette cote numérique. Le texte judiciaire espagnol associé est une autre composante du dossier. Les huit feuilles d’amate font entrer dans le dossier d’un procès colonial le propre relevé des tributs de la communauté nahua.
