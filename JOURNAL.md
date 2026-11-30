@@ -89,3 +89,7 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [C08 · Tchernobyl · le rapport d’urgence soviétique du 26 avril 1986](fonds/C08-tchernobyl-rapport-urgent-sovietique/README.md). Deux fichiers du même feuillet soviétique, identifiés par la signature, le numéro du document et le guide de la Library of Congress. Cette acquisition documente la piste T06-03.
 
 - [C09 · Tchernobyl · l’allocution de Gorbatchev transmise aux Nations Unies](fonds/C09-tchernobyl-gorbatchev-onu/README.md). A/41/339 est versé dans les six langues officielles. La nomenclature met en regard les dates du rapport soviétique initial, de l’offre américaine, des premières estimations, du retour de mission de l’AIEA et de l’allocution publique.
+
+## 30 novembre 2026 · Tour 07
+
+- [B06 · William Perwich à Lord Arlington · la dépêche chiffrée de Paris](fonds/B06-perwich-paris-1670/README.md). Grille de 500 signes, relecture de 414 signes traçables, passages en clair et trois pages de l’édition de 1903. La p. 83 de 1903 omet le passage chiffré. La relecture reproduit l’ordre des colonnes et conserve les lectures incertaines.
