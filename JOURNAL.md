@@ -61,3 +61,7 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [D05 · The Oxyrhynchus Papyri · édition originale du volume IV](fonds/D05-oxyrhynchus-papyri-IV-1904/README.md). Le PDF intégral de 346 vues en deux fragments binaires. Le réassemblage restitue le fichier Internet Archive à l’octet près.
 
 - [F04 · Codex maya de Dresde · tables de Vénus](fonds/F04-dresde-tables-de-venus/README.md). Six JPEG originaux de haute définition et un index qui relie les 78 vues du PDF à leurs JPEG source.
+
+## Libertés, responsabilité et coopération internationale · 30 novembre 2026
+
+- [L01 · Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](fonds/textes-libertes-et-cooperation-2026-11-30/kant-principes-et-paix-1837.pdf). Fac-similé de l’exemplaire remis, 491 vues, conservé octet pour octet.
