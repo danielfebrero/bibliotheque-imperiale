@@ -9,6 +9,7 @@ Versement du 30 novembre 2026.
 | L03 | Déclaration universelle des droits de l’homme | [PDF · 8 vues](declaration-universelle-1948-fr.pdf) | [Texte français, Haut-Commissariat aux droits de l’homme](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
 | L04 | Principes de Nuremberg · rapport de la Commission du droit international | [PDF · 30 vues](rapport-a-1316-1950-principes-nuremberg-fr.pdf) | [Rapport A/1316, Bibliothèque numérique de l’ONU](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
 | L05 | Traité sur l’espace extra-atmosphérique | [PDF · 64 vues](traite-espace-1967-unts-610.pdf) | [Recueil des traités, fichier anglais](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
+| L06 | Résolution 2625 (XXV) · relations amicales et coopération entre les États | [PDF · 4 vues](resolution-ag-2625-1970-records.pdf) | [Notice et versions linguistiques, Bibliothèque numérique de l’ONU](https://digitallibrary.un.org/record/202170?ln=fr) |
 
 ## L01 · Kant · Principes métaphysiques du droit et Projet de paix perpétuelle
 
@@ -47,6 +48,12 @@ RTNU, vol. 610, nº 8843. Le fichier du Recueil en 64 vues, identique à l’exe
 Texte officiel du traité. Crédit au Recueil des traités des Nations Unies pour la reproduction historique.
 
 [Notice du traité et textes authentiques, Nations Unies](https://treaties.un.org/Pages/showDetails.aspx?clang=_fr&objid=0800000280128cbd)
+
+## L06 · Résolution 2625 (XXV) · relations amicales et coopération entre les États
+
+A/RES/2625(XXV) · A/8028, p. 121–124. Extrait anglais de quatre pages des Documents officiels, conservé octet pour octet. Les quatre vues reproduisent les pages 121 à 124 du recueil. Elles contiennent la résolution et sa déclaration annexée. Le PDF remis dispose d’une couche OCR et son empreinte diffère de celle du PDF anglais lié dans la notice de l’ONU.
+
+Documents officiels de l’Assemblée générale. Crédit aux Nations Unies.
 
 ## Intégrité
 

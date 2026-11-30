@@ -73,3 +73,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [L04 · Principes de Nuremberg · rapport de la Commission du droit international](fonds/textes-libertes-et-cooperation-2026-11-30/rapport-a-1316-1950-principes-nuremberg-fr.pdf). Rapport officiel français complet, 30 vues, conservé tel que téléchargé.
 
 - [L05 · Traité sur l’espace extra-atmosphérique](fonds/textes-libertes-et-cooperation-2026-11-30/traite-espace-1967-unts-610.pdf). Le fichier du Recueil en 64 vues, identique à l’exemplaire remis.
+
+- [L06 · Résolution 2625 (XXV) · relations amicales et coopération entre les États](fonds/textes-libertes-et-cooperation-2026-11-30/resolution-ag-2625-1970-records.pdf). Extrait anglais de quatre pages des Documents officiels, conservé octet pour octet.
