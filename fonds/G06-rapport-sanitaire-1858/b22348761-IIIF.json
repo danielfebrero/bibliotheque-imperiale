@@ -1,0 +1,3118 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://iiif.wellcomecollection.org/presentation/v2/b22348761",
+  "@type": "sc:Manifest",
+  "label": "A report on the sanitary condition of the Army : particularly during the late war with Russia / by a non-commissioner.",
+  "metadata": [
+    {
+      "label": "Publication/creation",
+      "value": "[London] : [publisher not identified], [1858]"
+    },
+    {
+      "label": "Physical description",
+      "value": "40 pages ; 22 cm"
+    },
+    {
+      "label": "Contributors",
+      "value": "Non-Commissioner.; Royal College of Surgeons of England"
+    },
+    {
+      "label": "Type/technique",
+      "value": "Electronic books"
+    },
+    {
+      "label": "Subjects",
+      "value": "Military Hygiene; Crimean War"
+    },
+    {
+      "label": "Attribution",
+      "value": "Royal College of Surgeons"
+    },
+    {
+      "label": "Full conditions of use",
+      "value": "<span>This work has been identified as being free of known restrictions under copyright law, including all related and neighbouring rights and is being made available under the <a target=\"_top\" href=\"http://creativecommons.org/publicdomain/mark/1.0/\">Creative Commons, Public Domain Mark</a>.<br/><br/>You can copy, modify, distribute and perform the work, even for commercial purposes, without asking permission.</span>"
+    },
+    {
+      "label": "Repository",
+      "value": "<img src='https://iiif.wellcomecollection.org/partners/rcse-logo.png' alt='Royal College of Surgeons' /><br/><br/>This material has been provided by The Royal College of Surgeons of England. The original may be consulted at The Royal College of Surgeons of England."
+    }
+  ],
+  "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0003.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0003.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+  "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "logo": "https://iiif.wellcomecollection.org/logos/wellcome-collection-black.png",
+  "related": {
+    "@id": "https://wellcomecollection.org/works/fcrss8ga",
+    "format": "text/html",
+    "label": "A report on the sanitary condition of the Army : particularly during the late war with Russia / by a non-commissioner."
+  },
+  "seeAlso": {
+    "@id": "https://api.wellcomecollection.org/catalogue/v2/works/fcrss8ga",
+    "profile": "https://api.wellcomecollection.org/catalogue/v2/context.json",
+    "format": "application/json",
+    "label": "Wellcome Collection Catalogue API"
+  },
+  "service": [
+    {
+      "@context": "http://iiif.io/api/search/0/context.json",
+      "@id": "https://iiif.wellcomecollection.org/search/v0/b22348761",
+      "profile": "http://iiif.io/api/search/0/search",
+      "label": "Search within this manifest",
+      "service": {
+        "@id": "https://iiif.wellcomecollection.org/search/autocomplete/v1/b22348761",
+        "profile": "http://iiif.io/api/search/0/autocomplete",
+        "label": "Autocomplete words in this manifest"
+      }
+    },
+    {
+      "@context": "http://universalviewer.io/context.json",
+      "@id": "http://wellcomelibrary.org/service/trackingLabels/b22348761",
+      "profile": "http://universalviewer.io/tracking-extensions-profile",
+      "trackingLabel": "Format: Monograph, Institution: Royal College of Surgeons, Identifier: b22348761, Digicode: digrcs, Collection code: n/a"
+    },
+    {
+      "@context": "http://wellcomelibrary.org/ld/iiif-ext/0/context.json",
+      "@id": "https://wellcomelibrary.org/iiif/b22348761/access-control-hints-service",
+      "profile": "http://wellcomelibrary.org/ld/iiif-ext/access-control-hints",
+      "accessHint": "open"
+    }
+  ],
+  "sequences": [
+    {
+      "@id": "https://iiif.wellcomecollection.org/presentation/v2/b22348761/sequences/s0",
+      "@type": "sc:Sequence",
+      "label": "Sequence s0",
+      "rendering": [
+        {
+          "@id": "https://iiif.wellcomecollection.org/pdf/b22348761",
+          "label": "View as PDF",
+          "format": "application/pdf"
+        },
+        {
+          "@id": "https://api.wellcomecollection.org/text/v1/b22348761",
+          "label": "View raw text",
+          "format": "text/plain"
+        }
+      ],
+      "viewingHint": "paged",
+      "canvases": [
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0003.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0003.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0003.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0003.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0003.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0003.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0003.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0003.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0003.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page  -"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0004.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0004.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0004.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0004.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0004.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0004.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0004.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0004.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0004.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page  -"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0005.jp2",
+          "@type": "sc:Canvas",
+          "label": "-",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0005.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0005.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0005.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0005.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0005.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0005.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0005.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0005.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page  -"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0006.jp2",
+          "@type": "sc:Canvas",
+          "label": "4",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0006.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0006.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0006.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0006.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0006.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0006.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0006.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0006.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 4"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0007.jp2",
+          "@type": "sc:Canvas",
+          "label": "5",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0007.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0007.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0007.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0007.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0007.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0007.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0007.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0007.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 5"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0008.jp2",
+          "@type": "sc:Canvas",
+          "label": "6",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0008.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0008.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0008.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0008.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0008.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0008.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0008.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0008.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 6"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0009.jp2",
+          "@type": "sc:Canvas",
+          "label": "7",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0009.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0009.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0009.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0009.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0009.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0009.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0009.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0009.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 7"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0010.jp2",
+          "@type": "sc:Canvas",
+          "label": "8",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0010.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0010.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0010.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0010.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0010.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0010.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0010.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0010.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 8"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0011.jp2",
+          "@type": "sc:Canvas",
+          "label": "9",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0011.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0011.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0011.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0011.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0011.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0011.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0011.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0011.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 9"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0012.jp2",
+          "@type": "sc:Canvas",
+          "label": "10",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0012.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0012.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0012.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0012.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0012.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0012.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0012.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0012.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 10"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0013.jp2",
+          "@type": "sc:Canvas",
+          "label": "11",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0013.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0013.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0013.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0013.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0013.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0013.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0013.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0013.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 11"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0014.jp2",
+          "@type": "sc:Canvas",
+          "label": "12",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0014.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0014.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0014.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0014.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0014.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0014.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0014.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0014.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 12"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0015.jp2",
+          "@type": "sc:Canvas",
+          "label": "13",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0015.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0015.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0015.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0015.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0015.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0015.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0015.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0015.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 13"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0016.jp2",
+          "@type": "sc:Canvas",
+          "label": "14",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0016.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0016.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0016.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0016.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0016.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0016.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0016.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0016.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 14"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0017.jp2",
+          "@type": "sc:Canvas",
+          "label": "15",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0017.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0017.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0017.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0017.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0017.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0017.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0017.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0017.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 15"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0018.jp2",
+          "@type": "sc:Canvas",
+          "label": "16",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0018.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0018.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0018.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0018.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0018.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0018.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0018.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0018.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 16"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0019.jp2",
+          "@type": "sc:Canvas",
+          "label": "17",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0019.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0019.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0019.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0019.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0019.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0019.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0019.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0019.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 17"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0020.jp2",
+          "@type": "sc:Canvas",
+          "label": "18",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0020.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0020.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0020.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0020.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0020.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0020.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0020.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0020.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 18"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0021.jp2",
+          "@type": "sc:Canvas",
+          "label": "19",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0021.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0021.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0021.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0021.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0021.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0021.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0021.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0021.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 19"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0022.jp2",
+          "@type": "sc:Canvas",
+          "label": "20",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0022.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0022.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0022.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0022.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0022.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0022.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0022.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0022.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 20"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0023.jp2",
+          "@type": "sc:Canvas",
+          "label": "21",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0023.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0023.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0023.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0023.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0023.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0023.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0023.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0023.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 21"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0024.jp2",
+          "@type": "sc:Canvas",
+          "label": "22",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0024.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0024.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0024.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0024.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0024.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0024.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0024.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0024.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 22"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0025.jp2",
+          "@type": "sc:Canvas",
+          "label": "23",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0025.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0025.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0025.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0025.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0025.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0025.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0025.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0025.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 23"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0026.jp2",
+          "@type": "sc:Canvas",
+          "label": "24",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0026.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0026.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0026.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0026.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0026.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0026.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0026.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0026.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 24"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0027.jp2",
+          "@type": "sc:Canvas",
+          "label": "25",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0027.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0027.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0027.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0027.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0027.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0027.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0027.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0027.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 25"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0028.jp2",
+          "@type": "sc:Canvas",
+          "label": "26",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0028.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0028.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0028.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0028.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0028.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0028.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0028.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0028.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 26"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0029.jp2",
+          "@type": "sc:Canvas",
+          "label": "27",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0029.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0029.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0029.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0029.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0029.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0029.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0029.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0029.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 27"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0030.jp2",
+          "@type": "sc:Canvas",
+          "label": "28",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0030.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0030.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0030.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0030.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0030.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0030.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0030.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0030.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 28"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0031.jp2",
+          "@type": "sc:Canvas",
+          "label": "29",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0031.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0031.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0031.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0031.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0031.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0031.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0031.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0031.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 29"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0032.jp2",
+          "@type": "sc:Canvas",
+          "label": "30",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0032.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0032.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0032.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0032.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0032.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0032.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0032.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0032.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 30"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0033.jp2",
+          "@type": "sc:Canvas",
+          "label": "31",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0033.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0033.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0033.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0033.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0033.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0033.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0033.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0033.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 31"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0034.jp2",
+          "@type": "sc:Canvas",
+          "label": "32",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0034.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0034.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0034.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0034.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0034.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0034.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0034.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0034.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 32"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0035.jp2",
+          "@type": "sc:Canvas",
+          "label": "33",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0035.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0035.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0035.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0035.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0035.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0035.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0035.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0035.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 33"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0036.jp2",
+          "@type": "sc:Canvas",
+          "label": "34",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0036.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0036.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0036.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0036.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0036.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0036.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0036.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0036.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 34"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0037.jp2",
+          "@type": "sc:Canvas",
+          "label": "35",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0037.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0037.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0037.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0037.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0037.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0037.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0037.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0037.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 35"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0038.jp2",
+          "@type": "sc:Canvas",
+          "label": "36",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0038.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0038.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0038.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0038.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0038.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0038.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0038.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0038.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 36"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0039.jp2",
+          "@type": "sc:Canvas",
+          "label": "37",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0039.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0039.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0039.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0039.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0039.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0039.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0039.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0039.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 37"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0040.jp2",
+          "@type": "sc:Canvas",
+          "label": "38",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0040.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0040.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0040.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0040.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0040.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0040.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0040.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0040.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 38"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0041.jp2",
+          "@type": "sc:Canvas",
+          "label": "39",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0041.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0041.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0041.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0041.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0041.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0041.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0041.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0041.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 39"
+            }
+          ],
+          "within": ""
+        },
+        {
+          "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0042.jp2",
+          "@type": "sc:Canvas",
+          "label": "40",
+          "thumbnail": {
+  "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0042.jp2/full/61,100/0/default.jpg",
+  "@type": "dctypes:Image",
+  "service": {
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://iiif.wellcomecollection.org/thumbs/b22348761_0042.jp2",
+    "profile": "http://iiif.io/api/image/2/level0.json",
+    "protocol": "http://iiif.io/api/image",
+    "width": 626,
+    "height": 1024,
+    "sizes": [
+      {
+        "width": 61,
+        "height": 100
+      },
+      {
+        "width": 122,
+        "height": 200
+      },
+      {
+        "width": 245,
+        "height": 400
+      },
+      {
+        "width": 626,
+        "height": 1024
+      }
+    ]
+  }
+},
+          "seeAlso": {
+            "@id": "https://api.wellcomecollection.org/text/alto/b22348761/b22348761_0042.jp2",
+            "profile": "http://www.loc.gov/standards/alto/v3/alto.xsd",
+            "format": "text/xml",
+            "label": "METS-ALTO XML"
+          },
+          "height": 2758,
+          "width": 1686,
+          "images": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0042.jp2/painting/anno",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://iiif.wellcomecollection.org/image/b22348761_0042.jp2/full/626,1024/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 1024,
+                "width": 626,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.wellcomecollection.org/image/b22348761_0042.jp2",
+                  "profile": "http://iiif.io/api/image/2/level1.json",
+                  "protocol": "http://iiif.io/api/image",
+                  "width": 1686,
+                  "height": 2758
+                }
+              },
+              "on": "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0042.jp2"
+            }
+          ],
+          "otherContent": [
+            {
+              "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/b22348761_0042.jp2/line",
+              "@type": "sc:AnnotationList",
+              "label": "Text of page 40"
+            }
+          ],
+          "within": ""
+        }
+      ]
+    }
+  ],
+  "structures": [
+    {
+      "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/ranges/LOG_0001",
+      "@type": "sc:Range",
+      "label": "Cover",
+      "canvases": [
+        "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0003.jp2"
+      ],
+      "within": ""
+    },
+    {
+      "@id": "https://iiif.wellcomecollection.org/presentation/b22348761/ranges/LOG_0002",
+      "@type": "sc:Range",
+      "label": "Cover",
+      "canvases": [
+        "https://iiif.wellcomecollection.org/presentation/b22348761/canvases/b22348761_0042.jp2"
+      ],
+      "within": ""
+    }
+  ],
+  "otherContent": [
+    {
+      "@id": "https://iiif.wellcomecollection.org/annotations/v2/b22348761/images",
+      "@type": "sc:AnnotationList",
+      "label": "OCR-identified images and figures for b22348761"
+    }
+  ],
+  "within": "https://iiif.wellcomecollection.org/presentation/v2/collections/contributors/a5n7pnzz"
+}
