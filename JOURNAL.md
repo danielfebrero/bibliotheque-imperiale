@@ -87,3 +87,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [C07 · Tchernobyl · la note d’Abramowitz sur les premières estimations de victimes](fonds/C07-tchernobyl-estimation-inr/README.md). Copie FOIA de trois pages avec la feuille de provenance du dépositaire. Les chiffres mentionnés sont des estimations contemporaines.
 
 - [C08 · Tchernobyl · le rapport d’urgence soviétique du 26 avril 1986](fonds/C08-tchernobyl-rapport-urgent-sovietique/README.md). Deux fichiers du même feuillet soviétique, identifiés par la signature, le numéro du document et le guide de la Library of Congress. Cette acquisition documente la piste T06-03.
+
+- [C09 · Tchernobyl · l’allocution de Gorbatchev transmise aux Nations Unies](fonds/C09-tchernobyl-gorbatchev-onu/README.md). A/41/339 est versé dans les six langues officielles. La nomenclature met en regard les dates du rapport soviétique initial, de l’offre américaine, des premières estimations, du retour de mission de l’AIEA et de l’allocution publique.
