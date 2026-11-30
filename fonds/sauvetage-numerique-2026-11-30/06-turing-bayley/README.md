@@ -1,0 +1,3 @@
+# Carnet Delilah de Turing et Bayley
+
+Le carnet porte la cote **AMT/H/1/1**. La série AMT/H/1 contient aussi les feuilles volantes et les notes de cours de Donald Bayley. Acquis en 2025 par King’s College, Cambridge, le fonds documente un essai de chiffrement de la parole. Le catalogue signale des droits de reproduction sur ses images. [Inventaire](https://turingarchive.kings.cam.ac.uk/amt-h-1) · [Annonce d’acquisition](https://www.kings.cam.ac.uk/news/alan-turings-delilah-papers-saved-nation) · [Relais Wayback](https://web.archive.org/web/20261118055244/https://turingarchive.kings.cam.ac.uk/amt-h)

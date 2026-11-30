@@ -1,0 +1,414 @@
+Accepted_ID,Taxon_Name,WoRMS_Name,Aphia_ID,DRI,counting_method
+40,Calanus finmarchicus,Calanus finmarchicus,104464,1958,1
+41,Calanus helgolandicus,Calanus helgolandicus,104466,1958,1
+42,Calanus glacialis,Calanus glacialis,104465,1958,1
+43,Calanus V-VI Total (Atlantic-fin hel glac),Calanus,104152,1958,1
+44,Calanus hyperboreus,Calanus hyperboreus,104467,1958,1
+45,Neocalanus gracilis,Neocalanus gracilis,104471,1958,1
+47,Nannocalanus minor,Nannocalanus minor,104469,1958,1
+48,Calanoides carinatus,Calanoides carinatus,104462,1958,1
+50,Rhincalanus nasutus,Rhincalanus nasutus,104543,1958,1
+51,Euchirella rostrata,Euchirella rostrata,104303,1958,1
+53,Euchaeta acuta,Euchaeta acuta,104550,1958,1
+55,Metridia lucens,Metridia lucens,104633,1958,1
+56,Metridia longa,Metridia longa,104632,1958,1
+57,Pleuromamma robusta,Pleuromamma robusta,104642,1958,1
+58,Pleuromamma abdominalis,Pleuromamma abdominalis,104637,1958,1
+59,Pleuromamma borealis,Pleuromamma borealis,104638,1958,1
+60,Pleuromamma gracilis,Pleuromamma gracilis,104639,1958,1
+61,Candacia armata,Candacia armata,104474,1958,1
+62,Labidocera spp. (Unidentified),Labidocera,104208,1958,1
+80,Tomopteris spp.,Tomopteris,129715,1958,1
+81,Gammaridea,Gammaridea,1207,1958,1
+82,Hyperiidea (Total),Hyperiidea,1205,1958,1
+83,Decapoda larvae (Total),Decapoda larvae,1130,1958,1
+84,Clione limacina,Clione limacina,139178,1958,1
+88,Euphausiacea Total,Euphausiacea,1128,1958,1
+89,Chaetognatha eyecount,Chaetognatha,2081,1958,1
+90,Fish eggs (Total),Fish,10194,1958,1
+91,Fish larvae,Fish,10194,1958,1
+310,Miracia efferata,Miracia efferata,116383,1965,1
+319,Pontellina plumata,Pontellina plumata,104743,1958,1
+320,Scaphocalanus echinatus,Scaphocalanus echinatus,104793,1965,1
+325,Urocorycaeus spp.,Urocorycaeus,128639,1961,1
+358,Pneumodermopsis canephora,Pneumodermopsis canephora,140824,1975,1
+369,Heterorhabdus spp. (Unidentified),Heterorhabdus,104178,1958,1
+370,Aetideus armatus,Aetideus armatus,104275,1958,1
+371,Amallothrix spp.,Amallothrix,104221,1964,1
+372,Anomalocera patersoni,Anomalocera patersoni,104722,1958,1
+373,Candacia bipinnata,Candacia bipinnata,104475,1965,1
+374,Candacia curta,Candacia curta,104476,1965,1
+375,Candacia ethiopica,Candacia ethiopica,104478,1958,1
+376,Candacia longimana,Candacia longimana,104481,1967,1
+377,Candacia norvegica,Candacia norvegica,104482,1968,1
+378,Candacia pachydactyla,Candacia pachydactyla,104483,1961,1
+379,Candacia tenuimana,Candacia tenuimana,104485,1964,1
+380,Centropages bradyi,Centropages bradyi,104491,1958,1
+382,Centropages violaceus,Centropagesolaceus,104500,1962,1
+383,Copilia spp.,Copilia,128721,1963,1
+386,Eucalanus hyalinus,Eucalanus hyalinus,345781,1958,1
+393,Euchaeta marina,Euchaeta marina,104552,1960,1
+394,Euchaeta media,Euchaeta media,104553,1963,1
+395,Euchaeta pubera,Euchaeta pubera,104554,1963,1
+396,Euchaeta spinosa,Euchaeta spinosa,104555,1958,1
+398,Euchirella amoena,Euchirella amoena,104296,1963,1
+400,Euchirella curticauda,Euchirella curticauda,104299,1958,1
+401,Euchirella messinensis,Euchirella messinensis,414565,1958,1
+402,Euchirella pulchra,Euchirella pulchra,104302,1963,1
+404,Haloptilus longicornis,Haloptilus longicornis,104431,1958,1
+405,Haloptilus spiniceps,Haloptilus spiniceps,104437,1963,1
+407,Heterorhabdus norvegicus,Heterorhabdus norvegicus,104579,1958,1
+408,Heterorhabdus papilliger,Heterorhabdus papilliger,104580,1958,1
+409,Paracandacia bispinosa,Paracandacia bispinosa,104487,1964,1
+410,Phaenna spinifera,Phaenna spinifera,104698,1969,1
+411,Pleuromamma piseki,Pleuromamma piseki,104640,1960,1
+412,Pleuromamma xiphias,Pleuromamma xiphias,104643,1958,1
+413,Rhincalanus cornutus,Rhincalanus cornutus,104542,1958,1
+414,Sapphirina spp.,Sapphirina,128722,1958,1
+415,Scolecithrix bradyi,Scolecithrix bradyi,104820,1968,1
+416,Scolecithrix danae,Scolecithrix danae,104821,1961,1
+417,Scottocalanus persecans,Scottocalanus persecans,104832,1964,1
+418,Undeuchaeta major,Undeuchaeta major,104342,1958,1
+419,Undeuchaeta plumosa,Undeuchaeta plumosa,104343,1958,1
+421,Undinula vulgaris,Undinulaulgaris,104473,1963,1
+422,Xanthocalanus spp. (Unidentified),Xanthocalanus,104204,1966,1
+423,Neocalanus robustior,Neocalanus robustior,104472,1967,1
+424,Paracandacia simplex,Paracandacia simplex,104488,1958,1
+425,Scaphocalanus spp. (Unidentified),Scaphocalanus,104228,1969,1
+427,Paracandacia spp. (Unidentified),Paracandacia,104157,1964,1
+428,Euchirella spp. (Unidentified),Euchirella,104120,1958,1
+429,Candacia spp. (Unidentified),Candacia,104157,1958,1
+430,Candacia varicans,Candacia varicans,104486,1968,1
+432,Heterostylites longicornis,Heterostylites longicornis,104586,1970,1
+434,Pleuromamma spp. (Unidentified),Pleuromamma,104191,1958,1
+435,Undeuchaeta spp. (Unidentified),Undeuchaeta,104128,1958,1
+440,Labidocera aestiva,Labidocera aestiva,104728,1976,1
+449,Pycnogonida,Pycnogonida,1302,1958,1
+450,Polychaete larvae (unidentified),Polychaete larvae,883,1958,1
+454,Cumacea,Cumacea,1137,1958,1
+455,Sergestidae,Sergestidae,106731,1962,1
+456,Isopoda (Total),Isopoda,1131,1958,1
+457,Lepas nauplii,Lepas,106087,1958,1
+458,Mysidacea,Mysidacea,2824,1958,1
+459,Ostracoda,Ostracoda,1078,1958,1
+460,Echinoderm post larvae,Echinoderm,1806,1958,1
+461,Cavolinia spp.,Cavolinia,137750,1967,1
+462,Creseis spp.,Creseis,137752,1970,1
+463,Diacria spp.,Diacria,137755,1958,1
+464,Clio spp.,Clio,137751,1958,1
+466,Pterotrachea spp.,Pterotrachea,138009,1961,1
+467,Parasitic Nematoda,Parasitic Nematoda,799,1958,1
+471,Cephalopoda larvae,Cephalopoda,11707,1958,1
+472,Firoloida spp.,Firoloida,138008,1958,1
+473,Notobranchaea spp.,Notobranchaea,138257,1971,1
+475,Carinaria spp.,Carinaria,137746,1970,1
+476,Cuvierina spp.,Cuvierina,137753,1968,1
+480,Gymnosomata (Unidentified),Gymnosomata,164,1958,1
+488,Peraclis spp.,Peraclis,138327,1962,1
+509,Stomatopoda,Stomatopoda,14355,1958,1
+510,Branchiostoma lanceolatum,Branchiostoma lanceolatum,104906,1958,1
+601,Haloptilus acutifrons,Haloptilus acutifrons,104422,1999,1
+604,Augaptilus spp.,Augaptilus,104137,1982,1
+626,Amphipoda (Unidentified),Amphipoda,1135,2009,1
+955,Pseudochirella spp.,Pseudochirella,104126,1985,1
+961,Labidocera acutifrons,Labidocera acutifrons,104727,1991,1
+963,Oculosetella gracilis,Oculosetella gracilis,116384,1992,1
+977,Salpidae (Total),Salpidae,137217,1958,1
+978,Doliolidae,Doliolidae,137215,1958,1
+985,Alteutha spp.,Alteutha,115427,1994,1
+988,Pontellopsis regalis,Pontellopsis regalis,104745,2001,1
+997,Corycaeus speciosus,Corycaeus speciosus,128800,1997,1
+999,Lucifer spp.,Lucifer,,1997,1
+1570,Neocalanus spp. (unidentified),Neocalanus,104155,2000,1
+1574,Paraeuchaeta spp.,Paraeuchaeta,196874,2006,1
+1576,Scolecithrix spp. (Unidentified),Scolecithrix,104230,1999,1
+1577,Mollusca (Unidentified),Mollusca,51,1999,1
+1592,Lepas cypris,Lepas cypris,106087,2002,1
+1593,Pontellidae (Unidentified),Pontellidae,104097,2002,1
+1599,Heterophryxus appendiculatus,Heterophryxus appendiculatus,260629,2004,1
+1618,Pipefish,Pipefish,127379,2006,1
+1622,Heterorhabdus oikoumenikis,Heterorhabdus oikoumenikis,346540,2005,1
+1677,Metridia spp. (V-VI) (unidentified),Metridia,104190,2007,1
+1678,Brachiopod larvae,Brachiopod larvae,1803,2015,1
+5500,Ammodytidae,Ammodytidae,125516,2006,1
+10066,Siphonostomatoida,Siphonostomatoida,1104,1958,1
+10069,Monstrilloida,Monstrilloida,1106,2014,1
+10588,Mesocalanus tenuicornis,Mesocalanus tenuicornis,104468,1958,1
+10593,Caprelloidea,Caprelloidea,196121,1958,1
+10594,Aetideus giesbrechti,Aetideus giesbrechti,104276,1964,1
+10595,Aetideus spp. (Unidentified),Aetideus,104112,2002,1
+10596,Subeucalanus crassus,Subeucalanus crassus,104544,1958,1
+10598,Subeucalanus monachus,Subeucalanus monachus,104545,1965,1
+10599,Subeucalanus mucronatus,Subeucalanus mucronatus,104546,1964,1
+10600,Subeucalanus pileatus,Subeucalanus pileatus,104547,1967,1
+10601,Eucalanidae (unidentified),Eucalanidae,104085,1958,1
+10602,Paraeuchaeta glacialis,Paraeuchaeta glacialis,104560,1964,1
+10603,Paraeuchaeta gracilis,Paraeuchaeta gracilis,104561,1958,1
+10604,Paraeuchaeta hebes,Paraeuchaeta hebes,104563,1958,1
+10605,Paraeuchaeta norvegica,Paraeuchaeta norvegica,104566,1958,1
+10606,Euchaetidae (unidentified),Euchaetidae,104086,1958,1
+10607,Paraeuchaeta tonsa,Paraeuchaeta tonsa,359879,1958,1
+10608,Gaetanus spp. (unidentified),Gaetanus,104121,1963,1
+10609,Gaetanus tenuispinus,Gaetanus tenuispinus,237965,1974,1
+10610,Parathalestris croni,Parathalestris croni,724226,1958,1
+10695,Aetideus acutus,Aetideus acutus,104273,2012,1
+10703,Atlanta/Oxygyrus,Atlanta/Oxygyrus,22990,2014,1
+10737,Corolla-like mollusc,Corolla-like mollusc,137873,2016,1
+1,Calanus I-IV,Calanus,104152,1958,2
+3,Para-Pseudocalanus spp.,Para-Pseudocalanus,104165,1958,2
+4,Temora longicornis,Temora longicornis,104878,1958,2
+5,Acartia spp. (unidentified),Acartia,104108,1958,2
+6,Centropages typicus,Centropages typicus,104499,1958,2
+7,Centropages hamatus,Centropages hamatus,104496,1958,2
+8,Isias clavipes,Isias clavipes,104501,1958,2
+9,Clausocalanus spp.,Clausocalanus,104161,1958,2
+10,Oithona spp.,Oithona,106485,1958,2
+11,Corycaeus spp.,Corycaeus,128634,1958,2
+12,Calanus Total Traverse,Calanus,104152,1958,2
+13,Total Copepods,Copepods,1080,1958,2
+19,Centropages furcatus,Centropages furcatus,104495,1974,2
+21,Farranula gracilis,Farranula gracilis,128813,1974,2
+22,Farranula spp. (Unidentified),Farranula,128636,1974,2
+30,Podon spp.,Podon,106269,1958,2
+31,Evadne spp.,Evadne,106267,1958,2
+34,Chaetognatha Traverse,Chaetognatha,2081,1958,2
+35,Cyphonautes,Cyphonautes,146142,1958,2
+36,Echinoderm larvae,Echinoderm,1806,1958,2
+39,Clione shells,Clione,137793,1958,2
+134,Dictyocysta spp.,Dictyocysta,196834,1996,2
+135,Parafavella gigantea,Parafavella gigantea,196837,1996,2
+148,Penilia avirostris,Penilia avirostris,106272,1997,2
+197,Halosphaera spp.,Halosphaera,134528,1996,2
+270,Favella serrata,Favella serrata,196835,1996,2
+300,Acartia danae,Acartia danae,346026,1964,2
+301,Acrocalanus spp.,Acrocalanus,104192,1961,2
+303,Candacia I-IV,Candacia,104157,1958,2
+304,Ctenocalanus vanus,Ctenocalanus vanus,104510,1959,2
+306,Harpacticoida Total Traverse,Harpacticoida,1102,1958,2
+307,Euterpina acutifrons,Euterpina acutifrons,116162,1964,2
+309,Macrosetella gracilis,Macrosetella gracilis,116382,1965,2
+311,Lubbockia spp.,Lubbockia,128672,1958,2
+312,Lucicutia spp.,Lucicutia,104183,1958,2
+313,Mecynocera clausi,Mecynocera clausi,104616,1958,2
+314,Metridia I-IV,Metridia,104190,1958,2
+315,Metridia Total traverse,Metridia,104190,1958,2
+316,Microcalanus spp.,Microcalanus,104164,1958,2
+321,Scolecithricella spp.,Scolecithricella,104229,1958,2
+322,Temora stylifera,Temora stylifera,104879,1963,2
+323,Temora turbinata,Temora turbinata,104880,1968,2
+324,Tortanus discaudatus,Tortanus discaudatus,157684,1961,2
+326,Copepod nauplii,Copepod,1080,1958,2
+328,Acartia negligens,Acartia negligens,346030,1970,2
+329,Diaixis hibernica,Diaixis hibernica,104521,1962,2
+347,Copepod eggs,Copepod,1080,1993,2
+350,Cirripede larvae (Total),Cirripede,1082,1958,2
+351,Euphausiacea calyptopis,Euphausiacea,1128,1958,2
+352,Euphausiacea nauplii,Euphausiacea,1128,1961,2
+353,Euphausiacea eggs,Euphausiacea,1128,1961,2
+354,Foraminifera (Total),Foraminifera,1410,1993,2
+355,Radiolaria Total,Radiolaria,582421,1993,2
+357,Zoothamnium pelagicum,Zoothamnium pelagicum,196832,1992,2
+431,Centropages spp. (Unidentified),Centropages,104159,1958,2
+634,Ptychocylis spp.,Ptychocylis,196838,1996,2
+805,Tintinnopsis spp.,Tintinnopsis,163780,1996,2
+807,Pacillina arctica incertae sedis,Pacillina arctica,196768,1996,2
+813,Spiny egg (Candacia egg),Candacia,104157,1997,2
+946,Rotifer eggs,Rotifer,14260,1980,2
+951,Spindelei,Spindelei,119723,1983,2
+974,Fusopsis incertae sedis,Fusopsis incertae sedis,178847,1977,2
+1543,Echinospira larvae,Echinospira,102,1999,2
+1549,Acartia tonsa,Acartia tonsa,345943,2002,2
+1551,Centropages abdominalis,Centropages abdominalis,196774,2002,2
+1588,Thecosomata (Pacific),Thecosomata,23020,2002,2
+1608,Acantharia spp,Acantharia,586732,2004,2
+1609,Radiolaria non-Acantharian,Radiolaria,582421,2004,2
+1628,Paracalanus spp.,Paracalanus,104196,2008,2
+1629,Microsetella spp.,Microsetella,115341,2005,2
+1644,Ctenocalanus spp. (Unidentified),Ctenocalanus,104162,2005,2
+1648,Small Calanoid copepod (Unidentified),copepod,1100,2005,2
+1654,Thecosomata (Antarctic),Thecosomata,23020,2005,2
+10031,Appendicularia,Appendicularia,146421,1958,2
+10532,Nematocysts (+),Nematocysts,1267,2011,2
+10587,Clytemnestridae,Clytemnestridae,587514,1965,2
+10590,Bivalvia larvae,Bivalvia,105,1958,2
+10671,Tintinnida Total,Tintinnida,732976,1993,2
+10673,Thecosomata (North Atlantic),Thecosomata,23020,1958,2
+10742,Pseudocalanus spp. adult Total,Pseudocalanus,104165,1958,2
+10749,Cladocera unidentified,Cladocera,1076,2018,2
+101,Paralia sulcata,Paralia sulcata,149055,1958,3
+102,Skeletonema costatum,Skeletonema costatum,149074,1958,3
+103,Thalassiosira spp.,Thalassiosira,148912,1958,3
+104,Dactyliosolen antarcticus,Dactyliosolen antarcticus,179785,1958,3
+107,Rhizosolenia styliformis,Rhizosolenia styliformis,149629,1958,3
+108,Rhizosolenia hebetata semispina,Rhizosolenia hebetata semispina,149070,1958,3
+112,Chaetoceros(Hyalochaete) spp.,Chaetoceros,370366,1958,3
+113,Chaetoceros(Phaeoceros) spp.,Chaetoceros,370367,1958,3
+114,Odontella sinensis,Odontella sinensis,149095,1958,3
+116,Thalassiothrix longissima,Thalassiothrix longissima,157083,1958,3
+117,Thalassionema nitzschioides,Thalassionema nitzschioides,985570,1958,3
+121,Ceratium fusus,Ceratium fusus,840626,1958,3
+122,Ceratium furca,Ceratium furca,840627,1958,3
+123,Ceratium lineatum,Ceratium lineatum,837459,1958,3
+124,Ceratium tripos,Ceratium tripos,495363,1958,3
+125,Ceratium macroceros,Ceratium macroceros,841260,1958,3
+126,Ceratium horridum,Ceratium horridum,837453,1958,3
+127,Ceratium longipes,Ceratium longipes,841259,1958,3
+128,Ceratium arcticum,Ceratium arcticum,836815,1958,3
+130,Dinoflagellate cysts (Total),Dinoflagellate,19542,1993,3
+131,Ceratium kofoidii,Ceratium kofoidii,837456,1974,3
+132,Pyrophacus spp.,Pyrophacus,109555,1975,3
+133,Polykrikos schwartzii cysts,Polykrikos schwartzii,109901,1993,3
+151,Actinoptychus spp.,Actinoptychus,148947,1960,3
+152,Asteromphalus spp.,Asteromphalus,162254,1958,3
+154,Bacteriastrum spp.,Bacteriastrum,149118,1958,3
+155,Bellerochea malleus,Bellerochea malleus,149306,1958,3
+156,Biddulphia alternans,Biddulphia alternans,699394,1958,3
+157,Odontella aurita,Odontella aurita,149050,1958,3
+160,Odontella regia,Odontella regia,149662,1958,3
+161,Odontella rhombus,Odontella rhombus,163288,1958,3
+162,Cerataulina pelagica,Cerataulina pelagica,149619,1958,3
+163,Climacodium frauenfeldianum,Climacodium frauenfeldianum,196804,1963,3
+165,Coscinodiscus concinnus,Coscinodiscus concinnus,148992,1958,3
+166,Coscinodiscus spp. (Unidentified),Coscinodiscus,148917,1958,3
+167,Detonula confervacea,Detonula confervacea,149286,1963,3
+168,Ditylum brightwellii,Ditylum brightwellii,149023,1958,3
+169,Eucampia zodiacus,Eucampia zodiacus,149131,1958,3
+171,Guinardia flaccida,Guinardia flaccida,149132,1958,3
+172,Gyrosigma spp.,Gyrosigma,149033,1958,3
+173,Hemiaulus spp.,Hemiaulus,163248,1959,3
+175,Leptocylindrus danicus,Leptocylindrus danicus,149106,1958,3
+176,Navicula spp.,Navicula,149142,1958,3
+177,Cylindrotheca closterium,Cylindrotheca closterium,149004,1958,3
+178,Rhaphoneis amphiceros,Rhaphoneis amphiceros,149066,1958,3
+179,Planktoniella sol,Planktoniella sol,196815,1961,3
+180,Rhizosolenia acuminata,Rhizosolenia acuminata,196805,1961,3
+182,Rhizosolenia bergonii,Rhizosolenia bergonii,196811,1958,3
+187,Rhizosolenia setigera,Rhizosolenia setigera,149115,1958,3
+190,Stephanopyxis spp.,Stephanopyxis,149630,1958,3
+192,Surirella spp.,Surirella,149084,1960,3
+194,Phaeocystis pouchetii,Phaeocystis pouchetii,115106,1958,3
+195,Coccolithaceae (Total),Coccolithaceae,178597,1993,3
+196,Pterosperma spp. (Total),Pterosperma,160595,1968,3
+198,Silicoflagellates,Silicoflagellates,157256,1993,3
+200,Odontella mobiliensis,Odontella mobiliensis,164116,1958,3
+203,Pachysphaera spp.,Pachysphaera,160594,1973,3
+217,Ceratium falcatum,Ceratium falcatum,837220,1977,3
+219,Ceratium breve,Ceratium breve,841189,1974,3
+220,Amphisolenia spp.,Amphisolenia,109459,1967,3
+221,Ceratium arietinum,Ceratium arietinum,841182,1958,3
+222,Ceratium azoricum,Ceratium azoricum,837310,1958,3
+223,Ceratium belone,Ceratium belone,841184,1959,3
+224,Ceratium bucephalum,Ceratium bucephalum,841190,1958,3
+225,Ceratium buceros,Ceratium buceros,841191,1958,3
+226,Ceratium candelabrum,Ceratium candelabrum,841193,1958,3
+227,Ceratium carriense,Ceratium carriense,837448,1958,3
+228,Ceratium compressum,Ceratium compressum,841199,1963,3
+229,Ceratium declinatum,Ceratium declinatum,841202,1959,3
+230,Ceratium extensum,Ceratium extensum,837460,1958,3
+231,Ceratium gibberum,Ceratium gibberum,837222,1958,3
+232,Ceratium hexacanthum,Ceratium hexacanthum,841248,1958,3
+233,Ceratium inflatum,Ceratium inflatum,837455,1965,3
+234,Ceratium karstenii,Ceratium karstenii,841256,1964,3
+235,Ceratium lamellicorne,Ceratium lamellicorne,837457,1965,3
+236,Ceratium lunula,Ceratium lunula,837229,1958,3
+237,Ceratium massiliense,Ceratium massiliense,841261,1958,3
+238,Ceratium minutum,Ceratium minutum,841263,1958,3
+239,Ceratium pavillardii,Ceratium pavillardii,841744,1959,3
+240,Ceratium pentagonum,Ceratium pentagonum,841746,1958,3
+241,Ceratium petersii,Ceratium petersii,1455969,1965,3
+242,Ceratium platycorne,Ceratium platycorne,837461,1958,3
+243,Ceratium praelongum,Ceratium praelongum,841748,1966,3
+244,Ceratium pulchellum,Ceratium pulchellum,841751,1958,3
+245,Ceratium setaceum,Ceratium setaceum,837446,1958,3
+246,Ceratium teres,Ceratium teres,1381154,1958,3
+247,Ceratium trichoceros,Ceratium trichoceros,842517,1961,3
+248,Ceratium vultur,Ceratium vultur,838205,1965,3
+249,Ceratocorys spp.,Ceratocorys,109507,1964,3
+250,Cladopyxis spp.,Cladopyxis,109509,1965,3
+251,Dinophysis spp. Total,Dinophysis,109462,1958,3
+253,Gonyaulax spp.,Gonyaulax,109519,1960,3
+254,Oxytoxum spp.,Oxytoxum,109528,1958,3
+255,Protoperidinium spp.,Protoperidinium,109553,1958,3
+256,Histioneis spp.,Histioneis,109463,1973,3
+257,Podolampas spp.,Podolampas,109550,1960,3
+258,Pronoctiluca pelagica,Pronoctiluca pelagica,109903,1958,3
+259,Prorocentrum spp. Total,Prorocentrum,109566,1958,3
+261,Ceratium contortum,Ceratium contortum,841200,1969,3
+262,Ceratium falcatiforme,Ceratium falcatiforme,837221,1969,3
+263,Ceratium longirostrum,Ceratium longirostrum,837227,1969,3
+264,Ptychodiscus noctiluca,Ptychodiscus noctiluca,109888,1969,3
+265,Centrodinium spp.,Centrodinium,109526,1970,3
+266,Cystodinium spp.,Cystodinium,196830,1967,3
+267,Ornithocercus spp.,Ornithocercus,109464,1970,3
+268,Pyrocystis spp.,Pyrocystis,109571,1965,3
+269,Ceratium ranipes,Ceratium ranipes,837234,1971,3
+271,Glenodinium spp.,Glenodinium,109538,1966,3
+275,Gymnodinium spp.,Gymnodinium,109475,1974,3
+276,Katodinium spp.,Katodinium,109477,1975,3
+750,Noctiluca scintillans,Noctiluca scintillans,109921,1981,3
+806,Hexasterias problematica,Hexasterias problematica,172818,1996,3
+818,Phalacroma spp.,Phalacroma,109466,1996,3
+947,Diploneis spp.,Diploneis,149018,1981,3
+950,Scrippsiella spp.,Scrippsiella,109545,1982,3
+956,Blepharocysta paulsenii,Blepharocysta paulsenii,110178,1987,3
+958,Melosira arctica,Melosira arctica,160537,1991,3
+962,Eucampia groenlandica,Eucampia groenlandica,157430,1993,3
+976,Coscinodiscus wailesii,Coscinodiscus wailesii,156632,1977,3
+980,Actiniscus pentasterias,Actiniscus pentasterias,109717,1980,3
+981,Nitzschia longissima,Nitzschia longissima,149150,1979,3
+984,Gyrodinium spp.,Gyrodinium,109476,1978,3
+1000,Proboscia alata,Proboscia alata,149168,1958,3
+1001,Leptocylindrus mediterraneus,Leptocylindrus mediterraneus,149230,1958,3
+1002,Proboscia inermis,Proboscia inermis,341501,1958,3
+1568,Neodenticula seminae,Neodenticula seminae,196813,1997,3
+1579,Ceratium symmetricum,Ceratium symmetricum,841767,2002,3
+1585,Rhizosolenia hebetata hiemalis,Rhizosolenia hebetata hiemalis,196794,2002,3
+1601,Dinophysis acuminata,Dinophysis acuminata,109603,2004,3
+1602,Dinophysis acuta,Dinophysis acuta,109604,2004,3
+1603,Dinophysis caudata,Dinophysis caudata,109612,2004,3
+1604,Dinophysis norvegica,Dinophysis norvegica,109637,2004,3
+1606,Dinophysis sacculus,Dinophysis sacculus,232261,2004,3
+1607,Dinophysis tripos,Dinophysis tripos,109662,2004,3
+1612,Hyalochaete resting spore,Hyalochaete resting spore,370366,2005,3
+1616,Dinophysis fortii,Dinophysis fortii,109624,2004,3
+1621,Fragilariopsis spp,Fragilariopsis,149313,2005,3
+1623,Small Centric Diatoms (Unidentified),Diatoms,148971,2005,3
+1624,Grammatophora spp.,Grammatophora,149335,2006,3
+1627,Nitzschia bicapitata,Nitzschia bicapitata,162927,2005,3
+1632,Dactyliosolen spp.,Dactyliosolen,149309,2005,3
+1634,Eucampia spp.,Eucampia,149130,2005,3
+1635,Fragilariopsis kerguelensis,Fragilariopsis kerguelensis,341555,2005,3
+1639,Rhizosolenia spp.,Rhizosolenia,149069,2005,3
+1642,Dinophysis punctata,Dinophysis punctata,109651,2005,3
+1679,Prorocentrum micans,Prorocentrum micans,110303,2007,3
+1680,Prorocentrum rostratum,Prorocentrum rostratum,110311,2007,3
+1681,Prorocentrum dentatum,Prorocentrum dentatum,110298,2007,3
+1682,Striatella spp.,Striatella,149176,2007,3
+1690,Meringosphaera spp.,Meringosphaera,115075,2006,3
+10375,Phalacroma rotundatum,Phalacroma rotundatum,162793,2004,3
+10615,Asterionellopsis glacialis,Asterionellopsis glacialis,149139,1958,3
+10620,Prorocentrum spp. ('Exuviaella' type),Prorocentrum,109566,1960,3
+10622,Ephemera planamembranacea,Ephemera planamembranacea,341542,1962,3
+10623,Pseudo-nitzschia delicatissima complex,Pseudo-nitzschia delicatissima complex,149153,1958,3
+10624,Pseudo-nitzschia seriata complex,Pseudo-nitzschia seriata complex,149152,1958,3
+10625,Trichodesmium spp.,Trichodesmium,,1958,3
+10626,Podosira stelligera,Podosira stelligera,149060,1974,3
+10629,Pseudosolenia calcar-avis,Pseudosolenia calcar-avis,163344,1960,3
+10630,Guinardia cylindrus,Guinardia cylindrus,163241,1965,3
+10631,Guinardia delicatula,Guinardia delicatula,149112,1958,3
+10632,Dactyliosolen fragilissimus,Dactyliosolen fragilissimus,149310,1958,3
+10634,Guinardia striata,Guinardia striata,149113,1958,3
+10636,Detonula pumila,Detonula pumila,149647,1959,3
+10638,Helicotheca tamesis,Helicotheca tamesis,157440,1958,3
+10639,Goniodoma polyedricum,Goniodoma polyedricum,196828,1983,3
+10641,Lauderia annulata,Lauderia annulata,149135,1958,3
+10668,Dinophyceae unidentified,Dinophyceae,19542,2010,3
+10680,Bacillaria paxillifera,Bacillaria paxillifera,163728,1958,3
+10681,Corethron hystrix,Corethron hystrix,179596,1958,3
+10682,Proboscia curvirostris,Proboscia curvirostris,613575,1958,3
+10683,Proboscia indica,Proboscia indica,231887,1958,3
+10684,Rhizosolenia imbricata,Rhizosolenia imbricata,149116,1958,3
+10705,Membraneis spp.,Membraneis,291406,2011,3
+10744,Ceratium dens,Ceratium dens,840628,2015,3
+10745,Ceratium spp. unidentified,Ceratium,494057,2014,3
+10754,Nitzschia/Pseudo-nitzschia spp. (unidentified),Pseudo-nitzschia,149151,1958,3

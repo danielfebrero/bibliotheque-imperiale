@@ -1,0 +1,3 @@
+# Bandes d’Alan Lomax, Caraïbes orientales, 1962
+
+L’Association for Cultural Equity dénombre 1 859 enregistrements et situe une copie intégrale sur bandes à l’Université des Indes occidentales, St Augustine, Trinidad. Les sélections des Antilles françaises ont été déposées à la Médiathèque Caraïbe de Basse-Terre. Les droits dépendent des enregistrements. [Collecte et dépôt de Trinidad](https://www.culturalequity.org/initiatives/repatriation/eastern-caribbean-1962) · [Fonds antillais](https://culturalequity.org/initiatives/repatriation/acecbmr-french-antilles-repatriation) · [Droits de réutilisation](https://www.culturalequity.org/the-archive/use)
