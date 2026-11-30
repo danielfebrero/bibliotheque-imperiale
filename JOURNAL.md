@@ -79,3 +79,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 ## Tour 06 · 30 novembre 2026
 
 - [D06 · Herculanum · le texte conservé du papyrus PHerc. 1667](fonds/D06-herculanum-pherc-1667/README.md). Panorama officiel de 12 000 × 924 pixels, copié à l’octet près. La notice délimite la portion du rouleau qui a survécu et renvoie à la transcription révisée.
+
+- [C05 · Tchernobyl · le message d’assistance de Reagan à Gorbatchev](fonds/C05-tchernobyl-offre-assistance/README.md). Le télégramme anciennement classé secret distingue le message présidentiel et la demande de renseignements sur les retombées.
