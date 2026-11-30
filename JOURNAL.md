@@ -39,3 +39,11 @@ La notice `LIRE-MOI.md` et le fichier `SOURCES.md` sont conservés avec le lot. 
 Huit feuilles de Te Tiriti o Waitangi complètent le témoin A02. Le tour ajoute la carte d’Oztoticpac, le télégramme Secto 10009 sur Berlin et deux détails du *Stomachion*. Les fichiers de diffusion sont conservés avec leur provenance et leurs droits. Les deux grands JPEG de Te Tiriti sont répartis en fragments contrôlés à la reconstitution.
 
 Trois lexiques kusunda rejoignent le fonds de sauvetage numérique. Les listes PDF complètent la notice des huit vidéos de terrain et le repérage des deux jeux audio. [Nomenclature du Tour 03](Nomenclature-T03.md) · [Lexiques et empreintes](fonds/sauvetage-numerique-2026-11-30/03-kusunda/README-lexiques.md).
+
+## Tour 04 · 30 novembre 2026
+
+- [F03 · Codex maya de Dresde](fonds/F03-codex-dresde/README.md). PDF officiel en 78 vues, manifeste IIIF, notice METS et index de la pagination.
+- [J02 · Universalis cosmographia · mappemonde de Waldseemüller](fonds/J02-waldseemuller-1507/README.md). Assemblage des douze feuilles, JPEG 2000 de 29 700 × 16 500 px, aperçu et métadonnées IIIF.
+- [M05 · Entretien de Fountain Hughes, 11 juin 1949](fonds/M05-fountain-hughes/README.md). Copie de l’entretien de 29 minutes, transcription de l’édition pédagogique et renvoi à la transcription intégrale.
+
+[Inventaire du Tour 04](Nomenclature-T04.md).

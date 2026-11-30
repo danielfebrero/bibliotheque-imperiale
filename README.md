@@ -2,7 +2,7 @@
 
 Fonds documentaire de Dani · état au 30 novembre 2026.
 
-Le catalogue principal compte 31 unités · 20 au Tour 01, 6 au Tour 02, 4 au Tour 03 et J01, un cabinet de 12 pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
+Le catalogue principal compte 34 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -36,3 +36,11 @@ L’intégrité de tout le lot se vérifie après extraction avec `sha256sum -c 
 ## Sauvetage numérique du 30 novembre 2026
 
 [Registre des vingt références](fonds/sauvetage-numerique-2026-11-30/README.md) · [Empreintes du versement](fonds/sauvetage-numerique-2026-11-30/SHA256SUMS). Le dossier contient les copies versées, leurs provenances et les conditions d’accès aux pièces repérées.
+
+## Versements du Tour 04
+
+- [Codex maya de Dresde](fonds/F03-codex-dresde/README.md)
+- [Universalis cosmographia · mappemonde de Waldseemüller](fonds/J02-waldseemuller-1507/README.md)
+- [Entretien de Fountain Hughes, 11 juin 1949](fonds/M05-fountain-hughes/README.md)
+
+[Nomenclature du Tour 04](Nomenclature-T04.md) · [Pistes à poursuivre](registre-tour-04.csv).
