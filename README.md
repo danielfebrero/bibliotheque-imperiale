@@ -2,7 +2,7 @@
 
 Fonds documentaire de Dani · état au 30 novembre 2026.
 
-Le catalogue principal compte 56 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
+Le catalogue principal compte 57 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -81,3 +81,5 @@ Cinq unités et dix copies de conservation ont rejoint le fonds. Le numéro inau
 [Nomenclature et téléchargements](Nomenclature-T07.md) · [Pistes à poursuivre](registre-tour-07.csv)
 
 - [B06 · William Perwich à Lord Arlington · la dépêche chiffrée de Paris](fonds/B06-perwich-paris-1670/README.md)
+
+- [D07 · Jacques Sennacques à Pierre Le Pers · la lettre restée fermée](fonds/D07-sennacques-1697/README.md)

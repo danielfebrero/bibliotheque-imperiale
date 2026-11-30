@@ -93,3 +93,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 ## 30 novembre 2026 · Tour 07
 
 - [B06 · William Perwich à Lord Arlington · la dépêche chiffrée de Paris](fonds/B06-perwich-paris-1670/README.md). Grille de 500 signes, relecture de 414 signes traçables, passages en clair et trois pages de l’édition de 1903. La p. 83 de 1903 omet le passage chiffré. La relecture reproduit l’ordre des colonnes et conserve les lectures incertaines.
+
+- [D07 · Jacques Sennacques à Pierre Le Pers · la lettre restée fermée](fonds/D07-sennacques-1697/README.md). Deux TIFF du pli, note scientifique illustrée et archive complète des 178 textures de surface en six fragments. Une seconde demande d’acte de décès restée dans le coffre postal. Le dépliage numérique a révélé le texte en conservant le pli fermé. Deux lacunes sont signalées.
