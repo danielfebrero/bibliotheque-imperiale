@@ -59,3 +59,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [M07 · Cherokee Phoenix · troisième numéro](fonds/M07-cherokee-phoenix-1828-03-06/README.md). Le PDF institutionnel complet de quatre pages, conservé octet pour octet.
 
 - [D05 · The Oxyrhynchus Papyri · édition originale du volume IV](fonds/D05-oxyrhynchus-papyri-IV-1904/README.md). Le PDF intégral de 346 vues en deux fragments binaires. Le réassemblage restitue le fichier Internet Archive à l’octet près.
+
+- [F04 · Codex maya de Dresde · tables de Vénus](fonds/F04-dresde-tables-de-venus/README.md). Six JPEG originaux de haute définition et un index qui relie les 78 vues du PDF à leurs JPEG source.
