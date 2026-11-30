@@ -69,3 +69,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [L02 · Charte des Nations Unies et Statut de la Cour internationale de Justice](fonds/textes-libertes-et-cooperation-2026-11-30/charte-nations-unies.pdf). Copie certifiée conforme de 54 vues, identique au PDF remis et au fichier du dépositaire.
 
 - [L03 · Déclaration universelle des droits de l’homme](fonds/textes-libertes-et-cooperation-2026-11-30/declaration-universelle-1948-fr.pdf). Exemplaire français remis, 8 pages, conservé octet pour octet.
+
+- [L04 · Principes de Nuremberg · rapport de la Commission du droit international](fonds/textes-libertes-et-cooperation-2026-11-30/rapport-a-1316-1950-principes-nuremberg-fr.pdf). Rapport officiel français complet, 30 vues, conservé tel que téléchargé.

@@ -7,6 +7,7 @@ Versement du 30 novembre 2026.
 | L01 | Kant · Principes métaphysiques du droit et Projet de paix perpétuelle | [PDF · 491 vues](kant-principes-et-paix-1837.pdf) | [Édition de 1837, Google Books](https://play.google.com/store/books/details?id=GkVfAAAAcAAJ) |
 | L02 | Charte des Nations Unies et Statut de la Cour internationale de Justice | [PDF · 54 vues](charte-nations-unies.pdf) | [Copie certifiée conforme, Nations Unies](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
 | L03 | Déclaration universelle des droits de l’homme | [PDF · 8 vues](declaration-universelle-1948-fr.pdf) | [Texte français, Haut-Commissariat aux droits de l’homme](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
+| L04 | Principes de Nuremberg · rapport de la Commission du droit international | [PDF · 30 vues](rapport-a-1316-1950-principes-nuremberg-fr.pdf) | [Rapport A/1316, Bibliothèque numérique de l’ONU](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
 
 ## L01 · Kant · Principes métaphysiques du droit et Projet de paix perpétuelle
 
@@ -29,6 +30,14 @@ A/RES/217(III)[A] · 183e séance plénière. Exemplaire français remis, 8 page
 Texte officiel de l’Assemblée générale. Mise en page attribuée à Anthony Donnarumma dans les métadonnées du PDF remis.
 
 [Notice de la résolution d’adoption, Bibliothèque numérique de l’ONU](https://digitallibrary.un.org/record/666853?ln=fr)
+
+## L04 · Principes de Nuremberg · rapport de la Commission du droit international
+
+A/1316 · Documents officiels de l’Assemblée générale, 5e session, suppl. nº 12. Rapport officiel français complet, 30 vues, conservé tel que téléchargé. La troisième partie, pages imprimées 12 à 16, donne les sept principes et les commentaires de la Commission. Le PDF anglais remis porte la mention © Nations Unies 2005. Son SHA-256 est `384c3ccf05a65813ad69b148585a1e9604b45ae093a1edb417c4240e7ae94923`. La copie versée correspond au rapport officiel de 1950.
+
+Document officiel A/1316. Crédit aux Nations Unies et à la Commission du droit international.
+
+[Présentation des principes dans la publication de 2005](https://legal.un.org/ilc/texts/instruments/english/draft_articles/7_1_1950.pdf)
 
 ## Intégrité
 
