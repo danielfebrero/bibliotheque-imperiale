@@ -11,3 +11,11 @@ La branche `tour-01-mi-parcours` identifie l’état des dix premières unités.
 Les quatre derniers versements sont H01 (Apollo 11), H02 (propositions du World Wide Web), I01 (CO₂ du Mauna Loa) et G02 (rapport médical Apollo-Soyouz). Chaque versement a son propre commit et met à jour l’inventaire et le manifeste.
 
 Le fonds compte 20 unités. L’original NASA est conservé dans un ZIP accompagné d’un PDF de lecture. Le [registre du deuxième tour](registre-tour-02.csv) recense 24 pistes avec leur source et leur critère de validation.
+
+## Supplément J01 · Cabinet marquant · 30 novembre 2026
+
+Versement d’un ensemble de douze pièces historiques, chacune ajoutée à `main` dans son propre commit. Les scans restent inchangés. Quatre PDF ont été découpés en fragments binaires pour suivre la convention déjà employée par P22; le guide du dossier donne l’ordre de concaténation, les tailles et les SHA-256 des originaux réassemblés.
+
+La notice `LIRE-MOI.md` et le fichier `SOURCES.md` sont conservés avec le lot. L’inventaire comporte l’unité J01; le manifeste global décrit chaque fichier de pièce et `SHA256SUMS` contrôle les fichiers stockés et les notices locales.
+
+[Ouvrir le dossier Cabinet marquant](fonds/J01-cabinet-marquant/README.md).

@@ -1,13 +1,15 @@
 # Bibliothèque impériale
 
-Fonds documentaire de Dani · Tour 01, 30 novembre 2026.
+Fonds documentaire de Dani · état au 30 novembre 2026.
 
-20 unités documentaires et 24 ensembles à approfondir au deuxième tour. La collecte de référence comporte 40 fichiers de pièces, versions et aides de lecture.
+Le catalogue compte 22 unités : 20 au Tour 01, P22 au Tour 02 et J01, un cabinet de 12 pièces historiques (1699–1897). Le registre du Tour 02 conserve 24 pistes à approfondir. Le manifeste global décrit 62 fichiers documentaires et versions; 68 fichiers sont conservés sous `fonds/`, notices locales comprises.
 
-[Feuilleter le fonds hors ligne](index.html) · [Nomenclature complète](Nomenclature-T01.md) · [Registre du deuxième tour](registre-tour-02.csv)
+[Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
-Les documents sont classés dans `fonds/`. Chaque notice précise la source, la cote, l’étendue exacte de la copie et ses limites. Les droits et attributions restent attachés à chaque pièce.
+Les documents sont classés dans `fonds/`. Chaque notice précise la source, la cote, l’étendue exacte de la copie et ses limites. Les droits et attributions restent attachés à chaque pièce. Les deux notices d’origine du cabinet, [LIRE-MOI.md](fonds/J01-cabinet-marquant/LIRE-MOI.md) et [SOURCES.md](fonds/J01-cabinet-marquant/SOURCES.md), sont conservées avec le lot.
 
-Le rapport médical Apollo-Soyouz est conservé dans son intégralité. [Lire les 140 pages](fonds/G02-apollo-soyouz/NASA-SP-411-lecture.pdf) · [Télécharger l’original de la NASA sous ZIP](fonds/G02-apollo-soyouz/NASA-SP-411-original.zip). Ces deux fichiers portent à 41 le nombre de fichiers sous `fonds/` dans cette édition.
+Le rapport médical Apollo-Soyouz est conservé dans son intégralité. [Lire les 140 pages](fonds/G02-apollo-soyouz/NASA-SP-411-lecture.pdf) · [Télécharger l’original de la NASA sous ZIP](fonds/G02-apollo-soyouz/NASA-SP-411-original.zip).
+
+Les quatre longs PDF du cabinet sont conservés en fragments binaires sans recompression. Le [guide J01](fonds/J01-cabinet-marquant/README.md) donne les commandes de réassemblage et le SHA-256 de chaque document reconstitué.
 
 L’intégrité de tout le lot se vérifie après extraction avec `sha256sum -c SHA256SUMS`.
