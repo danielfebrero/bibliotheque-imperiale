@@ -19,3 +19,7 @@ Versement d’un ensemble de douze pièces historiques, chacune ajoutée à `mai
 La notice `LIRE-MOI.md` et le fichier `SOURCES.md` sont conservés avec le lot. L’inventaire comporte l’unité J01; le manifeste global décrit chaque fichier de pièce et `SHA256SUMS` contrôle les fichiers stockés et les notices locales.
 
 [Ouvrir le dossier Cabinet marquant](fonds/J01-cabinet-marquant/README.md).
+
+## Suite du Tour 02 · 30 novembre 2026
+
+- [B03 · Les Soviétiques et Berlin, mémorandum à George Shultz](fonds/B03-berlin-1986/README.md) · Division TEI complète d284, tirée de la révision `07d3b195e27c6ccf52bf142383cc46780fb00764` du volume officiel, avec déclarations d’espaces de noms pour une lecture autonome. Cette analyse américaine éclaire les tensions sur la circulation diplomatique à Berlin et les désaccords de lecture visibles dans les annotations marginales.

@@ -2,7 +2,7 @@
 
 Fonds documentaire de Dani · état au 30 novembre 2026.
 
-Le catalogue compte 22 unités : 20 au Tour 01, P22 au Tour 02 et J01, un cabinet de 12 pièces historiques (1699–1897). Le registre du Tour 02 conserve 24 pistes à approfondir. Le manifeste global décrit 62 fichiers documentaires et versions; 68 fichiers sont conservés sous `fonds/`, notices locales comprises.
+Le catalogue compte 23 unités · 20 au Tour 01, 2 au Tour 02 et J01, un cabinet de 12 pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -11,5 +11,9 @@ Les documents sont classés dans `fonds/`. Chaque notice précise la source, la 
 Le rapport médical Apollo-Soyouz est conservé dans son intégralité. [Lire les 140 pages](fonds/G02-apollo-soyouz/NASA-SP-411-lecture.pdf) · [Télécharger l’original de la NASA sous ZIP](fonds/G02-apollo-soyouz/NASA-SP-411-original.zip).
 
 Les quatre longs PDF du cabinet sont conservés en fragments binaires sans recompression. Le [guide J01](fonds/J01-cabinet-marquant/README.md) donne les commandes de réassemblage et le SHA-256 de chaque document reconstitué.
+
+## Nouveaux versements du Tour 02
+
+- [B03 · Les Soviétiques et Berlin, mémorandum à George Shultz](fonds/B03-berlin-1986/README.md)
 
 L’intégrité de tout le lot se vérifie après extraction avec `sha256sum -c SHA256SUMS`.
