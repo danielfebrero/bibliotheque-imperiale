@@ -2,7 +2,7 @@
 
 Fonds documentaire de Dani · état au 30 novembre 2026.
 
-Le catalogue principal compte 52 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
+Le catalogue principal compte 53 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -69,3 +69,5 @@ Cinq unités et dix copies de conservation ont rejoint le fonds. Le numéro inau
 - [C05 · Tchernobyl · le message d’assistance de Reagan à Gorbatchev](fonds/C05-tchernobyl-offre-assistance/README.md)
 
 - [C06 · Tchernobyl · le compte rendu de Hans Blix à son retour de mission](fonds/C06-tchernobyl-retour-blix/README.md)
+
+- [C07 · Tchernobyl · la note d’Abramowitz sur les premières estimations de victimes](fonds/C07-tchernobyl-estimation-inr/README.md)

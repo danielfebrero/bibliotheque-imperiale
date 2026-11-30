@@ -83,3 +83,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [C05 · Tchernobyl · le message d’assistance de Reagan à Gorbatchev](fonds/C05-tchernobyl-offre-assistance/README.md). Le télégramme anciennement classé secret distingue le message présidentiel et la demande de renseignements sur les retombées.
 
 - [C06 · Tchernobyl · le compte rendu de Hans Blix à son retour de mission](fonds/C06-tchernobyl-retour-blix/README.md). Le document distingue l’appel du 9 mai de sa transmission le lendemain. La notice repère les renvois vers la conférence de presse et les relevés annoncés.
+
+- [C07 · Tchernobyl · la note d’Abramowitz sur les premières estimations de victimes](fonds/C07-tchernobyl-estimation-inr/README.md). Copie FOIA de trois pages avec la feuille de provenance du dépositaire. Les chiffres mentionnés sont des estimations contemporaines.
