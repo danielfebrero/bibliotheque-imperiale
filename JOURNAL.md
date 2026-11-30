@@ -81,3 +81,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [D06 · Herculanum · le texte conservé du papyrus PHerc. 1667](fonds/D06-herculanum-pherc-1667/README.md). Panorama officiel de 12 000 × 924 pixels, copié à l’octet près. La notice délimite la portion du rouleau qui a survécu et renvoie à la transcription révisée.
 
 - [C05 · Tchernobyl · le message d’assistance de Reagan à Gorbatchev](fonds/C05-tchernobyl-offre-assistance/README.md). Le télégramme anciennement classé secret distingue le message présidentiel et la demande de renseignements sur les retombées.
+
+- [C06 · Tchernobyl · le compte rendu de Hans Blix à son retour de mission](fonds/C06-tchernobyl-retour-blix/README.md). Le document distingue l’appel du 9 mai de sa transmission le lendemain. La notice repère les renvois vers la conférence de presse et les relevés annoncés.
