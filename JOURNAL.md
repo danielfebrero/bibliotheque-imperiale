@@ -55,3 +55,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 ## Tour 05 · 30 novembre 2026
 
 - [M06 · Cherokee Phoenix · deuxième numéro](fonds/M06-cherokee-phoenix-1828-02-28/README.md). Les quatre pages en JPEG IIIF à pleine définition, octet pour octet.
+
+- [M07 · Cherokee Phoenix · troisième numéro](fonds/M07-cherokee-phoenix-1828-03-06/README.md). Le PDF institutionnel complet de quatre pages, conservé octet pour octet.
