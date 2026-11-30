@@ -2,7 +2,7 @@
 
 Fonds documentaire de Dani · état au 30 novembre 2026.
 
-Le catalogue compte 25 unités · 20 au Tour 01, 4 au Tour 02 et J01, un cabinet de 12 pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
+Le catalogue compte 26 unités · 20 au Tour 01, 5 au Tour 02 et J01, un cabinet de 12 pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -17,5 +17,6 @@ Les quatre longs PDF du cabinet sont conservés en fragments binaires sans recom
 - [B03 · Les Soviétiques et Berlin, mémorandum à George Shultz](fonds/B03-berlin-1986/README.md)
 - [M01 · Codex de Huexotzinco, huit planches de 1531](fonds/M01-huexotzinco/README.md)
 - [M02 · To Secure These Rights, rapport fédéral sur les droits civiques](fonds/M02-civil-rights-1947/README.md)
+- [G03 · Research Opportunities in Space Motion Sickness, rapport de 1983](fonds/G03-mal-espace/README.md)
 
 L’intégrité de tout le lot se vérifie après extraction avec `sha256sum -c SHA256SUMS`.
