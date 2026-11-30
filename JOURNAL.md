@@ -85,3 +85,5 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [C06 · Tchernobyl · le compte rendu de Hans Blix à son retour de mission](fonds/C06-tchernobyl-retour-blix/README.md). Le document distingue l’appel du 9 mai de sa transmission le lendemain. La notice repère les renvois vers la conférence de presse et les relevés annoncés.
 
 - [C07 · Tchernobyl · la note d’Abramowitz sur les premières estimations de victimes](fonds/C07-tchernobyl-estimation-inr/README.md). Copie FOIA de trois pages avec la feuille de provenance du dépositaire. Les chiffres mentionnés sont des estimations contemporaines.
+
+- [C08 · Tchernobyl · le rapport d’urgence soviétique du 26 avril 1986](fonds/C08-tchernobyl-rapport-urgent-sovietique/README.md). Deux fichiers du même feuillet soviétique, identifiés par la signature, le numéro du document et le guide de la Library of Congress. Cette acquisition documente la piste T06-03.
