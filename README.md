@@ -2,7 +2,7 @@
 
 Fonds documentaire de Dani · état au 30 novembre 2026.
 
-Le catalogue principal compte 34 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
+Le catalogue principal compte 39 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -42,5 +42,7 @@ L’intégrité de tout le lot se vérifie après extraction avec `sha256sum -c 
 - [Codex maya de Dresde](fonds/F03-codex-dresde/README.md)
 - [Universalis cosmographia · mappemonde de Waldseemüller](fonds/J02-waldseemuller-1507/README.md)
 - [Entretien de Fountain Hughes, 11 juin 1949](fonds/M05-fountain-hughes/README.md)
+
+Cinq unités et dix copies de conservation ont rejoint le fonds. Le numéro inaugural du *Cherokee Phoenix* est conservé en entier. L’affiche haïtienne complète la brochure de 1804 et la feuille Zimmermann complète le télégramme chiffré. La page imprimée de Nightingale confirme les 24 lignes du CSV. Deux états de l’édition de la lettre d’Hilarion préservent les lectures du papyrus et la trace de leur migration.
 
 [Nomenclature du Tour 04](Nomenclature-T04.md) · [Pistes à poursuivre](registre-tour-04.csv).

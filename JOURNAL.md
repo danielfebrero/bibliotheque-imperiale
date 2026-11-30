@@ -46,4 +46,8 @@ Trois lexiques kusunda rejoignent le fonds de sauvetage numérique. Les listes P
 - [J02 · Universalis cosmographia · mappemonde de Waldseemüller](fonds/J02-waldseemuller-1507/README.md). Assemblage des douze feuilles, JPEG 2000 de 29 700 × 16 500 px, aperçu et métadonnées IIIF.
 - [M05 · Entretien de Fountain Hughes, 11 juin 1949](fonds/M05-fountain-hughes/README.md). Copie de l’entretien de 29 minutes, transcription de l’édition pédagogique et renvoi à la transcription intégrale.
 
+Cinq autres unités et dix fichiers de conservation (32 160 536 octets). Les références A04, B05 et G04 complètent respectivement la brochure haïtienne, le télégramme chiffré et la planche de mortalité. Le numéro inaugural du *Cherokee Phoenix* est conservé en quatre JPEG pleine définition. Deux états du texte EpiDoc de P.Oxy. IV 744 prolongent le dossier des lettres d’Oxyrhynque.
+
+Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les reproductions NARA de la feuille Zimmermann et les fichiers EpiDoc sont identifiés par version. [Nomenclature, copies déposées et commits](Nomenclature-T04.md) · [Pistes issues de la collecte](registre-tour-04.csv)
+
 [Inventaire du Tour 04](Nomenclature-T04.md).
