@@ -19,3 +19,5 @@ Les deux ZIP audio représentent 1 454 570 624 octets. Ils restent consultables 
 [Collection « Cartes, arts et patrimoine »](../../catalogue/collections/cartes-arts-et-patrimoine.md) · [Observation d’origine](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/sauvetage-numerique-2026-11-30/registre.csv#L4)
 
 **Collection personnelle chiffrée · 1er décembre 2026.** Cette collection conserve un exemplaire des trois PDF (K02) et les deux archives audio de la version 1.1 (piste S08). Leurs MD5 concordent avec Zenodo et leurs entrées ont passé le contrôle CRC. L’audio n’a pas été écouté intégralement. Les huit vidéos à accès restreint relèvent toujours du dépôt distinct 3380777.
+
+La sauvegarde du lot `K02` est disponible dans la [Collection personnelle chiffrée](../../collection-personnelle-chiffree/README.md). Les enregistrements associés sont conservés sous S08.

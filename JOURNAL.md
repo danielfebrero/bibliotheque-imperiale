@@ -154,3 +154,7 @@ Le registre compte trois observations supplémentaires, OBS-0130 à OBS-0132, et
 ## Classement des copies personnelles chiffrées · 1er décembre 2026
 
 Les copies des deux vues de Perwich (B06), des articles de Carrington et Hodgson (I04 et I05), du volume de Mercier (J03), des trois lexiques (K02) et des deux séries audio kusunda (piste S08) ont été classées dans la [Collection personnelle chiffrée](ATLAS.md#collection-personnelle-chiffrée). L’étendue de chaque exemplaire figure dans l’inventaire et les notices.
+
+## Sauvegarde des archives personnelles chiffrées · 1er décembre 2026
+
+Les huit ZIP de B06, I04–I05, J03, K02 et de la piste sonore S08 sont conservés sur `main`. Le [manifeste de restauration](collection-personnelle-chiffree/manifeste.csv) donne l’empreinte du ZIP privé de référence et celle de chacun des fichiers publiés. Le [mode de restitution](collection-personnelle-chiffree/README.md) permet de retrouver les huit archives.

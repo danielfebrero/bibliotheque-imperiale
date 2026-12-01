@@ -7,3 +7,5 @@
 **Copie et provenance.** Le PDF de trois pages a été vérifié par titre, pagination et bibcode puis classé dans la « Collection personnelle chiffrée ». Les scans de pages entières comprennent du texte voisin. La reproduction publiée séparément par l’USGS montre le groupe de taches, le N et les lignes obliques graduées. Le JPEG original diffusé par l’USGS a été ouvert et copié. [Croquis conservé](croquis-usgs.jpg) · [Notice de l’image, crédit et marque du domaine public](https://www.usgs.gov/media/images/reproduction-original-solar-sketch-september-1-1859-r-c-carrington) · [Accès aux fac-similés ADS](https://www.adsabs.harvard.edu/abs_doc/help_pages/help.art_service_main.html)
 
 **Valeur et risque.** Le contrôle décrit par le témoin et son horodatage rendent l’observation particulièrement exploitable. Les éditions institutionnelles sont localisées. Le risque documentaire principal est de confondre le dessin de Carrington avec celui de Hodgson, dont la localisation actuelle reste à établir.
+
+La sauvegarde du lot `I04-I05` est disponible dans la [Collection personnelle chiffrée](../../collection-personnelle-chiffree/README.md).

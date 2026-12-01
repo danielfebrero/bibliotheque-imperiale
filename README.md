@@ -9,7 +9,7 @@ Le fonds documentaire de Dani rassemble des manuscrits, des imprimés, des archi
 | Feuilleter les copies après téléchargement du dépôt | [Catalogue hors ligne](index.html) |
 | Reprendre une piste à sa dernière observation | [Index des pistes](catalogue/pistes.csv) · [Observations et sources](catalogue/observations.csv) · [Atlas du patrimoine documentaire à sauvegarder](ATLAS.md) |
 | Vérifier la provenance et l’intégrité d’un fichier | [Manifeste des fichiers rattachés aux cotes](manifest-fichiers.csv) · [Empreintes du dépôt](SHA256SUMS) · [Copies locales par cote](catalogue/copies-locales.csv) · [Originaux en fragments](catalogue/reassemblages.csv) |
-| Repérer les exemplaires personnels chiffrés | [Collection personnelle chiffrée](ATLAS.md#collection-personnelle-chiffrée) |
+| Télécharger les exemplaires personnels chiffrés | [Archives chiffrées et restauration](collection-personnelle-chiffree/README.md) · [Notices des pièces](ATLAS.md#collection-personnelle-chiffrée) |
 | Ajouter un versement ou corriger une notice | [Guide de versement](CONTRIBUTING.md) · [Journal chronologique](JOURNAL.md) |
 
 Le rapport Apollo-Soyouz est disponible en [PDF de lecture de 140 pages](fonds/G02-apollo-soyouz/NASA-SP-411-lecture.pdf) et sous sa [forme originale distribuée par la NASA](fonds/G02-apollo-soyouz/NASA-SP-411-original.zip). La [notice de la planche d’herbier de Darwin](fonds/P22-herbier-darwin/README.md) relie la cote historique P22 au spécimen de Kew.

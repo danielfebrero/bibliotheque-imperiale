@@ -7,3 +7,5 @@
 **Authenticité et conservation.** Le contrôle porte sur le titre, la signature datée, les pages imprimées 67–68, 76 et 97 et leurs vues PDF 73–74, 82 et 103. La lecture du numéro et du lieu-dit a été faite sur l’image de la page 97. Le fichier complet de 637 vues, 54 229 019 octets, concorde avec le MD5 du dépositaire. Une empreinte SHA-256 a été calculée et le volume classé dans la « Collection personnelle chiffrée ». Les deux tomes n’ont pas été lus intégralement.
 
 **P45 · Cartes recherchées.** La parcelle et les variantes du nom fournissent des critères pour identifier le recueil de 1788 si un catalogue le signale. La numérisation de l’imprimé préserve le tableau publié par Mercier. La localisation actuelle et l’état des six cartes qu’il décrit restent inconnus. [Fiche de recherche et fonds de comparaison](../../catalogue/recherches/clarisses-annecy.md)
+
+La sauvegarde du lot `J03` est disponible dans la [Collection personnelle chiffrée](../../collection-personnelle-chiffree/README.md).
