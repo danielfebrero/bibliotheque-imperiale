@@ -29,7 +29,7 @@ Ranger chaque exemplaire personnel chiffré dans le dossier privé « Collection
 
 ## Contributions personnelles · versement du 1er décembre 2026
 
-Dani a remis les sept fichiers de cette [collection](catalogue/collections/contributions-personnelles.md). Les exemplaires sont accessibles dans leurs notices. Les résultats ci-dessous décrivent les contrôles du versement.
+Dani a remis les sept fichiers de cette [collection](catalogue/collections/contributions-personnelles.md). Les exemplaires sont accessibles dans leurs notices. Les cinq témoins sont localisés. Les contrôles de lecture et de copie sont consignés dans leurs notices.
 
 | Cote | Étendue de la copie | Ce qui a été vérifié |
 | --- | --- | --- |
@@ -38,6 +38,8 @@ Dani a remis les sept fichiers de cette [collection](catalogue/collections/contr
 | [N03 · La marge de correction](fonds/N03-marge-de-correction/README.md) | ZIP de 20 fichiers, dont l’essai de 14 pages | Les 19 fichiers décrits dans le manifeste interne concordent avec leurs empreintes. Le calcul du seuil global a été repris sur l’exemple synthétique. |
 | [N04 · La Marée d’encre](fonds/N04-maree-dencre/README.md) | Planche imprimable d’une page | Le facteur de déplacement −20 se déduit des deux pas imprimés. L’essai physique reste à documenter. |
 | [N05 · La Rosace de réciprocité](fonds/N05-rosace-de-reciprocite/README.md) | PDF de 3 pages | Les aires calculées par quadrature pour 4, 8 et 12 lobes concordent avec les formules de la pièce. |
+
+Les pistes [P48 et P49](catalogue/pistes.csv) concernent six fichiers cités dans les contributions. P48 recherche `plaque.txt`, `dessin.svg`, `planche.png` et `planter.py`, mentionnés à la page 4 du fascicule Globe Tree. P49 recherche `modele.py` et `modele.json`, mentionnés à la page 4 de *Quatre faces, ou rien*. Leur conservation comme fichiers autonomes reste à établir.
 
 ## Périmètre et priorités de recherche
 
@@ -190,7 +192,7 @@ Les quatre notices ci-dessous ont changé de cote entre leur commit de collecte 
 
 ## Preuves de découverte et conservation des copies
 
-Au 1er décembre 2026, 74 cotes de `main` ont une copie documentaire dans la version décrite, publique ou vérifiée en collection personnelle. Le contrôle précédent en comptait 69 avant les entrées D11, I04, I05, I06 et J03. Les 16 objets fractionnés ont été vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
+Au 1er décembre 2026, 79 cotes de `main` ont une copie documentaire dans la version décrite, publique ou vérifiée en collection personnelle. Les entrées D11, I04, I05, I06 et J03 avaient porté le total de 69 à 74. Le versement des contributions N01 à N05 y ajoute cinq cotes et sept fichiers originaux. Les 16 objets fractionnés ont été vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
 
 Les deux JPEG de la copie d’étude de la dépêche de Perwich (B06, The National Archives, SP 78/129, f. 180r) ont été ouverts et comparés aux deux empreintes publiées. Leur exemplaire de conservation est chiffré dans l’espace privé. [Notice de B06](fonds/B06-perwich-paris-1670/README.md)
 
