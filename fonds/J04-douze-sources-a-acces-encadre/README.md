@@ -55,6 +55,10 @@ SOMMES
 
 Les tailles et empreintes des PDF complets figurent aussi au [bordereau de réassemblage](../../catalogue/reassemblages.csv). Le rapport public du PEI et le rapport final AF447 sont signalés par leurs liens institutionnels et figurent dans l’exemplaire d’étude personnel.
 
+## Collection personnelle chiffrée
+
+La notice du versement signale notamment le rapport final canadien du PEI, la page 147 du dossier de candidature de Marseille portant les dessins FLC 25367 et FLC 26294, et le rapport final du BEA sur AF447. Le ZIP de conservation compte 104 501 624 octets. Le contrôle a porté sur son enveloppe CMS, sa notice d’ouverture et ses empreintes, sans déchiffrement des pièces. [Fragments du ZIP](../../collection-personnelle-chiffree/J04/) · [Manifeste de restauration](../../collection-personnelle-chiffree/manifeste.csv)
+
 ## Crédits des copies
 
 - **Tombouctou**. Bibliothèque commémorative Mamma Haidara, Bibliothèque numérique mondiale, Library of Congress. Le fichier reproduit l’exemplaire diffusé sur Wikimedia Commons avec sa déclaration de domaine public.
