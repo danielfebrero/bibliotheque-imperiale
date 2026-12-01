@@ -109,3 +109,9 @@ La collecte du 30 novembre ajoute six unités et quatre vues à M07.
 - [F05 · Manuscrit de Voynich](fonds/F05-voynich/README.md). Les 213 vues IIIF pleine définition de la Beinecke, reliure comprise, 560 960 374 octets, et le manifeste IIIF.
 
 [Nomenclature et commits de collecte](Nomenclature-T08.md) · [Registre des quinze pistes](registre-tour-08.csv).
+
+## Classement du 1er décembre 2026
+
+L’[index des cotes](catalogue/cotes.md) donne accès aux 63 unités de l’inventaire principal. L’[index des pistes](catalogue/pistes.csv) regroupe 107 observations des tours 02 à 08 sous 65 identifiants, avec leur dernier état et les registres d’origine. Le catalogue hors ligne intègre la notice de la planche de Darwin (P22) et renvoie à la notice du cabinet J01 pour ses quatre PDF en fragments.
+
+Les [quatre versements complémentaires](README.md#versements-complémentaires) sont cités avec leur branche et la référence de leur dépositaire. Les correspondances F05 et H03 figurent dans l’[atlas](ATLAS.md) et dans la [nomenclature du tour 08](Nomenclature-T08.md). Le [guide de versement](CONTRIBUTING.md) décrit le recalcul des index et des empreintes.
