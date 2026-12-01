@@ -135,3 +135,9 @@ Cinq cotes décrivent des copies déjà conservées au 30 novembre 2026. Leurs 3
 - [M08 · Canada c. Fontaine · arrêt sur les dossiers des pensionnats](fonds/M08-arret-fontaine/README.md) · PDF bilingue publié par la Cour, 45 pages.
 
 [Arborescence antérieure](https://github.com/danielfebrero/bibliotheque-imperiale/tree/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds) · [Empreintes du versement](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/sauvetage-numerique-2026-11-30/SHA256SUMS)
+
+## Contrôle des copies locales · 1er décembre 2026
+
+La photographie IIIF de [Lugano, D10](fonds/D10-lugano-empreintes/README.md), et son manifeste rejoignent le fonds. Les quatre empreintes occupent une même vue. Le texte reste à identifier. Les 69 cotes de `main` ont chacune un contenu documentaire disponible hors ligne dans la version décrite. Les 16 objets fractionnés ont retrouvé l’empreinte de l’original. Les trois PDF de la branche complémentaire ont aussi été réassemblés et la vue WDL 466 contrôlée.
+
+Le versement privé réunit les deux JPEG d’étude de [B06](fonds/B06-perwich-paris-1670/README.md), les trois lexiques [K02](fonds/K02-lexiques-kusunda/README.md) et les deux archives audio liées en S08. La piste P27 garde les seules métadonnées des huit vidéos. [État des copies par cote](catalogue/copies-locales.csv) · [Contrôle des originaux fractionnés](catalogue/reassemblages.csv)

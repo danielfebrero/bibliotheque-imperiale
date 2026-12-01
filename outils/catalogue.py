@@ -11,6 +11,7 @@ import sys
 import tempfile
 import unicodedata
 from collections import Counter, defaultdict
+from datetime import date
 from html.parser import HTMLParser
 from itertools import groupby
 from pathlib import Path
@@ -21,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 COTES = "catalogue/cotes.md"
 PISTES = "catalogue/pistes.csv"
 SOMMES = "SHA256SUMS"
+COPIES = "catalogue/copies-locales.csv"
 
 
 def lire_csv(nom):
@@ -223,6 +225,68 @@ def valider_fonds(dossiers, sommes):
                     raise ValueError(f"{fichier} : empreinte différente pour {chemin}")
 
 
+def etat_copies(documents, fichiers):
+    """Compter les objets documentaires et contrôler les originaux fractionnés."""
+    manifest = lire_csv("manifest-fichiers.csv")
+    objets = defaultdict(set)
+    segments = defaultdict(dict)
+    for r in manifest:
+        chemin = r["chemin"]
+        role = r["role"]
+        m = re.fullmatch(r"(.+)\.part-?(\d+)", chemin)
+        if m:
+            objet, numero = m[1], int(m[2])
+            if numero in segments[objet]:
+                raise ValueError(f"Numéro de fragment répété dans {objet}")
+            segments[objet][numero] = chemin
+        elif role.startswith(("pièce", "version officielle", "fichier de numérisation",
+                              "témoin imprimé", "face portant", "revers du pli",
+                              "édition scientifique", "transcription du tableau", "transcription d’une édition")):
+            objet = chemin
+        else:
+            continue
+        if chemin not in fichiers or int(r["octets"]) <= 0:
+            raise ValueError(f"Contenu documentaire absent ou vide : {chemin}")
+        with open(chemin, "rb") as f:
+            if f.read(80).startswith(b"version https://git-lfs.github.com/spec/v1"):
+                raise ValueError(f"Le fichier de {r['id']} est un pointeur Git LFS : {chemin}")
+        objets[r["id"]].add(objet)
+
+    controles = lire_csv("catalogue/reassemblages.csv")
+    if len(controles) != len(segments) or {r["objet"] for r in controles} != segments.keys():
+        raise ValueError("Vérifier la liste des originaux dans catalogue/reassemblages.csv")
+    for r in controles:
+        objet = r["objet"]
+        parts = segments[objet]
+        if (objet not in objets[r["cote"]] or r["notice"] not in fichiers or
+                sorted(parts) != list(range(1, int(r["fragments"]) + 1))):
+            raise ValueError(f"Référence ou séquence de fragments incorrecte : {objet}")
+        digest = hashlib.sha256()
+        taille = 0
+        for numero in sorted(parts):
+            with open(parts[numero], "rb") as f:
+                for bloc in iter(lambda: f.read(1024 * 1024), b""):
+                    digest.update(bloc)
+                    taille += len(bloc)
+        if taille != int(r["octets"]) or digest.hexdigest() != r["sha256"]:
+            raise ValueError(f"L’original réassemblé ne correspond pas au bordereau : {objet}")
+
+    sortie = io.StringIO(newline="")
+    auteur = csv.writer(sortie, lineterminator="\n")
+    auteur.writerow(("cote", "branche", "depositaire", "reference", "version_conservee",
+                     "objets_documentaires_publics", "dont_reassembles", "copie_privee_verifiee_le", "notice_locale"))
+    for r in sorted(documents, key=lambda x: x["id"]):
+        pieces = objets[r["id"]]
+        privee = r.get("copie_privee_verifiee_le", "")
+        if privee:
+            date.fromisoformat(privee)
+        if not pieces and not privee:
+            raise ValueError(f"{r['id']} : aucune pièce publique ni vérification datée d’une copie privée")
+        auteur.writerow((r["id"], "main", r["producteur_ou_fonds"], r["cote"], r["version"],
+                         len(pieces), sum(p in segments for p in pieces), privee, notice_locale(r, fichiers)))
+    return sortie.getvalue().encode("utf-8-sig")
+
+
 def enregistrer(nom, contenu):
     p = Path(nom)
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -242,7 +306,7 @@ def main():
     args = cli.parse_args()
     os.chdir(ROOT)
     suivis = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
-    fichiers = set(filter(None, suivis)) | {COTES, PISTES}
+    fichiers = set(filter(None, suivis)) | {COTES, PISTES, COPIES}
     documents = lire_csv("inventaire-documents.csv")
     dossiers = {r["id"]: r["dossier"] for r in documents}
     if len(dossiers) != len(documents) or "" in dossiers:
@@ -257,7 +321,7 @@ def main():
     tableau, total = index_pistes()
     sorties = index_collections(documents, fichiers)
     fichiers.update(sorties)
-    sorties.update({COTES: index_cotes(documents, fichiers), PISTES: tableau,
+    sorties.update({COTES: index_cotes(documents, fichiers), PISTES: tableau, COPIES: etat_copies(documents, fichiers),
                     "index.html": catalogue_html(domaines, fichiers)})
     anterieures = lire_sommes(SOMMES)
     chemins = fichiers - {SOMMES}

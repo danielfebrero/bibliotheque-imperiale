@@ -9,3 +9,5 @@ Le dépôt ouvert de 2019, distinct du dépôt vidéo, fournit trois listes de v
 **À vérifier.** Vérifier auprès des déposants les conditions de consultation des vidéos et de consentement de la communauté.
 
 [Recherches par sujet](README.md) · [Observation d’origine](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/sauvetage-numerique-2026-11-30/registre.csv#L4)
+
+**Conservation distincte des vidéos · 1er décembre 2026.** La collection privée conserve désormais les deux archives audio du dépôt lexical 3377537, sous S08. Les huit vidéos du dépôt 3380777 restent signalées par leurs seules métadonnées publiques.

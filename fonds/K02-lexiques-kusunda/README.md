@@ -17,3 +17,5 @@ Les trois PDF sont conservés à l’octet près. Leurs empreintes MD5 concorden
 Les deux ZIP audio représentent 1 454 570 624 octets. Ils restent consultables dans le dépôt source sous `Gyani Maiya Cut Word List Files.zip` (MD5 `a240843914d08e7d5435aaf1293e3e92`) et `Kamala Cut Word List Files.zip` (MD5 `a11f309225e27713ba4d651f818fb0a8`). Les huit vidéos de terrain constituent un [dépôt distinct à accès restreint](../../catalogue/recherches/kusunda.md).
 
 [Collection « Cartes, arts et patrimoine »](../../catalogue/collections/cartes-arts-et-patrimoine.md) · [Observation d’origine](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/sauvetage-numerique-2026-11-30/registre.csv#L4)
+
+**Conservation personnelle · 1er décembre 2026.** Les trois PDF ont un exemplaire personnel chiffré. Les deux ZIP audio de la version 1.1 ont aussi été conservés sous forme chiffrée (piste S08). Leurs MD5 concordent avec Zenodo et leurs entrées ont passé le contrôle CRC. L’audio n’a pas été écouté intégralement. Les huit vidéos à accès restreint relèvent toujours du dépôt distinct 3380777.

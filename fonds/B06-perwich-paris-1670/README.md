@@ -40,3 +40,5 @@ Les deux vues d’étude des National Archives ont été contrôlées dans leur 
 Crédit du manuscrit et des transcriptions de la table et des passages en clair : The National Archives, SP 78/129, f. 180r, Ruth Selman, 2025. Contient des informations du secteur public britannique sous Open Government Licence v3.0. Les Archives précisent les conditions propres à la publication des images. L’édition imprimée de 1903 est reproduite d’après l’exemplaire numérisé diffusé par Internet Archive et Wikimedia Commons. [OGL v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) · [Conditions des National Archives](https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/)
 
 [registre des pistes](../../catalogue/pistes.csv)
+
+**Conservation personnelle · 1er décembre 2026.** Les deux JPEG de la copie d’étude ont été ouverts. Leurs dimensions et leurs empreintes correspondent au tableau ci-dessus. L’exemplaire personnel chiffré est conservé dans l’espace privé.
