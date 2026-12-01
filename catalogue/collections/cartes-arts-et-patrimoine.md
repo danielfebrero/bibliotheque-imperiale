@@ -8,6 +8,7 @@
 | --- | --- | --- | --- |
 | J01 | [Cabinet marquant · douze pièces historiques](../../fonds/J01-cabinet-marquant/README.md) | 1699–1897 | [Notice](https://github.com/danielfebrero/bibliotheque-imperiale/tree/main/fonds/J01-cabinet-marquant) |
 | J02 | [Universalis cosmographia · mappemonde de Waldseemüller](../../fonds/J02-waldseemuller-1507/README.md) | 1507 | [Notice](https://www.loc.gov/item/2003626426/) |
+| J03 | [Les biens des clarisses d’Annecy · le répertoire publié par J. Mercier](../../fonds/J03-mercier-clarisses-annecy/README.md) | 1788 pour le répertoire cité · 1881 pour l’édition de J. Mercier | [Notice](https://bib.rero.ch/vs/documents/9300) |
 | K01 | [Au clair de la lune, phonautogramme du 9 avril 1860](../../fonds/K01-scott-martinville/README.md) | 9 avril 1860 · restitutions de 2008 et 2009 | [Notice](https://www.firstsounds.org/sounds/scott.php#36) |
 | K02 | [Trois lexiques kusunda du Népal](../../fonds/K02-lexiques-kusunda/README.md) | 26 août 2019 · version 1.1 | [Notice](https://zenodo.org/records/3377537) |
 

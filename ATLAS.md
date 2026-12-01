@@ -76,6 +76,20 @@ La version 6 du jeu **BCO-DMO 765141** rassemble des observations de phytoplanct
 
 Fixer la version par le DOI **10.26008/1912/bco-dmo.765141.6**. Comparer les en-têtes et quelques identifiants de taxons aux tables du producteur, puis l’empreinte du CSV après décompression au relevé de conservation. Garder ensemble données, dictionnaire, méthodes et licence pour permettre une nouvelle analyse écologique. [DOI de la version 6](https://doi.org/10.26008/1912/bco-dmo.765141.6) · [Contrôle du CSV conservé](https://github.com/danielfebrero/bibliotheque-imperiale/blob/51db51d995a6d4cbbdfdaf840bfd32379f74be08/fonds/sauvetage-numerique-2026-11-30/09-plancton/README-atlantique-ouest.md)
 
+### La lettre d’Heqanakht à Mérisou
+
+**D11 · Témoin localisé.** Le papyrus 22.3.516 du Met, vers 1961–1917 av. J.-C., relie une location de terres à Perhaa aux rations d’un employé. La traduction publiée donne à Nakht un sac d’orge pour le mois et un demi-sac à ses dépendants au premier jour du mois. Les colonnes et les lacunes ont été examinées sur les deux faces. Les quatre vues en définition originale et la notice du musée sont conservées. [Fac-similés et provenance](fonds/D11-heqanakht-lettre-i/README.md) · [Notice du Met](https://www.metmuseum.org/art/collection/search/545445)
+
+### L’éclat solaire du 1er septembre 1859
+
+| Cote et témoin localisé | Ce qui a été lu | Copie conservée |
+| --- | --- | --- |
+| [I04 · Carrington](fonds/I04-carrington-soleil-1859/README.md) | P. 13–15. Il fait bouger l’image pour tester une fuite de lumière et note la disparition des plages blanches à 11 h 23, heure de Greenwich. | Trois pages en privé. Reproduction USGS du dessin en accès public. |
+| [I05 · Hodgson](fonds/I05-hodgson-soleil-1859/README.md) | P. 15–16. À Highgate, il estime la durée à cinq minutes et l’extinction vers 11 h 25. Son agrandissement est mentionné en note. | Deux pages en privé. Le dessin exposé reste recherché sous P46. |
+| [I06 · Kew et Greenwich](fonds/I06-kew-greenwich-1859/README.md) | En-têtes et lignes du 1er septembre. À 11 h 20, H vaut 17 265,3 nT à Kew et 17 357,4 nT à Greenwich. | Les six fichiers de l’édition numérique v1.0 de 2023 sont conservés avec leurs empreintes. |
+
+Les deux heures d’extinction restent attribuées à leurs observateurs. Les données géomagnétiques sont une reconstruction publiée en 2023 à partir des tracés historiques. [Carrington](https://doi.org/10.1093/mnras/20.1.13) · [Hodgson](https://doi.org/10.1093/mnras/20.1.15a) · [Édition des mesures](https://doi.org/10.5285/c03ec758-d74d-4267-97fe-1be409f4c366)
+
 ## Œuvres attestées dont un exemplaire reste recherché
 
 ### Abbon de Fleury et le commentaire sur les Évangiles
@@ -90,11 +104,19 @@ L’édition londonienne d’*An Appeal to the Candid and Spirited Authors of th
 
 Pour authentifier un exemplaire retrouvé, comparer la page de titre, l’adresse de Johnson et Payne, les 46 pages numérotées suivies de deux pages non numérotées et le feuillet publicitaire final. Confronter ensuite un passage aux citations de 1769. Une réponse datée de Glasgow peut établir la localisation actuelle. Une photographie autorisée ou une description matérielle permettra de contrôler l’identité. En attendant, conserver le signalement, la notice et les citations paginées. Le service de conservation décidera des possibilités de prise de vue.
 
+### Les six cartes des clarisses d’Annecy et le dessin de Hodgson
+
+**J03 · Imprimé localisé. P45 · Recueil de 1788 recherché.** J. Mercier décrit six cartes coloriées aux p. 67–68 de son étude de 1881. À la p. 97, son tableau identifie le nº 2902 d’Annecy-le-Vieux comme le « Pré aux Barattes ». Le volume numérisé de 637 vues a été copié en entier en privé. La cote actuelle et la survie des six cartes restent à établir. [J03 · édition et lecture](fonds/J03-mercier-clarisses-annecy/README.md) · [P45 · fonds à comparer](catalogue/recherches/clarisses-annecy.md)
+
+**P46 · Dessin recherché.** L’article de Hodgson, p. 16, atteste que son agrandissement de l’éclat solaire a été exposé le 11 novembre 1859. La note éditoriale le situait alors dans les locaux de la Royal Astronomical Society. Chercher une cote de dessin dans les archives de la séance et distinguer l’agrandissement du croquis initial. [Témoignage conservé en I05](fonds/I05-hodgson-soleil-1859/README.md)
+
 ## Témoin dont l’existence reste incertaine
 
 **Un exemplaire indépendant qui conserverait la fin de WDL 466.** La lacune décrite à Tombouctou justifie la recherche. Elle laisse ouverte l’existence d’un deuxième témoin. Partir du catalogue de la bibliothèque Mamma Haïdara dans la salle de lecture HMML, relever le titre arabe transcrit pour WDL 466 (*كتاب حساب النيم وهو فى علم النجوم*) et comparer les premiers mots des manuscrits candidats. Les métadonnées de la salle se réutilisent sous CC BY 4.0. Pour les images de cette collection, suivre les conditions d’autorisation de HMML. [Titre arabe et provenance de WDL 466](https://commons.wikimedia.org/wiki/File:On_the_Calculation_of_Numbers_in_the_Science_of_Astronomy_WDL466.jpg) · [Catalogue du fonds malien](https://hmml.org/collections/repositories/mali/mamma-haidara-library/) · [Accès et réutilisation HMML](https://www.vhmml.org/terms)
 
 Pour retenir un candidat, relever une cote distincte et un passage qui recouvre les dernières lignes lisibles de WDL 466 puis se poursuit au-delà. Faire comparer le raccord et les variantes par un second lecteur. Conserver les cotes, les transcriptions autorisées et l’argument d’identification, y compris si le rapprochement échoue.
+
+**P47 · Le compte rendu de Perhaa a-t-il été rédigé ?** Au verso de D11, Heqanakht réclame un état écrit des créances recouvrées. Sa demande est lisible en traduction. La réponse éventuelle demeure hypothétique. Les six fragments comptables 22.3.523a–f offrent des noms et des mentions de grain à comparer avant toute identification. [Lettre I du Met](https://www.metmuseum.org/art/collection/search/545445) · [Fragments comptables](https://www.metmuseum.org/art/collection/search/545452)
 
 ## Registre des pistes secondaires
 
@@ -105,6 +127,9 @@ Pour retenir un candidat, relever une cote distincte et un passage qui recouvre 
 | **Citations de Paterson en 1769** · Extraits attestés dans deux comptes rendus. Valeur historique forte, risque de prendre un extrait pour le texte intégral. | L’étude en accès libre renvoie au *Monthly Review*, vol. 40, p. 166–167, et au *Critical Review*, vol. 28, p. 387–388. Vérifier chaque passage sur la page du périodique avant de l’attribuer à Paterson. [Étude, notes 8 et 11](https://hdl.handle.net/11250/3052650) | Deux transcriptions avec auteur de la citation, date, page et coupures. Ajouter le lien ou l’image selon les droits de la reproduction. |
 | **Te Tiriti o Waitangi** · Neuf feuilles localisées. Index des signatures à rapprocher des images. Valeur historique majeure, risque de perte de contexte. | Archives New Zealand propose les neuf images en haute résolution. Comparer le nom de la feuille, la langue et l’emplacement des signatures au descriptif officiel. [Feuilles et conditions culturelles de réutilisation](https://www.archives.govt.nz/discover-our-stories/the-treaty-of-waitangi/the-sheets-and-signatures-of-te-tiriti-o-waitangi) | Garder les vues entières et la concordance. Les consignes demandent une présentation contextualisée et proscrivent l’emploi décoratif des signatures māories. [Inventaire des neuf copies](https://github.com/danielfebrero/bibliotheque-imperiale/blob/51db51d995a6d4cbbdfdaf840bfd32379f74be08/fonds/A03-waitangi/README.md) |
 | **Corpus oral kusunda du Népal** · Trois lexiques conservés, huit vidéos de terrain signalées à accès restreint. Valeur linguistique majeure, risque matériel indéterminé. | Sur Zenodo, distinguer le DOI des lexiques de celui des vidéos. Vérifier dates, locutrices, version et inventaire. L’accès aux vidéos passe par les déposants. La demande précise comment les travaux bénéficieront à la communauté kusunda. [Lexiques](https://zenodo.org/records/3377537) · [Notice des huit vidéos](https://zenodo.org/records/3380777) | Conserver les notices, l’inventaire et les conditions avec les lexiques. [K02 · Trois lexiques conservés](fonds/K02-lexiques-kusunda/README.md) · [P27 · Notice des vidéos](catalogue/recherches/kusunda.md). Pour les vidéos, inscrire l’étendue exacte de toute autorisation avant une copie. [État des fichiers conservés](https://github.com/danielfebrero/bibliotheque-imperiale/blob/51db51d995a6d4cbbdfdaf840bfd32379f74be08/fonds/sauvetage-numerique-2026-11-30/03-kusunda/README-lexiques.md) |
+| **P45 · Clarisses d’Annecy** · Recueil recherché. Valeur historique forte, risque de dispersion. | Partir du nº 2902, Pré aux Barattes, et des variantes du nom du géomètre dans l’imprimé. [Fonds et méthode](catalogue/recherches/clarisses-annecy.md) | [Édition de 1881, J03](fonds/J03-mercier-clarisses-annecy/README.md), p. 67–68 et 97. |
+| **P46 · Diagramme de Hodgson** · Dessin exposé en 1859, localisation actuelle inconnue. | Vérifier les pièces présentées à la séance du 11 novembre et les catalogues de dessins. [Source imprimée](https://doi.org/10.1093/mnras/20.1.15a) | Relever la cote, le support et les annotations. [I05](fonds/I05-hodgson-soleil-1859/README.md) |
+| **P47 · Compte rendu de Perhaa** · Existence incertaine. | Contrôler les mentions de personnes et de créances dans les fragments du même dépôt. [22.3.523a–f](https://www.metmuseum.org/art/collection/search/545452) | Conserver la distinction entre la demande au verso du papyrus et un éventuel document en réponse. [D11](fonds/D11-heqanakht-lettre-i/README.md) |
 
 ## Copies reclassées sur main · 1er décembre 2026
 
@@ -140,7 +165,7 @@ Les quatre notices ci-dessous ont changé de cote entre leur commit de collecte 
 
 ## Preuves de découverte et conservation des copies
 
-Le contrôle du 1er décembre porte sur les versions décrites par les notices. Les 69 cotes de `main` ont chacune au moins un fichier qui porte le contenu de la pièce. Les 16 objets fractionnés ont été vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
+Au 1er décembre 2026, 74 cotes de `main` ont une copie documentaire dans la version décrite, publique ou vérifiée en collection personnelle. Le contrôle précédent en comptait 69 avant les entrées D11, I04, I05, I06 et J03. Les 16 objets fractionnés ont été vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
 
 Les deux JPEG de la copie d’étude de la dépêche de Perwich (B06, The National Archives, SP 78/129, f. 180r) ont été ouverts et comparés aux deux empreintes publiées. Leur exemplaire de conservation est chiffré dans l’espace privé. [Notice de B06](fonds/B06-perwich-paris-1670/README.md)
 

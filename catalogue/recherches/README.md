@@ -1,6 +1,6 @@
 # Dossiers de recherche
 
-Ces vingt fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre les fichiers conservés. Une piste peut aussi conduire à une notice d’archives ou à une pièce sous accès réservé.
+Ces fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre les fichiers conservés. Une piste peut aussi conduire à une notice d’archives ou à une pièce sous accès réservé.
 
 [Toutes les pistes](../pistes.csv) · [Registre des observations](../observations.csv) · [Collections](../README.md)
 
@@ -8,6 +8,7 @@ Ces vingt fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre
 
 | Piste | Document | Lecture et conservation |
 | --- | --- | --- |
+| P45 | [Recueil des biens des clarisses d’Annecy, 1788](clarisses-annecy.md) | Six cartes signalées par Mercier. Le répertoire imprimé et la parcelle 2902 sont vérifiés en [J03](../../fonds/J03-mercier-clarisses-annecy/README.md). |
 | P42 | [Bandes d’Alan Lomax, Caraïbes orientales, 1962](alan-lomax.md) | Copie institutionnelle des bandes localisée à Trinidad. Catalogues consultés. Aucune bande versée. |
 | P41 | [Diapositives de Segregation Story, Gordon Parks](gordon-parks.md) | Diapositives localisées par la fondation. Catalogue et légendes d’exposition consultés. Aucune diapositive versée. |
 | P27 | [Huit vidéos de terrain en kusunda, Népal](kusunda.md) | Huit vidéos localisées sur Zenodo. Seule leur notice publique est conservée. Trois lexiques distincts sont copiés en [K02](../../fonds/K02-lexiques-kusunda/README.md). |
@@ -17,6 +18,7 @@ Ces vingt fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre
 
 | Piste | Document | Lecture et conservation |
 | --- | --- | --- |
+| P46 | [Diagramme de Richard Hodgson, Highgate, 1859](../../fonds/I05-hodgson-soleil-1859/README.md) | Exposé en séance selon l’article de l’observateur. Lieu de conservation actuel à établir. |
 | P32 | [Données du Continuous Plankton Recorder Survey](../../fonds/I03-plancton-cpr/README.md) | Trois jeux publiés localisés et copiés en [I03](../../fonds/I03-plancton-cpr/README.md). Versions et étendue précisées pour chaque série. |
 | P33 | [Rapport interne Shell The Greenhouse Effect, 1988](shell-1988.md) | Fac-similé localisé. Couverture, sommaire et tableau 8 lus. Empreinte relevée, aucun PDF versé sur main. |
 
@@ -48,6 +50,7 @@ Ces vingt fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre
 
 | Piste | Document | Lecture et conservation |
 | --- | --- | --- |
+| P47 | [Compte rendu de Perhaa demandé par Heqanakht](../../fonds/D11-heqanakht-lettre-i/README.md) | Demande lue au verso. La rédaction du document reste incertaine. |
 | P31 | [Brouillons de Vera Rubin sur la rotation des galaxies](vera-rubin.md) | Brouillons localisés dans l’inventaire, boîte 199. Inventaire consulté, feuillets à examiner. |
 | P28 | [Correspondance de recherche d’Alexandre Grothendieck](grothendieck.md) | Copies de lettres localisées dans la liasse 134-2. Inventaire consulté, correspondance à examiner. |
 | P08 | [Manuscrits de la bibliothèque Mamma Haïdara, Tombouctou](tombouctou.md) | Témoin WDL 9658 localisé et déjà copié en [D01](../../fonds/D01-tombouctou/README.md). Les autres témoins juridiques restent recherchés. |

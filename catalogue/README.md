@@ -6,14 +6,14 @@ Choisir un sujet pour ouvrir les notices des pièces, consulter leurs sources ou
 
 | Collection | Unités sur main |
 | --- | ---: |
-| [Cartes, arts et patrimoine](collections/cartes-arts-et-patrimoine.md) | 4 |
-| [Climat et histoire naturelle](collections/climat-et-histoire-naturelle.md) | 4 |
+| [Cartes, arts et patrimoine](collections/cartes-arts-et-patrimoine.md) | 5 |
+| [Climat et histoire naturelle](collections/climat-et-histoire-naturelle.md) | 7 |
 | [Diplomatie et décisions publiques](collections/diplomatie-et-decisions-publiques.md) | 17 |
 | [Droits, traités et sociétés](collections/droits-traites-et-societes.md) | 18 |
 | [Inventions et informatique](collections/inventions-et-informatique.md) | 3 |
-| [Manuscrits et inscriptions](collections/manuscrits-et-inscriptions.md) | 18 |
+| [Manuscrits et inscriptions](collections/manuscrits-et-inscriptions.md) | 19 |
 | [Médecine et santé](collections/medecine-et-sante.md) | 5 |
-| **Total** | **69** |
+| **Total** | **74** |
 
 <!-- catalogue:fin -->
 

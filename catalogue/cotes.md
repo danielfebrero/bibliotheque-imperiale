@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 69 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 74 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -54,6 +54,7 @@ Les 69 unités de l’inventaire principal sont classées par cote. Le titre mè
 | D08 | [Logia d'Oxyrhynque · P.Oxy. I 1](../fonds/D08-logia-oxyrhynque/README.md) | vers 200 de notre ère | [Notice](https://papyri.info/current/62838) |
 | D09 | [Papyrus d’Herculanum PHerc. 172 · images de détection d’encre](../fonds/D09-herculanum-pherc-172/README.md) | Antiquité · rendus répertoriés le 30 novembre 2026 | [Notice](https://scrollprize.org/data_browser/PHerc0172) |
 | D10 | [Lugano · quatre empreintes de fragments sur une reliure](../fonds/D10-lugano-empreintes/README.md) | XIVᵉ siècle · reliure d’un imprimé de 1588 | [Notice](https://fragmentarium.ms/overview/F-nlzw) |
+| D11 | [Heqanakht à Mérisou · louer des terres à Perhaa](../fonds/D11-heqanakht-lettre-i/README.md) | Vers 1961–1917 av. J.-C. · XIIᵉ dynastie | [Notice](https://www.metmuseum.org/art/collection/search/545445) |
 
 ## E
 
@@ -98,6 +99,9 @@ Les 69 unités de l’inventaire principal sont classées par cote. Le titre mè
 | I01 | [CO₂ atmosphérique · moyennes mensuelles du Mauna Loa](../fonds/I01-mauna-loa/README.md) | mars 1958 à octobre 2026, fichier du 19 novembre 2026 | [Notice](https://gml.noaa.gov/ccgg/trends/data.html) |
 | I02 | [Carotte de glace de Vostok · 420 000 ans de climat](../fonds/I02-vostok/README.md) | forage 1990–1998 · enregistrement 420 000 ans | [Notice](https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/vostok/) |
 | I03 | [Continuous Plankton Recorder · trois jeux de données sur le plancton](../fonds/I03-plancton-cpr/README.md) | 1946–2022, selon la série | [Notice](https://www.cprsurvey.org/data/data-policy/) |
+| I04 | [Le Soleil du 1er septembre 1859 · Richard C. Carrington](../fonds/I04-carrington-soleil-1859/README.md) | 1er septembre 1859 · publication le 11 novembre 1859 | [Notice](https://doi.org/10.1093/mnras/20.1.13) |
+| I05 | [Le Soleil du 1er septembre 1859 · Richard Hodgson](../fonds/I05-hodgson-soleil-1859/README.md) | 1er septembre 1859 · publication le 11 novembre 1859 | [Notice](https://doi.org/10.1093/mnras/20.1.15a) |
+| I06 | [Tempête géomagnétique de 1859 · mesures de Kew et de Greenwich](../fonds/I06-kew-greenwich-1859/README.md) | 25 août–5 septembre 1859 · édition numérique v1.0, novembre 2023 | [Notice](https://doi.org/10.5285/c03ec758-d74d-4267-97fe-1be409f4c366) |
 
 ## J
 
@@ -105,6 +109,7 @@ Les 69 unités de l’inventaire principal sont classées par cote. Le titre mè
 | --- | --- | --- | --- |
 | J01 | [Cabinet marquant · douze pièces historiques](../fonds/J01-cabinet-marquant/README.md) | 1699–1897 | [Notice](https://github.com/danielfebrero/bibliotheque-imperiale/tree/main/fonds/J01-cabinet-marquant) |
 | J02 | [Universalis cosmographia · mappemonde de Waldseemüller](../fonds/J02-waldseemuller-1507/README.md) | 1507 | [Notice](https://www.loc.gov/item/2003626426/) |
+| J03 | [Les biens des clarisses d’Annecy · le répertoire publié par J. Mercier](../fonds/J03-mercier-clarisses-annecy/README.md) | 1788 pour le répertoire cité · 1881 pour l’édition de J. Mercier | [Notice](https://bib.rero.ch/vs/documents/9300) |
 
 ## K
 
