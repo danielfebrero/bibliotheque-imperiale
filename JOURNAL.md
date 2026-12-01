@@ -63,3 +63,7 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 Quatre unités et vingt fichiers de conservation ont rejoint le fonds. Les trois PDF sources totalisent 184 pages numériques. Le carnet Delilah, cote AMT/H/1/1, est versé en intégralité sous Open Government Licence v3.0. Deux témoins astronomiques de Tombouctou et un rapport sanitaire de 1858 accompagnent ce versement.
 
 [Nomenclature et commits](Nomenclature-Complements-2026-11-30.md) · [Registre des pistes](registre-versements-complementaires.csv)
+
+## WDL 466 · Identification de la vue F05 · 1er décembre 2026
+
+Le JPEG de Tombouctou reproduit la première des 24 pages du PDF de la Library of Congress. La notice consigne les repères visuels et la comparaison avec les 24 images. La recherche d’un exemplaire qui transmettrait la fin se poursuit sous R01. [Notice et méthode](fonds/F05-tombouctou-calcul-astronomique/README.md) · [Page 1 du fac-similé](https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/00/46/6/wdl_00466/wdl_00466.pdf#page=1)

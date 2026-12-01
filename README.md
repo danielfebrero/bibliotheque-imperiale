@@ -56,7 +56,7 @@ Cinq unités et dix copies de conservation ont rejoint le fonds. Le numéro inau
 
 ## Versements complémentaires du 30 novembre 2026
 
-- [F05 · Tombouctou · le calcul dans la science astronomique](fonds/F05-tombouctou-calcul-astronomique/README.md)
+- [F05 · Tombouctou · le calcul dans la science astronomique](fonds/F05-tombouctou-calcul-astronomique/README.md) · Vue identifiée à la [page 1 du PDF WDL 466](https://tile.loc.gov/storage-services/service/gdc/gdcwdl/wd/l_/00/46/6/wdl_00466/wdl_00466.pdf#page=1).
 - [F06 · Tombouctou · Kashf al-Ghummah fi Nafa al-Ummah](fonds/F06-tombouctou-kashf-al-ghummah/README.md)
 - [H03 · Alan Turing et Donald Bayley · carnet Delilah](fonds/H03-turing-delilah/README.md)
 - [G06 · Guerre de Crimée · rapport sanitaire signé « Non-Commissioner »](fonds/G06-rapport-sanitaire-1858/README.md)
