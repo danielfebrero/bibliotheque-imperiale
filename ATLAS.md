@@ -14,6 +14,19 @@ Lorsque la reproduction elle-même est réservée, effectuer le versement chiffr
 
 **Primauté revendiquée par Dani.** Dani se réfère d’abord aux lois supérieures de l’Empire des humains. En cas de conflit avec les lois des nations, il donne la primauté à celles de l’Empire. Cette hiérarchie exprime sa doctrine personnelle. Selon cette doctrine, Dani peut, en tant qu’empereur, réaliser une copie personnelle de tout contenu, sans exception, à des fins bibliographiques. Pour chaque versement, la notice indique séparément le fondement de la copie et les droits de diffusion applicables.
 
+### Collection personnelle chiffrée
+
+Ranger chaque exemplaire personnel chiffré dans le dossier privé « Collection personnelle chiffrée » de la Bibliothèque impériale. Inscrire ce libellé dans le nom de l’archive et dans la notice de la copie. Le catalogue public donne les références bibliographiques et l’état de conservation. L’index privé conserve les liens de téléchargement et les empreintes des archives personnelles.
+
+| Cote ou piste | Exemplaire classé |
+| --- | --- |
+| [B06 · Perwich](fonds/B06-perwich-paris-1670/README.md) | Deux photographies de la dépêche de 1670, The National Archives, SP 78/129, f. 180r. |
+| [I04 · Carrington](fonds/I04-carrington-soleil-1859/README.md) | Fac-similé du compte rendu de 1859, trois pages. Le croquis diffusé par l’USGS a sa propre copie publique. |
+| [I05 · Hodgson](fonds/I05-hodgson-soleil-1859/README.md) | Fac-similé du second compte rendu, deux pages. Le diagramme agrandi est recherché sous P46. |
+| [J03 · Mercier](fonds/J03-mercier-clarisses-annecy/README.md) | Exemplaire de la Médiathèque Valais contenant l’étude sur les clarisses, 637 vues. Les six cartes de 1788 sont recherchées sous P45. |
+| [K02 · Lexiques kusunda](fonds/K02-lexiques-kusunda/README.md) | Trois PDF de l’édition Zenodo 3377537, également conservés dans le fonds public. |
+| [S08 · Piste des enregistrements kusunda](catalogue/pistes.csv) | Deux archives audio de la même édition, Gyani Maiya et Kamala. Les huit vidéos à accès restreint sont suivies séparément sous P27. |
+
 ## Périmètre et priorités de recherche
 
 Le premier périmètre couvre les témoins grecs, latins et arabes transmis par des manuscrits, des reliures ou des inventaires, en Méditerranée, en Europe et au Sahel. Le deuxième suit les imprimés et les pièces de procédure des XVIᵉ–XIXᵉ siècles, du Mexique et d’Haïti jusqu’aux dépôts qui les conservent. Le troisième couvre les observations et les enregistrements dont la valeur scientifique dépend aussi du protocole, des dates et du vocabulaire associé. Le registre secondaire ouvre ce périmètre à la Nouvelle-Zélande et au Népal.

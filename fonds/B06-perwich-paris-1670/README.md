@@ -41,4 +41,4 @@ Crédit du manuscrit et des transcriptions de la table et des passages en clair�
 
 [registre des pistes](../../catalogue/pistes.csv)
 
-**Conservation personnelle · 1er décembre 2026.** Les deux JPEG de la copie d’étude ont été ouverts. Leurs dimensions et leurs empreintes correspondent au tableau ci-dessus. L’exemplaire personnel chiffré est conservé dans l’espace privé.
+**Conservation personnelle · 1er décembre 2026.** Les deux JPEG de la copie d’étude ont été ouverts. Leurs dimensions et leurs empreintes correspondent au tableau ci-dessus. Les deux vues sont classées dans la « Collection personnelle chiffrée ».

@@ -150,3 +150,7 @@ Le versement privé réunit les deux JPEG d’étude de [B06](fonds/B06-perwich-
 - [J03 · Les clarisses d’Annecy](fonds/J03-mercier-clarisses-annecy/README.md). Le volume de la Médiathèque Valais conserve le tableau parcellaire publié en 1881, dont le pré nº 2902 aux Barattes. La copie a été vérifiée contre l’empreinte du dépositaire et conservée en privé. Les [six cartes de 1788](catalogue/recherches/clarisses-annecy.md) restent recherchées sous P45.
 
 Le registre compte trois observations supplémentaires, OBS-0130 à OBS-0132, et l’inventaire principal passe de 69 à 74 cotes. La vérification précédente avait déjà enregistré le fac-similé de Lugano (D10), les copies d’étude de Perwich (B06) et les lexiques et archives audio kusunda (K02 et S08). [État précédant les cinq entrées](https://github.com/danielfebrero/bibliotheque-imperiale/commit/f1e65b48e6cbe09917ae000a91a70fcca3112453) · [État des copies](catalogue/copies-locales.csv) · [Registre des observations](catalogue/observations.csv)
+
+## Classement des copies personnelles chiffrées · 1er décembre 2026
+
+Les copies des deux vues de Perwich (B06), des articles de Carrington et Hodgson (I04 et I05), du volume de Mercier (J03), des trois lexiques (K02) et des deux séries audio kusunda (piste S08) ont été classées dans la [Collection personnelle chiffrée](ATLAS.md#collection-personnelle-chiffrée). L’étendue de chaque exemplaire figure dans l’inventaire et les notices.
