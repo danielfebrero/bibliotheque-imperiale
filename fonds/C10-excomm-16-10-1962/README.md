@@ -1,6 +1,6 @@
-# C05 · Crise de Cuba · première réunion d'ExComm, 16 octobre 1962
+# C10 · Crise de Cuba · première réunion d'ExComm, 16 octobre 1962
 
-**Washington, 16 octobre 1962, 11 h 50** · FRUS, 1961–1963, volume XI *Cuban Missile Crisis and Aftermath*, document 18. Transcription intégrale de la première réunion du Comité exécutif du Conseil de sécurité nationale (ExComm), réunie à la Maison-Blanche le jour où Kennedy est informé des missiles soviétiques à Cuba.
+**Washington, 16 octobre 1962, 11 h 50** · FRUS, 1961–1963, volume XI *Cuban Missile Crisis and Aftermath*, document 18. Transcription publiée de la réunion du groupe qui formera le Comité exécutif du Conseil de sécurité nationale (ExComm), à la Maison-Blanche le jour où Kennedy est informé des missiles soviétiques à Cuba.
 
 La pièce conserve les voix de Rusk, McNamara, Taylor, Bundy et Dillon telles que les enregistrements secrets du Bureau ovale les ont fixées, hésitations et interruptions comprises. Sept pages et demie décrivant l'analyse des photographies U-2 sont restées hors du compte rendu publié. [Document 18 dans l'édition officielle](https://history.state.gov/historicaldocuments/frus1961-63v11/d18) · [Volume XI](https://history.state.gov/historicaldocuments/frus1961-63v11)
 

@@ -54,12 +54,58 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 
 ## Tour 05 · 30 novembre 2026
 
-- [M06 · Cherokee Phoenix, édition du 6 mars 1828](fonds/M06-cherokee-phoenix-1828-03-06/README.md). Quatre JPEG IIIF pleine définition du lot `batch_gua_cph_ver02` ; le site de consultation de Georgia Historic Newspapers est protégé par Turnstile, le serveur IIIF répond directement. Deux lots de mêmes dimensions coexistent, la version la plus récente est déposée.
-- [D05 · Logia d'Oxyrhynque, P.Oxy. I 1](fonds/D05-logia-oxyrhynque/README.md). Édition DCLP en vigueur (TM 62838) et état historique du corpus. Le répertoire `DDB_EpiDoc_XML` du dépôt idp.data est réduit au seul `p.koeln` depuis la migration ; la suite des séries Oxyrhynque est une piste de première priorité.
-- [C05 · Première réunion d'ExComm, 16 octobre 1962](fonds/C05-excomm-16-10-1962/README.md). Division TEI complète FRUS d18 du volume XI, transcription des enregistrements du Bureau ovale, copie de lecture comprise.
+- [M06 · Cherokee Phoenix · deuxième numéro](fonds/M06-cherokee-phoenix-1828-02-28/README.md). Les quatre pages en JPEG IIIF à pleine définition, octet pour octet.
+
+- [M07 · Cherokee Phoenix · troisième numéro](fonds/M07-cherokee-phoenix-1828-03-06/README.md). Le PDF institutionnel complet de quatre pages, conservé octet pour octet.
+
+- [D05 · The Oxyrhynchus Papyri · édition originale du volume IV](fonds/D05-oxyrhynchus-papyri-IV-1904/README.md). Le PDF intégral de 346 vues en deux fragments binaires. Le réassemblage restitue le fichier Internet Archive à l’octet près.
+
+- [F04 · Codex maya de Dresde · tables de Vénus](fonds/F04-dresde-tables-de-venus/README.md). Six JPEG originaux de haute définition et un index qui relie les 78 vues du PDF à leurs JPEG source.
+
+## Libertés, responsabilité et coopération internationale · 30 novembre 2026
+
+- [L01 · Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](fonds/textes-libertes-et-cooperation-2026-11-30/kant-principes-et-paix-1837.pdf). Fac-similé de l’exemplaire remis, 491 vues, conservé octet pour octet.
+
+- [L02 · Charte des Nations Unies et Statut de la Cour internationale de Justice](fonds/textes-libertes-et-cooperation-2026-11-30/charte-nations-unies.pdf). Copie certifiée conforme de 54 vues, identique au PDF remis et au fichier du dépositaire.
+
+- [L03 · Déclaration universelle des droits de l’homme](fonds/textes-libertes-et-cooperation-2026-11-30/declaration-universelle-1948-fr.pdf). Exemplaire français remis, 8 pages, conservé octet pour octet.
+
+- [L04 · Principes de Nuremberg · rapport de la Commission du droit international](fonds/textes-libertes-et-cooperation-2026-11-30/rapport-a-1316-1950-principes-nuremberg-fr.pdf). Rapport officiel français complet, 30 vues, conservé tel que téléchargé.
+
+- [L05 · Traité sur l’espace extra-atmosphérique](fonds/textes-libertes-et-cooperation-2026-11-30/traite-espace-1967-unts-610.pdf). Le fichier du Recueil en 64 vues, identique à l’exemplaire remis.
+
+- [L06 · Résolution 2625 (XXV) · relations amicales et coopération entre les États](fonds/textes-libertes-et-cooperation-2026-11-30/resolution-ag-2625-1970-records.pdf). Extrait anglais de quatre pages des Documents officiels, conservé octet pour octet.
+
+## Tour 06 · 30 novembre 2026
+
+- [D06 · Herculanum · le texte conservé du papyrus PHerc. 1667](fonds/D06-herculanum-pherc-1667/README.md). Panorama officiel de 12 000 × 924 pixels, copié à l’octet près. La notice délimite la portion du rouleau qui a survécu et renvoie à la transcription révisée.
+
+- [C05 · Tchernobyl · le message d’assistance de Reagan à Gorbatchev](fonds/C05-tchernobyl-offre-assistance/README.md). Le télégramme anciennement classé secret distingue le message présidentiel et la demande de renseignements sur les retombées.
+
+- [C06 · Tchernobyl · le compte rendu de Hans Blix à son retour de mission](fonds/C06-tchernobyl-retour-blix/README.md). Le document distingue l’appel du 9 mai de sa transmission le lendemain. La notice repère les renvois vers la conférence de presse et les relevés annoncés.
+
+- [C07 · Tchernobyl · la note d’Abramowitz sur les premières estimations de victimes](fonds/C07-tchernobyl-estimation-inr/README.md). Copie FOIA de trois pages avec la feuille de provenance du dépositaire. Les chiffres mentionnés sont des estimations contemporaines.
+
+- [C08 · Tchernobyl · le rapport d’urgence soviétique du 26 avril 1986](fonds/C08-tchernobyl-rapport-urgent-sovietique/README.md). Deux fichiers du même feuillet soviétique, identifiés par la signature, le numéro du document et le guide de la Library of Congress. Cette acquisition documente la piste T06-03.
+
+- [C09 · Tchernobyl · l’allocution de Gorbatchev transmise aux Nations Unies](fonds/C09-tchernobyl-gorbatchev-onu/README.md). A/41/339 est versé dans les six langues officielles. La nomenclature met en regard les dates du rapport soviétique initial, de l’offre américaine, des premières estimations, du retour de mission de l’AIEA et de l’allocution publique.
+
+## 30 novembre 2026 · Tour 07
+
+- [B06 · William Perwich à Lord Arlington · la dépêche chiffrée de Paris](fonds/B06-perwich-paris-1670/README.md). Grille de 500 signes, relecture de 414 signes traçables, passages en clair et trois pages de l’édition de 1903. La p. 83 de 1903 omet le passage chiffré. La relecture reproduit l’ordre des colonnes et conserve les lectures incertaines.
+
+- [D07 · Jacques Sennacques à Pierre Le Pers · la lettre restée fermée](fonds/D07-sennacques-1697/README.md). Deux TIFF du pli, note scientifique illustrée et archive complète des 178 textures de surface en six fragments. Une seconde demande d’acte de décès restée dans le coffre postal. Le dépliage numérique a révélé le texte en conservant le pli fermé. Deux lacunes sont signalées.
+
+## Tour 08 · 1er décembre 2026
+
+La collecte du 30 novembre ajoute six unités et quatre vues à M07.
+
+- [M07 · Cherokee Phoenix, édition du 6 mars 1828](fonds/M07-cherokee-phoenix-1828-03-06/README.md). Quatre JPEG IIIF pleine définition du lot `batch_gua_cph_ver02` s’ajoutent au PDF du Tour 05. Deux lots de mêmes dimensions coexistent, la version la plus récente est déposée.
+- [D08 · Logia d'Oxyrhynque, P.Oxy. I 1](fonds/D08-logia-oxyrhynque/README.md). Édition DCLP en vigueur (TM 62838) et état historique du corpus. Le répertoire `DDB_EpiDoc_XML` du dépôt idp.data est réduit au seul `p.koeln` depuis la migration ; la suite des séries Oxyrhynque est une piste de première priorité.
+- [C10 · Première réunion d'ExComm, 16 octobre 1962](fonds/C10-excomm-16-10-1962/README.md). Division TEI complète FRUS d18 du volume XI, transcription des enregistrements du Bureau ovale, copie de lecture comprise.
 - [G05 · Nightingale, diagramme de 1859](fonds/G05-nightingale-1859/README.md). Reproduction NLM du second état imprimé. Le fac-similé intégral de l'édition de 1859 (Wellcome fecwftff) reste à réunir.
 - [H03 · RFC 1, Host Software](fonds/H03-rfc1/README.md). Fichier de référence de l'RFC Editor, 7 avril 1969.
 - [I02 · Vostok, 420 000 ans](fonds/I02-vostok/README.md). Deutérium, CO₂, méthane et notices NOAA, version Petit et al. 1999.
-- [F04 · Manuscrit de Voynich](fonds/F04-voynich/README.md). Les 213 vues IIIF pleine définition de la Beinecke, reliure comprise, 560 960 374 octets, et le manifeste IIIF.
+- [F05 · Manuscrit de Voynich](fonds/F05-voynich/README.md). Les 213 vues IIIF pleine définition de la Beinecke, reliure comprise, 560 960 374 octets, et le manifeste IIIF.
 
-Sept unités, toutes dans le domaine public ou sous licence ouverte. La collecte a rencontré des protections automatiques sur loc.gov, chroniclingamerica.loc.gov et gahistoricnewspapers.galileo.usg.edu ; les voies de contournement utilisées et les ensembles repérés sans être versés figurent dans le registre. [Nomenclature du Tour 05](Nomenclature-T05.md) · [Pistes issues de la collecte](registre-tour-05.csv).
+[Nomenclature et commits de collecte](Nomenclature-T08.md) · [Registre des quinze pistes](registre-tour-08.csv).
