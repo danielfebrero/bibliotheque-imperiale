@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 79 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 80 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -110,6 +110,7 @@ Les 79 unités de l’inventaire principal sont classées par cote. Le titre mè
 | J01 | [Cabinet marquant · douze pièces historiques](../fonds/J01-cabinet-marquant/README.md) | 1699–1897 | [Notice](https://github.com/danielfebrero/bibliotheque-imperiale/tree/main/fonds/J01-cabinet-marquant) |
 | J02 | [Universalis cosmographia · mappemonde de Waldseemüller](../fonds/J02-waldseemuller-1507/README.md) | 1507 | [Notice](https://www.loc.gov/item/2003626426/) |
 | J03 | [Les biens des clarisses d’Annecy · le répertoire publié par J. Mercier](../fonds/J03-mercier-clarisses-annecy/README.md) | 1788 pour le répertoire cité · 1881 pour l’édition de J. Mercier | [Notice](https://bib.rero.ch/vs/documents/9300) |
+| J04 | [Douze pièces à accès encadré · sources, fac-similés et décisions](../fonds/J04-douze-sources-a-acces-encadre/README.md) | 1726–2026 · collecte du 1er décembre 2026 | [Notice](https://github.com/danielfebrero/bibliotheque-imperiale/tree/main/fonds/J04-douze-sources-a-acces-encadre) |
 
 ## K
 

@@ -166,3 +166,8 @@ Dani a versé sept fichiers dans la collection [Contributions personnelles](cata
 ## Douze sources à accès encadré · 1er décembre 2026
 
 Le [versement complémentaire](https://github.com/danielfebrero/bibliotheque-imperiale/tree/2d96d20f24ba9f1649785828899f75ac7d5da168/fonds/J04-douze-sources-a-acces-encadre) conserve onze nouveaux fichiers documentaires. Le douzième renvoi conduit à la reproduction bilingue déjà conservée sous M08. Parmi les entrées figurent le manuscrit WDL 9672, le rapport public S. Rept. 113-288 et les décisions publiques relatives à Katyń et au procès Barbie. Les autres entrées conservent les chiffres, les métadonnées ou les références qui permettent de retrouver les témoins identifiés. Le [tableau d’intégrité](https://github.com/danielfebrero/bibliotheque-imperiale/blob/2d96d20f24ba9f1649785828899f75ac7d5da168/fonds/J04-douze-sources-a-acces-encadre/integrite.csv) précise le contenu et l’empreinte de chaque copie du dépôt.
+
+
+## Versement J04 · 1er décembre 2026
+
+Le [lot J04](fonds/J04-douze-sources-a-acces-encadre/README.md) rejoint le fonds principal. Le SHA-256 du fac-similé WDL 9672 a été vérifié sur deux exemplaires. Douze documents complètent les pièces et relevés de la première collecte, dont le fac-similé officiel de 712 pages du Sénat des États-Unis et l’arrêté de classement du parc de la Cité radieuse. Les deux dessins FLC 25367 et FLC 26294 sont documentés et conservés dans l’exemplaire personnel chiffré. Trois PDF sont reconstituables dans leur état d’origine à partir des fragments et des [empreintes de contrôle](catalogue/reassemblages.csv).

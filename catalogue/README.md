@@ -10,11 +10,11 @@ Choisir un sujet pour ouvrir les notices des pièces, consulter leurs sources ou
 | [Climat et histoire naturelle](collections/climat-et-histoire-naturelle.md) | 7 |
 | [Contributions personnelles](collections/contributions-personnelles.md) | 5 |
 | [Diplomatie et décisions publiques](collections/diplomatie-et-decisions-publiques.md) | 17 |
-| [Droits, traités et sociétés](collections/droits-traites-et-societes.md) | 18 |
+| [Droits, traités et sociétés](collections/droits-traites-et-societes.md) | 19 |
 | [Inventions et informatique](collections/inventions-et-informatique.md) | 3 |
 | [Manuscrits et inscriptions](collections/manuscrits-et-inscriptions.md) | 19 |
 | [Médecine et santé](collections/medecine-et-sante.md) | 5 |
-| **Total** | **79** |
+| **Total** | **80** |
 
 <!-- catalogue:fin -->
 

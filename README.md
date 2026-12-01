@@ -23,7 +23,7 @@ Le [cabinet J01](fonds/J01-cabinet-marquant/README.md) réunit douze pièces sou
 
 ## Versements complémentaires
 
-Le [versement du 1er décembre sur douze documents à accès encadré](https://github.com/danielfebrero/bibliotheque-imperiale/tree/2d96d20f24ba9f1649785828899f75ac7d5da168/fonds/J04-douze-sources-a-acces-encadre) réunit le fac-similé WDL 9672 de Tombouctou, l’édition publique du rapport du Sénat américain sur la CIA, deux arrêts et sept relevés de données ou de catalogue. Il renvoie aussi à l’arrêt canadien déjà conservé en M08. [Fichiers et empreintes](https://github.com/danielfebrero/bibliotheque-imperiale/blob/2d96d20f24ba9f1649785828899f75ac7d5da168/fonds/J04-douze-sources-a-acces-encadre/integrite.csv).
+Le [lot J04 du 1er décembre](fonds/J04-douze-sources-a-acces-encadre/README.md) documente douze pièces à accès encadré. Il comprend le fac-similé WDL 9672 de Tombouctou, le PDF officiel de 712 pages du Sénat des États-Unis, des actes, des décisions et des sources statistiques. [Fichiers et empreintes](fonds/J04-douze-sources-a-acces-encadre/integrite.csv).
 
 La branche `versements-complementaires-2026-11-30` conserve quatre autres versements. Pour citer ces pièces, associer la branche et la référence du dépositaire à la cote. Les liens ci-dessous désignent la révision vérifiée.
 
