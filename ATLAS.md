@@ -48,6 +48,10 @@ Le bélier Deloule des Ayères d’en Bas, à Passy, remontait l’eau sur envir
 
 [H04](fonds/H04-beliers-hydrauliques/README.md) conserve quatre PDF historiques de comparaison, dont la planche II de Montgolfier, un compte rendu de trois essais et le catalogue d’Ernest Bollée fils. La notice recalcule les rapports des essais publiés en 1805 et donne des ordres de grandeur pour Globe Tree.
 
+## La trompe hydraulique de Rancié
+
+Le dossier [H05](fonds/H05-trompe-rancie/README.md) réunit la planche VII de la galerie Becquey, la description de l’appareil dans le tome III et les essais du tome IV des *Annales des mines* (1828). Le rapprochement des deux tomes restitue la coupe à l’échelle et les conditions du relevé. L’essai en sortie directe donne environ 100 L/s d’air calculés pour 36 L/s d’eau motrice, avec 8,61 m de chute. [Vues du mémoire des essais](fonds/H05-trompe-rancie/rancie-memoire-essais-1828.pdf#page=12) · [Piste P52](catalogue/pistes.csv)
+
 ## Périmètre et priorités de recherche
 
 Le premier périmètre couvre les témoins grecs, latins et arabes transmis par des manuscrits, des reliures ou des inventaires, en Méditerranée, en Europe et au Sahel. Le deuxième suit les imprimés et les pièces de procédure des XVIᵉ–XIXᵉ siècles, du Mexique et d’Haïti jusqu’aux dépôts qui les conservent. Le troisième couvre les observations et les enregistrements dont la valeur scientifique dépend aussi du protocole, des dates et du vocabulaire associé. Le registre secondaire ouvre ce périmètre à la Nouvelle-Zélande et au Népal.

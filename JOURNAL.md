@@ -177,3 +177,7 @@ La [sauvegarde chiffrée J04](collection-personnelle-chiffree/J04/) comprend dix
 ## Béliers hydrauliques · 1er décembre 2026
 
 [H04 · Béliers hydrauliques, de Montgolfier aux Ayères de Passy](fonds/H04-beliers-hydrauliques/README.md) conserve la planche II de Montgolfier, son mémoire de 1803, trois essais publiés en 1805 et le catalogue d’Ernest Bollée fils. Les sources locales documentent les installations de Passy et de Reignier-Ésery. P50 suit le plan et les mesures de Passy. P51 suit le catalogue Deloule signalé par la librairie Alain Brieux.
+
+## Trompe hydraulique de Rancié · 1er décembre 2026
+
+[H05 · Trompe hydraulique de la galerie Becquey](fonds/H05-trompe-rancie/README.md) réunit trois PDF extraits des *Annales des mines* de 1828. La planche VII et la description du tome III sont rapprochées du mémoire complet des essais du tome IV. Les 27 vues ont été contrôlées contre les scans sources. La piste P52 et le manifeste donnent les références et les empreintes des copies.

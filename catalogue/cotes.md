@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 81 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 82 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -92,6 +92,7 @@ Les 81 unités de l’inventaire principal sont classées par cote. Le titre mè
 | H02 | [Tim Berners-Lee · Information Management: A Proposal](../fonds/H02-web/README.md) | mars 1989 et mai 1990 | [Notice](https://repository.cern/records/6kxvc-v6203) |
 | H03 | [RFC 1 · Host Software](../fonds/H03-rfc1/README.md) | 7 avril 1969 | [Notice](https://www.rfc-editor.org/rfc/rfc1) |
 | H04 | [Béliers hydrauliques, de Montgolfier aux Ayères de Passy](../fonds/H04-beliers-hydrauliques/README.md) | 1802–1803 à vers 1900 | [Notice](https://cnum.cnam.fr/pgi/redir.php?ident=M11114) |
+| H05 | [Trompe hydraulique de la galerie Becquey, Rancié](../fonds/H05-trompe-rancie/README.md) | 1828 | [Notice](https://annales.minesparis.psl.eu/numeros/ANN_1828_S02_04/ANN_1828_S02_04.pdf#page=111) |
 
 ## I
 
