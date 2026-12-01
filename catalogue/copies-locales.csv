@@ -72,4 +72,9 @@ M05,main,"Fountain Hughes et Hermond Norwood · Cyrus B. Koonce Collection, Amer
 M06,main,Nation cherokee · Elias Boudinot · Digital Library of Georgia,"LCCN sn83020866 · volume I, n° 2","Les quatre pages en JPEG IIIF à pleine définition, octet pour octet.",4,0,,fonds/M06-cherokee-phoenix-1828-02-28/README.md
 M07,main,Nation cherokee · Elias Boudinot · Georgia State University Library · Digital Library of Georgia,"LCCN sn83020866 · volume I, n° 3 · Rare Per. PW4883. C54_0001","PDF institutionnel de quatre pages (Georgia State University) et quatre JPEG IIIF à pleine définition (Digital Library of Georgia, lot batch_gua_cph_ver02).",5,0,,fonds/M07-cherokee-phoenix-1828-03-06/README.md
 M08,main,Cour suprême du Canada,2017 CSC 47 · [2017] 2 R.C.S. 205,"PDF bilingue publié par la Cour, 45 pages.",1,0,,fonds/M08-arret-fontaine/README.md
+N01,main,Fonds personnel de Dani · projet Globe Tree,N01,Deux PDF de 6 et 10 pages et un classeur XLSX de 4 feuilles. Kit v0.1.,3,0,,fonds/N01-globe-tree/README.md
+N02,main,"Fonds personnel de Dani · Grok, pour Daniel (métadonnées du PDF)",N02,PDF de 7 pages avec planche et table des seize cas.,1,0,,fonds/N02-quatre-faces-ou-rien/README.md
+N03,main,"Fonds personnel de Dani · Astra (ChatGPT), en dialogue avec Dani",N03,"Dossier ZIP v1.0, 20 fichiers, dont l’essai de 14 pages.",1,0,,fonds/N03-marge-de-correction/README.md
+N04,main,Fonds personnel de Dani · Dani / Astra (crédit imprimé),N04,"Planche imprimable en PDF, 1 page avec témoin de 50 mm.",1,0,,fonds/N04-maree-dencre/README.md
+N05,main,Fonds personnel de Dani · en-tête Atelier de géométrie,N05,"Annexe mathématique en PDF, 3 pages.",1,0,,fonds/N05-rosace-de-reciprocite/README.md
 P22,main,"Royal Botanic Gardens, Kew · herbier K",K000471355 · GBIF 912393571,"JPEG original en deux fragments, aperçu JPEG et notice GBIF au format JSON",1,1,,fonds/P22-herbier-darwin/README.md

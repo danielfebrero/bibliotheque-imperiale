@@ -158,3 +158,7 @@ Les copies des deux vues de Perwich (B06), des articles de Carrington et Hodgson
 ## Sauvegarde des archives personnelles chiffrées · 1er décembre 2026
 
 Les huit ZIP de B06, I04–I05, J03, K02 et de la piste sonore S08 sont conservés sur `main`. Le [manifeste de restauration](collection-personnelle-chiffree/manifeste.csv) donne l’empreinte du ZIP privé de référence et celle de chacun des fichiers publiés. Le [mode de restitution](collection-personnelle-chiffree/README.md) permet de retrouver les huit archives.
+
+## Premier versement des contributions personnelles · 1er décembre 2026
+
+Dani a versé sept fichiers dans la collection [Contributions personnelles](catalogue/collections/contributions-personnelles.md). Les cotes N01 à N05 réunissent Globe Tree (deux PDF et un calculateur), *Quatre faces, ou rien*, *La marge de correction* (archive complète), *La Marée d’encre* et *La Rosace de réciprocité*. Les notices consignent les crédits portés par les pièces, les fichiers annexes éventuellement absents et les vérifications effectuées. Le [manifeste](manifest-fichiers.csv) identifie les sept fichiers d’origine par leur nom au versement, leur taille et leur SHA-256.

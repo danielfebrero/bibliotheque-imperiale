@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 74 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 79 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -141,6 +141,16 @@ Les 74 unités de l’inventaire principal sont classées par cote. Le titre mè
 | M06 | [Cherokee Phoenix · deuxième numéro](../fonds/M06-cherokee-phoenix-1828-02-28/README.md) | 28 février 1828 | [Notice](https://gahistoricnewspapers.galileo.usg.edu/lccn/sn83020866/1828-02-28/ed-1/) |
 | M07 | [Cherokee Phoenix · troisième numéro](../fonds/M07-cherokee-phoenix-1828-03-06/README.md) | 6 mars 1828 | [Notice](https://digitalcollections.library.gsu.edu/digital/collection/printed/id/4189) |
 | M08 | [Canada c. Fontaine · arrêt sur les dossiers des pensionnats](../fonds/M08-arret-fontaine/README.md) | 6 octobre 2017 | [Notice](https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/16797/1/document.do) |
+
+## N
+
+| Cote | Document | Date | Référence |
+| --- | --- | --- | --- |
+| N01 | [Globe Tree · le nœud à copier et le kit de départ](../fonds/N01-globe-tree/README.md) | 27 novembre 2026 (les deux PDF) | [Notice](https://github.com/danielfebrero/bibliotheque-imperiale/blob/main/fonds/N01-globe-tree/README.md) |
+| N02 | [Quatre faces, ou rien](../fonds/N02-quatre-faces-ou-rien/README.md) | 27 novembre 2026 | [Notice](https://github.com/danielfebrero/bibliotheque-imperiale/blob/main/fonds/N02-quatre-faces-ou-rien/README.md) |
+| N03 | [La marge de correction](../fonds/N03-marge-de-correction/README.md) | 27 novembre 2026 | [Notice](https://github.com/danielfebrero/bibliotheque-imperiale/blob/main/fonds/N03-marge-de-correction/README.md) |
+| N04 | [La Marée d’encre](../fonds/N04-maree-dencre/README.md) | Sans date sur la planche | [Notice](https://github.com/danielfebrero/bibliotheque-imperiale/blob/main/fonds/N04-maree-dencre/README.md) |
+| N05 | [La Rosace de réciprocité](../fonds/N05-rosace-de-reciprocite/README.md) | 29 novembre 2026 | [Notice](https://github.com/danielfebrero/bibliotheque-imperiale/blob/main/fonds/N05-rosace-de-reciprocite/README.md) |
 
 ## P
 

@@ -27,6 +27,18 @@ Ranger chaque exemplaire personnel chiffré dans le dossier privé « Collection
 | [K02 · Lexiques kusunda](fonds/K02-lexiques-kusunda/README.md) | Trois PDF de l’édition Zenodo 3377537, également conservés dans le fonds public. |
 | [S08 · Piste des enregistrements kusunda](catalogue/pistes.csv) | Deux archives audio de la même édition, Gyani Maiya et Kamala. Les huit vidéos à accès restreint sont suivies séparément sous P27. |
 
+## Contributions personnelles · versement du 1er décembre 2026
+
+Dani a remis les sept fichiers de cette [collection](catalogue/collections/contributions-personnelles.md). Les exemplaires sont accessibles dans leurs notices. Les résultats ci-dessous décrivent les contrôles du versement.
+
+| Cote | Étendue de la copie | Ce qui a été vérifié |
+| --- | --- | --- |
+| [N01 · Globe Tree](fonds/N01-globe-tree/README.md) | Fascicule de 6 pages, kit de 10 pages, classeur de 4 feuilles | Les deux scénarios de budget ont été recalculés. Le journal de terrain est fourni comme modèle à remplir. |
+| [N02 · Quatre faces, ou rien](fonds/N02-quatre-faces-ou-rien/README.md) | PDF de 7 pages | La table des 16 cas concorde avec le produit des quatre bits. Le critère de savoir est une proposition de l’essai. |
+| [N03 · La marge de correction](fonds/N03-marge-de-correction/README.md) | ZIP de 20 fichiers, dont l’essai de 14 pages | Les 19 fichiers décrits dans le manifeste interne concordent avec leurs empreintes. Le calcul du seuil global a été repris sur l’exemple synthétique. |
+| [N04 · La Marée d’encre](fonds/N04-maree-dencre/README.md) | Planche imprimable d’une page | Le facteur de déplacement −20 se déduit des deux pas imprimés. L’essai physique reste à documenter. |
+| [N05 · La Rosace de réciprocité](fonds/N05-rosace-de-reciprocite/README.md) | PDF de 3 pages | Les aires calculées par quadrature pour 4, 8 et 12 lobes concordent avec les formules de la pièce. |
+
 ## Périmètre et priorités de recherche
 
 Le premier périmètre couvre les témoins grecs, latins et arabes transmis par des manuscrits, des reliures ou des inventaires, en Méditerranée, en Europe et au Sahel. Le deuxième suit les imprimés et les pièces de procédure des XVIᵉ–XIXᵉ siècles, du Mexique et d’Haïti jusqu’aux dépôts qui les conservent. Le troisième couvre les observations et les enregistrements dont la valeur scientifique dépend aussi du protocole, des dates et du vocabulaire associé. Le registre secondaire ouvre ce périmètre à la Nouvelle-Zélande et au Népal.

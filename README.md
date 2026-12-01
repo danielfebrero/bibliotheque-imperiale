@@ -5,6 +5,7 @@ Le fonds documentaire de Dani rassemble des manuscrits, des imprimés, des archi
 | Pour… | Consulter |
 | --- | --- |
 | Parcourir les documents par sujet | [Collections thématiques](catalogue/README.md) |
+| Lire les travaux déposés par Dani et retrouver leurs fichiers | [Contributions personnelles](catalogue/collections/contributions-personnelles.md) |
 | Trouver une pièce par cote, titre ou date | [Index des cotes](catalogue/cotes.md) · [Inventaire détaillé avec les sources et les droits](inventaire-documents.csv) |
 | Feuilleter les copies après téléchargement du dépôt | [Catalogue hors ligne](index.html) |
 | Reprendre une piste à sa dernière observation | [Index des pistes](catalogue/pistes.csv) · [Observations et sources](catalogue/observations.csv) · [Atlas du patrimoine documentaire à sauvegarder](ATLAS.md) |
