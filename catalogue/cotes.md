@@ -1,15 +1,15 @@
 # Index des cotes
 
-Les 63 unités de l’inventaire principal sont classées par cote locale. Le titre mène à la notice du fonds ou au dossier de ses pièces. La dernière colonne renvoie à la référence citée dans l’inventaire.
+Les 63 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
-[Accueil et compléments sur une autre branche](../README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes de recherche](pistes.csv)
+[Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
 ## A
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| A01 | [Liberté ou la Mort · Déclaration d’indépendance d’Haïti](../fonds/A01-haiti/) | 1er janvier 1804 | [Notice](https://haitidoi.com/2015/10/28/dessalines-reader-1-january-1804-printed-pamphlet/) |
-| A02 | [Te Tiriti o Waitangi · feuille de Waitangi](../fonds/A02-waitangi/) | 1840 | [Notice](https://www.archives.govt.nz/discover-our-stories/the-treaty-of-waitangi/the-sheets-and-signatures-of-te-tiriti-o-waitangi) |
+| A01 | [Liberté ou la Mort · Déclaration d’indépendance d’Haïti](../fonds/A01-haiti/README.md) | 1er janvier 1804 | [Notice](https://haitidoi.com/2015/10/28/dessalines-reader-1-january-1804-printed-pamphlet/) |
+| A02 | [Te Tiriti o Waitangi · feuille de Waitangi](../fonds/A02-waitangi/README.md) | 1840 | [Notice](https://www.archives.govt.nz/discover-our-stories/the-treaty-of-waitangi/the-sheets-and-signatures-of-te-tiriti-o-waitangi) |
 | A03 | [Te Tiriti o Waitangi · huit feuilles complémentaires](../fonds/A03-waitangi/README.md) | 1840 | [Notice](https://nzhistory.govt.nz/politics/treaty/making-the-treaty/treaty-of-waitangi-signing-locations) |
 | A04 | [Affiche de la déclaration d’indépendance d’Haïti](../fonds/A04-haiti-affiche/README.md) | 1er janvier 1804 (texte) | [Notice](https://haitidoi.com/2015/12/08/dessalines-reader-1-january-1804-4/) |
 
@@ -17,8 +17,8 @@ Les 63 unités de l’inventaire principal sont classées par cote locale. Le ti
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| B01 | [Télégramme Zimmermann · exemplaire en groupes chiffrés](../fonds/B01-zimmermann/) | 1917 | [Notice](https://www.archives.gov/milestone-documents/zimmermann-telegram) |
-| B02 | [Reagan et Gorbatchev · premier entretien privé](../fonds/B02-geneve/) | 19 novembre 1985 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d150) |
+| B01 | [Télégramme Zimmermann · exemplaire en groupes chiffrés](../fonds/B01-zimmermann/README.md) | 1917 | [Notice](https://www.archives.gov/milestone-documents/zimmermann-telegram) |
+| B02 | [Reagan et Gorbatchev · premier entretien privé](../fonds/B02-geneve/README.md) | 19 novembre 1985 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d150) |
 | B03 | [Les Soviétiques et Berlin, mémorandum à George Shultz](../fonds/B03-berlin-1986/README.md) | 27 mai 1986 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v10/d284) |
 | B04 | [Démarche alliée sur la circulation à Berlin](../fonds/B04-berlin-demarche/README.md) | 29 mai 1986 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v10/d285) |
 | B05 | [Télégramme Zimmermann · feuille de déchiffrement](../fonds/B05-zimmermann-dechiffrement/README.md) | 2 mars 1917 (notice du dossier) | [Notice](https://docsteach.org/document/zimmermann-telegram-decode-worksheet/) |
@@ -28,10 +28,10 @@ Les 63 unités de l’inventaire principal sont classées par cote locale. Le ti
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| C01 | [Notes de Tcherniaïev sur la séance du Politburo consacrée à Tchernobyl](../fonds/C01-tcherniaev/) | 3 juillet 1986 | [Notice](https://nsarchive.gwu.edu/document/24916-document-42-zapiski-chernyaeva-o-sessii-politbyuro-o-chernobyle) |
-| C02 | [Tchernobyl · première estimation de la CIA](../fonds/C02-premiere-estimation/) | 29 avril 1986 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d220) |
-| C03 | [Tchernobyl · rapport sur les implications de la catastrophe](../fonds/C03-consequences/) | 29 avril 1986 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d223) |
-| C04 | [Tchernobyl · télégramme de l’ambassade américaine à Moscou](../fonds/C04-telegramme-moscou/) | 5 mai 1986 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d226) |
+| C01 | [Notes de Tcherniaïev sur la séance du Politburo consacrée à Tchernobyl](../fonds/C01-tcherniaev/README.md) | 3 juillet 1986 | [Notice](https://nsarchive.gwu.edu/document/24916-document-42-zapiski-chernyaeva-o-sessii-politbyuro-o-chernobyle) |
+| C02 | [Tchernobyl · première estimation de la CIA](../fonds/C02-premiere-estimation/README.md) | 29 avril 1986 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d220) |
+| C03 | [Tchernobyl · rapport sur les implications de la catastrophe](../fonds/C03-consequences/README.md) | 29 avril 1986 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d223) |
+| C04 | [Tchernobyl · télégramme de l’ambassade américaine à Moscou](../fonds/C04-telegramme-moscou/README.md) | 5 mai 1986 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d226) |
 | C05 | [Tchernobyl · le message d’assistance de Reagan à Gorbatchev](../fonds/C05-tchernobyl-offre-assistance/README.md) | 29 avril 1986, 15 h 54 UTC | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d221) |
 | C06 | [Tchernobyl · le compte rendu de Hans Blix à son retour de mission](../fonds/C06-tchernobyl-retour-blix/README.md) | Appel du 9 mai 1986 · télégramme du 10 mai 1986, 00 h 09 UTC | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v05/d229) |
 | C07 | [Tchernobyl · la note d’Abramowitz sur les premières estimations de victimes](../fonds/C07-tchernobyl-estimation-inr/README.md) | 2 mai 1986 | [Notice](https://nsarchive.gwu.edu/document/19496-national-security-archive-doc-9-inr-information) |
@@ -43,9 +43,9 @@ Les 63 unités de l’inventaire principal sont classées par cote locale. Le ti
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| D01 | [Qaṣīdah · un poème de droit à Tombouctou](../fonds/D01-tombouctou/) | manuscrit ancien · date de copie non établie ici | [Notice](https://www.loc.gov/item/2021667246/) |
-| D02 | [La lettre du jeune Théon à son père](../fonds/D02-theon/) | IIe–IIIe siècle de notre ère | [Notice](https://papyri.info/ddbdp/p.oxy;1;119) |
-| D03 | [Shījīng 詩經 · Livre des odes](../fonds/D03-shijing/) | Chine ancienne · édition numérique moderne | [Notice](https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json) |
+| D01 | [Qaṣīdah · un poème de droit à Tombouctou](../fonds/D01-tombouctou/README.md) | manuscrit ancien · date de copie non établie ici | [Notice](https://www.loc.gov/item/2021667246/) |
+| D02 | [La lettre du jeune Théon à son père](../fonds/D02-theon/README.md) | IIe–IIIe siècle de notre ère | [Notice](https://papyri.info/ddbdp/p.oxy;1;119) |
+| D03 | [Shījīng 詩經 · Livre des odes](../fonds/D03-shijing/README.md) | Chine ancienne · édition numérique moderne | [Notice](https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json) |
 | D04 | [Papyrus d’Oxyrhynque · lettre d’Hilarion à Alis](../fonds/D04-hilarion-alis/README.md) | 1 av. J.-C. · édition imprimée de 1904 | [Notice](https://papyri.info/editions/p.oxy/4/744) |
 | D05 | [The Oxyrhynchus Papyri · édition originale du volume IV](../fonds/D05-oxyrhynchus-papyri-IV-1904/README.md) | 1904 | [Notice](https://archive.org/details/oxyrhynchuspapyr04gren) |
 | D06 | [Herculanum · le texte conservé du papyrus PHerc. 1667](../fonds/D06-herculanum-pherc-1667/README.md) | Papyrus antique, carbonisé en 79 apr. J.-C. · publication numérique le 25 juin 2026 | [Notice](https://scrollprize.org/firstscroll) |
@@ -56,15 +56,15 @@ Les 63 unités de l’inventaire principal sont classées par cote locale. Le ti
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| E01 | [Plaque de cuivre de Laguna](../fonds/E01-laguna/) | vers 900 · datation à collationner | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKLaguna.xml) |
-| E02 | [Stèle de Canggal ou Gunung Wukir](../fonds/E02-canggal/) | 654 Śaka · 732 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKCanggal.xml) |
-| E03 | [Inscription de Kalasan](../fonds/E03-kalasan/) | 700 Śaka · 778 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKKalasan.xml) |
+| E01 | [Plaque de cuivre de Laguna](../fonds/E01-laguna/README.md) | vers 900 · datation à collationner | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKLaguna.xml) |
+| E02 | [Stèle de Canggal ou Gunung Wukir](../fonds/E02-canggal/README.md) | 654 Śaka · 732 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKCanggal.xml) |
+| E03 | [Inscription de Kalasan](../fonds/E03-kalasan/README.md) | 700 Śaka · 778 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKKalasan.xml) |
 
 ## F
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| F01 | [Palimpseste d’Archimède · page après traitement d’image](../fonds/F01-archimede/) | manuscrit médiéval · image publiée en 2008 | [Notice](https://commons.wikimedia.org/wiki/File:ArPalimTyp2.jpg) |
+| F01 | [Palimpseste d’Archimède · page après traitement d’image](../fonds/F01-archimede/README.md) | manuscrit médiéval · image publiée en 2008 | [Notice](https://commons.wikimedia.org/wiki/File:ArPalimTyp2.jpg) |
 | F02 | [Stomachion · deux détails du palimpseste d’Archimède](../fonds/F02-stomachion/README.md) | manuscrit médiéval · campagne d’imagerie moderne | [Notice](https://www.archimedespalimpsest.org/about/imaging/processing.php) |
 | F03 | [Codex maya de Dresde](../fonds/F03-codex-dresde/README.md) | vers 1300–1521 selon la SLUB | [Notice](https://katalog.slub-dresden.de/id/0-1646762169) |
 | F04 | [Codex maya de Dresde · tables de Vénus](../fonds/F04-dresde-tables-de-venus/README.md) | Vers 1300–1521 · numérisation haute définition | [Notice](https://katalog.slub-dresden.de/id/0-1646762169) |
@@ -74,8 +74,8 @@ Les 63 unités de l’inventaire principal sont classées par cote locale. Le ti
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| G01 | [Florence Nightingale · causes de mortalité dans l’armée britannique en Orient](../fonds/G01-nightingale/) | 1854–1856 · planche publiée en 1858 | [Notice](https://commons.wikimedia.org/wiki/File:Diagram_of_the_causes_of_mortality_in_the_army_Wellcome_L0050236.jpg) |
-| G02 | [Apollo-Soyouz · rapport médical de la mission](../fonds/G02-apollo-soyouz/) | mission de 1975 · publication de 1977 | [Notice](https://ntrs.nasa.gov/citations/19770023791) |
+| G01 | [Florence Nightingale · causes de mortalité dans l’armée britannique en Orient](../fonds/G01-nightingale/README.md) | 1854–1856 · planche publiée en 1858 | [Notice](https://commons.wikimedia.org/wiki/File:Diagram_of_the_causes_of_mortality_in_the_army_Wellcome_L0050236.jpg) |
+| G02 | [Apollo-Soyouz · rapport médical de la mission](../fonds/G02-apollo-soyouz/README.md) | mission de 1975 · publication de 1977 | [Notice](https://ntrs.nasa.gov/citations/19770023791) |
 | G03 | [Research Opportunities in Space Motion Sickness, rapport de 1983](../fonds/G03-mal-espace/README.md) | février 1983 | [Notice](https://ntrs.nasa.gov/citations/19830013485) |
 | G04 | [Florence Nightingale · tableau des 24 mois de mortalité](../fonds/G04-nightingale-tableau/README.md) | 1858 · observations 1854–1856 | [Notice](https://wellcomecollection.org/works/jxwtskzc) |
 | G05 | [Florence Nightingale · diagramme des causes de mortalité, édition de 1859](../fonds/G05-nightingale-1859/README.md) | 1859 | [Notice](https://circulatingnow.nlm.nih.gov/2020/05/12/nightingale-lady-and-legend/) |
@@ -84,15 +84,15 @@ Les 63 unités de l’inventaire principal sont classées par cote locale. Le ti
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| H01 | [Apollo 11 · équations de guidage de l’alunissage](../fonds/H01-apollo11/) | 1969 · transcription numérique ultérieure | [Notice](https://github.com/chrislgarry/Apollo-11/blob/master/Luminary099/LUNAR_LANDING_GUIDANCE_EQUATIONS.agc) |
-| H02 | [Tim Berners-Lee · Information Management: A Proposal](../fonds/H02-web/) | mars 1989 et mai 1990 | [Notice](https://repository.cern/records/6kxvc-v6203) |
+| H01 | [Apollo 11 · équations de guidage de l’alunissage](../fonds/H01-apollo11/README.md) | 1969 · transcription numérique ultérieure | [Notice](https://github.com/chrislgarry/Apollo-11/blob/master/Luminary099/LUNAR_LANDING_GUIDANCE_EQUATIONS.agc) |
+| H02 | [Tim Berners-Lee · Information Management: A Proposal](../fonds/H02-web/README.md) | mars 1989 et mai 1990 | [Notice](https://repository.cern/records/6kxvc-v6203) |
 | H03 | [RFC 1 · Host Software](../fonds/H03-rfc1/README.md) | 7 avril 1969 | [Notice](https://www.rfc-editor.org/rfc/rfc1) |
 
 ## I
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| I01 | [CO₂ atmosphérique · moyennes mensuelles du Mauna Loa](../fonds/I01-mauna-loa/) | mars 1958 à octobre 2026, fichier du 19 novembre 2026 | [Notice](https://gml.noaa.gov/ccgg/trends/data.html) |
+| I01 | [CO₂ atmosphérique · moyennes mensuelles du Mauna Loa](../fonds/I01-mauna-loa/README.md) | mars 1958 à octobre 2026, fichier du 19 novembre 2026 | [Notice](https://gml.noaa.gov/ccgg/trends/data.html) |
 | I02 | [Carotte de glace de Vostok · 420 000 ans de climat](../fonds/I02-vostok/README.md) | forage 1990–1998 · enregistrement 420 000 ans | [Notice](https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/vostok/) |
 
 ## J
@@ -112,12 +112,12 @@ Les 63 unités de l’inventaire principal sont classées par cote locale. Le ti
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| L01 | [Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](../fonds/textes-libertes-et-cooperation-2026-11-30/README.md) | 1837 · Projet de paix perpétuelle paru en 1795 | [Notice](https://play.google.com/store/books/details?id=GkVfAAAAcAAJ) |
-| L02 | [Charte des Nations Unies et Statut de la Cour internationale de Justice](../fonds/textes-libertes-et-cooperation-2026-11-30/README.md) | 26 juin 1945 | [Notice](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
-| L03 | [Déclaration universelle des droits de l’homme](../fonds/textes-libertes-et-cooperation-2026-11-30/README.md) | 10 décembre 1948 | [Notice](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
-| L04 | [Principes de Nuremberg · rapport de la Commission du droit international](../fonds/textes-libertes-et-cooperation-2026-11-30/README.md) | 1950 · deuxième session de la Commission | [Notice](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
-| L05 | [Traité sur l’espace extra-atmosphérique](../fonds/textes-libertes-et-cooperation-2026-11-30/README.md) | 27 janvier 1967 · entrée en vigueur le 10 octobre 1967 | [Notice](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
-| L06 | [Résolution 2625 (XXV) · relations amicales et coopération entre les États](../fonds/textes-libertes-et-cooperation-2026-11-30/README.md) | 24 octobre 1970 | [Notice](https://digitallibrary.un.org/record/202170?ln=fr) |
+| L01 | [Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](../fonds/textes-libertes-et-cooperation-2026-11-30/L01.md) | 1837 · Projet de paix perpétuelle paru en 1795 | [Notice](https://play.google.com/store/books/details?id=GkVfAAAAcAAJ) |
+| L02 | [Charte des Nations Unies et Statut de la Cour internationale de Justice](../fonds/textes-libertes-et-cooperation-2026-11-30/L02.md) | 26 juin 1945 | [Notice](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
+| L03 | [Déclaration universelle des droits de l’homme](../fonds/textes-libertes-et-cooperation-2026-11-30/L03.md) | 10 décembre 1948 | [Notice](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
+| L04 | [Principes de Nuremberg · rapport de la Commission du droit international](../fonds/textes-libertes-et-cooperation-2026-11-30/L04.md) | 1950 · deuxième session de la Commission | [Notice](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
+| L05 | [Traité sur l’espace extra-atmosphérique](../fonds/textes-libertes-et-cooperation-2026-11-30/L05.md) | 27 janvier 1967 · entrée en vigueur le 10 octobre 1967 | [Notice](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
+| L06 | [Résolution 2625 (XXV) · relations amicales et coopération entre les États](../fonds/textes-libertes-et-cooperation-2026-11-30/L06.md) | 24 octobre 1970 | [Notice](https://digitallibrary.un.org/record/202170?ln=fr) |
 
 ## M
 

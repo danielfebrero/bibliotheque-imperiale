@@ -21,4 +21,4 @@ Les PDF proviennent du Système de diffusion électronique des documents de l’
 
 Crédit à la représentation permanente de l’URSS et aux Nations Unies. Il s’agit d’un document distribué sous cote de l’Assemblée générale. Les exemplaires officiels sont reproduits sans modification. Le manuel éditorial de l’ONU décrit le régime de ses documents aux paragraphes 5.34 et 5.35(c). [Manuel de l’ONU](https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/policy_manual_rev_sept_2020.pdf#page=46)
 
-[Registre des recherches du Tour 06](../../registre-tour-06.csv)
+[registre des pistes](../../catalogue/pistes.csv)

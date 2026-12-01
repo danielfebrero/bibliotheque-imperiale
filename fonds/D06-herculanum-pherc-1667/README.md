@@ -16,4 +16,4 @@ Le lien « Download the high-resolution image » de la publication conduit à ce
 
 © Vesuvius Challenge 2026. Crédit au Vesuvius Challenge, à la Biblioteca Nazionale di Napoli et à l’ESRF. La fiche du projet place les données ESRF sous CC BY-NC 4.0. Les deux acquisitions plus anciennes de Diamond Light Source ont leurs propres conditions. Image reproduite à l’identique. [Conditions de la cote](https://scrollprize.org/data_browser/PHerc1667) · [Licence CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
 
-[Registre des recherches du Tour 06](../../registre-tour-06.csv)
+[registre des pistes](../../catalogue/pistes.csv)

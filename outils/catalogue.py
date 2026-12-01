@@ -1,4 +1,4 @@
-"""Reconstruire les deux index de consultation et vérifier le fonds hors ligne."""
+"""Reconstruire les collections et les index, puis vérifier le fonds hors ligne."""
 
 import argparse
 import csv
@@ -9,7 +9,8 @@ import re
 import subprocess
 import sys
 import tempfile
-from collections import Counter
+import unicodedata
+from collections import Counter, defaultdict
 from html.parser import HTMLParser
 from itertools import groupby
 from pathlib import Path
@@ -31,63 +32,106 @@ def cellule(texte):
     return " ".join(texte.splitlines()).replace("|", r"\|")
 
 
+def slug(titre):
+    lettres = "".join(c for c in unicodedata.normalize("NFKD", titre) if not unicodedata.combining(c))
+    return re.sub(r"[\W_]+", "-", lettres.casefold()).strip("-")
+
+
+def notice_locale(r, fichiers):
+    dossier = r["dossier"].rstrip("/")
+    individuelle = f"{dossier}/{r['id']}.md"
+    chemin = individuelle if individuelle in fichiers else f"{dossier}/README.md"
+    if chemin not in fichiers:
+        raise ValueError(f"{r['id']} : notice locale absente ({chemin})")
+    return quote(chemin, safe="/")
+
+
+def tableau_pieces(documents, fichiers, racine):
+    lignes = ["| Cote | Document | Date | Référence |", "| --- | --- | --- | --- |"]
+    for r in sorted(documents, key=lambda x: x["id"]):
+        source = quote(r["notice"], safe=":/?%&=+#,@;~!$'*")
+        titre = cellule(r["titre"]).replace("[", r"\[").replace("]", r"\]")
+        chemin = notice_locale(r, fichiers)
+        lignes.append(f"| {r['id']} | [{titre}]({racine}{chemin}) | {cellule(r['date_document'])} | [Notice]({source}) |")
+    return lignes
+
+
 def index_cotes(documents, fichiers):
     lignes = [
-        "# Index des cotes",
-        "",
-        f"Les {len(documents)} unités de l’inventaire principal sont classées par cote locale. "
-        "Le titre mène à la notice du fonds ou au dossier de ses pièces. "
-        "La dernière colonne renvoie à la référence citée dans l’inventaire.",
-        "",
-        "[Accueil et compléments sur une autre branche](../README.md) · "
-        "[Inventaire détaillé](../inventaire-documents.csv) · [Pistes de recherche](pistes.csv)",
+        "# Index des cotes", "",
+        f"Les {len(documents)} unités de l’inventaire principal sont classées par cote. "
+        "Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.", "",
+        "[Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)",
     ]
     for lettre, groupe in groupby(sorted(documents, key=lambda r: r["id"]), key=lambda r: r["id"][0]):
-        lignes.extend(["", f"## {lettre}", "", "| Cote | Document | Date | Référence |", "| --- | --- | --- | --- |"])
-        for r in groupe:
-            dossier = r["dossier"].rstrip("/")
-            notice = dossier + "/README.md"
-            chemin = quote(notice if notice in fichiers else dossier + "/", safe="/")
-            source = quote(r["notice"], safe=":/?%&=+#,@;~!$'*")
-            titre = cellule(r["titre"]).replace("[", r"\[").replace("]", r"\]")
-            lignes.append(f"| {r['id']} | [{titre}](../{chemin}) | {cellule(r['date_document'])} | [Notice]({source}) |")
+        lignes.extend(["", f"## {lettre}", "", *tableau_pieces(groupe, fichiers, "../")])
     return ("\n".join(lignes) + "\n").encode()
 
 
-def index_pistes(registres):
+def inserer_tableau(nom, tableau, modele):
+    debut, fin = "<!-- catalogue:debut -->", "<!-- catalogue:fin -->"
+    p = Path(nom)
+    source = p.read_text(encoding="utf-8") if p.exists() else modele
+    if source.count(debut) != 1 or source.count(fin) != 1 or source.index(fin) < source.index(debut):
+        raise ValueError(f"{nom} : bornes du tableau absentes ou ambiguës")
+    avant = source.split(debut, 1)[0]
+    apres = source.split(fin, 1)[1]
+    return (avant + debut + "\n\n" + "\n".join(tableau) + "\n\n" + fin + apres).encode()
+
+
+def index_collections(documents, fichiers):
+    groupes = defaultdict(list)
+    for r in documents:
+        domaine = r["domaine"].strip()
+        if not domaine:
+            raise ValueError(f"{r['id']} : domaine absent dans l’inventaire")
+        groupes[domaine].append(r)
+    sorties = {}
+    accueil = ["| Collection | Unités sur main |", "| --- | ---: |"]
+    bornes = "<!-- catalogue:debut -->\n<!-- catalogue:fin -->"
+    for domaine, pieces in sorted(groupes.items()):
+        fichier = slug(domaine) + ".md"
+        nom = "catalogue/collections/" + fichier
+        if nom in sorties:
+            raise ValueError(f"Nom de collection ambigu : {nom}")
+        modele = f"# {domaine}\n\n[Toutes les collections](../README.md)\n\n{bornes}\n"
+        sorties[nom] = inserer_tableau(nom, tableau_pieces(pieces, fichiers, "../../"), modele)
+        accueil.append(f"| [{domaine}](collections/{fichier}) | {len(pieces)} |")
+    accueil.append(f"| **Total** | **{len(documents)}** |")
+    sorties["catalogue/README.md"] = inserer_tableau("catalogue/README.md", accueil, "# Collections\n\n" + bornes + "\n")
+    return sorties
+
+
+def index_pistes():
     pistes = {}
-    for numero, fichier in registres:
-        for ligne, r in enumerate(lire_csv(fichier), 2):
-            parent = next((v for k, v in r.items() if k.startswith("piste_du_tour_") and v), "")
-            ident = r.get("id") or r.get("piste") or r.get("piste_origine") or parent
-            if not ident:
-                raise ValueError(f"{fichier}, ligne {ligne} : identifiant de piste manquant")
-            entree = pistes.setdefault(ident, {"piste": ident, "tours": [], "parents": []})
-            if numero not in entree["tours"]:
-                entree["tours"].append(numero)
-            if parent and parent != ident and parent not in entree["parents"]:
-                entree["parents"].append(parent)
-            # Ces renseignements descriptifs sont parfois omis dans un tour de suivi.
-            for champ in ("ensemble", "cible", "origine", "priorite"):
-                if r.get(champ):
-                    entree[champ] = r[champ]
-            suite = (r.get("prochaine_verification") or r.get("verification_a_mener")
-                     or r.get("travail_et_critere", ""))
-            entree.update(
-                cote_signalee=r.get("cote_locale", ""),
-                etat=r.get("etat", ""),
-                prochaine_verification=suite,
-                source=r.get("source", ""),
-                dernier_registre=fichier,
-            )
+    observations = {}
+    for ligne, r in enumerate(lire_csv("catalogue/observations.csv"), 2):
+        m = re.fullmatch(r"OBS-([0-9]+)", r["observation"])
+        if not m or not r["piste"] or int(m[1]) in observations:
+            raise ValueError(f"Registre des observations, ligne {ligne} : identifiant absent ou répété")
+        observations[int(m[1])] = r
+    for _, r in sorted(observations.items()):
+        ident = r["piste"]
+        entree = pistes.setdefault(ident, {"piste": ident, "observations": [], "parents": []})
+        entree["observations"].append(r["observation"])
+        parent = r["piste_parente"]
+        if parent and parent not in entree["parents"]:
+            entree["parents"].append(parent)
+        for champ in ("ensemble", "cible", "origine", "priorite"):
+            if r[champ]:
+                entree[champ] = r[champ]
+        for champ in ("cote_signalee", "etat", "prochaine_verification", "source"):
+            entree[champ] = r[champ]
+        entree["derniere_observation"] = r["observation"]
     colonnes = ["piste", "ensemble", "priorite", "origine", "cible", "pistes_parentes", "cote_signalee",
-                "etat", "prochaine_verification", "source", "dernier_registre", "tours_sources"]
+                "etat", "prochaine_verification", "source", "derniere_observation", "observations_sources"]
     sortie = io.StringIO(newline="")
     writer = csv.DictWriter(sortie, colonnes, lineterminator="\n", extrasaction="ignore")
     writer.writeheader()
     for ident in sorted(pistes):
         entree = pistes[ident]
-        writer.writerow(dict(entree, pistes_parentes=" / ".join(entree["parents"]), tours_sources=" / ".join(entree["tours"])))
+        writer.writerow(dict(entree, pistes_parentes=" / ".join(entree["parents"]),
+                             observations_sources=" / ".join(entree["observations"])))
     return sortie.getvalue().encode("utf-8-sig"), len(pistes)
 
 
@@ -96,13 +140,24 @@ class CatalogueHTML(HTMLParser):
         super().__init__()
         self.ancres = Counter()
         self.liens = []
+        self.sections = []
+        self.domaines = {}
 
     def handle_starttag(self, tag, attrs):
         attributs = dict(attrs)
+        if tag == "section":
+            parent = self.sections[-1] if self.sections else None
+            self.sections.append(attributs.get("data-domaine") or parent)
+        if tag == "article" and attributs.get("id"):
+            self.domaines[attributs["id"]] = self.sections[-1] if self.sections else None
         if attributs.get("id"):
             self.ancres[attributs["id"]] += 1
         if tag == "a" and attributs.get("href"):
             self.liens.append(attributs["href"])
+
+    def handle_endtag(self, tag):
+        if tag == "section" and self.sections:
+            self.sections.pop()
 
 
 def catalogue_html(cotes, fichiers):
@@ -115,9 +170,11 @@ def catalogue_html(cotes, fichiers):
             raise ValueError(f"index.html : compteur {nom} absent ou répété")
     html = CatalogueHTML()
     html.feed(contenu)
-    for cote in cotes:
+    for cote, domaine in cotes.items():
         if html.ancres[cote] != 1:
             raise ValueError(f"index.html : la cote {cote} doit avoir une ancre unique")
+        if html.domaines.get(cote) != slug(domaine):
+            raise ValueError(f"index.html : {cote} doit figurer dans la collection « {domaine} »")
     for lien in html.liens:
         u = urlsplit(lien)
         if u.scheme or u.netloc:
@@ -186,12 +243,6 @@ def main():
     os.chdir(ROOT)
     suivis = subprocess.check_output(["git", "ls-files", "-z"]).decode().split("\0")
     fichiers = set(filter(None, suivis)) | {COTES, PISTES}
-    registres = []
-    for nom in fichiers:
-        match = re.fullmatch(r"registre-tour-(\d{2,})\.csv", nom)
-        if match:
-            registres.append((match[1], nom))
-    registres.sort(key=lambda item: int(item[0]))
     documents = lire_csv("inventaire-documents.csv")
     dossiers = {r["id"]: r["dossier"] for r in documents}
     if len(dossiers) != len(documents) or "" in dossiers:
@@ -199,8 +250,15 @@ def main():
     for dossier in dossiers.values():
         if not Path(dossier).is_dir():
             raise ValueError(f"Inventaire : dossier absent {dossier}")
-    tableau, total = index_pistes(registres)
-    sorties = {COTES: index_cotes(documents, fichiers), PISTES: tableau, "index.html": catalogue_html(dossiers, fichiers)}
+    notices = [notice_locale(r, fichiers) for r in documents]
+    if len(set(notices)) != len(notices):
+        raise ValueError("Plusieurs cotes partagent une notice : ajouter une fiche COTE.md dans le dossier commun.")
+    domaines = {r["id"]: r["domaine"] for r in documents}
+    tableau, total = index_pistes()
+    sorties = index_collections(documents, fichiers)
+    fichiers.update(sorties)
+    sorties.update({COTES: index_cotes(documents, fichiers), PISTES: tableau,
+                    "index.html": catalogue_html(domaines, fichiers)})
     anterieures = lire_sommes(SOMMES)
     chemins = fichiers - {SOMMES}
     ordre = [p for p in anterieures if p in chemins] + sorted(chemins - anterieures.keys())

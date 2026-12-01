@@ -1,6 +1,6 @@
 # Codex de Huexotzinco, huit planches de 1531
 
-M01 · Tour 02 · Collecte du 30 novembre 2026
+M01 · Collecte du 30 novembre 2026
 
 **Date et lieu** · 1531 · Huexotzinco, actuelle région de Puebla, Mexique  
 **Langues** · notation pictographique nahua  

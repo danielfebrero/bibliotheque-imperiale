@@ -1,6 +1,6 @@
 # Les Soviétiques et Berlin, mémorandum à George Shultz
 
-B03 · Tour 02 · Collecte du 30 novembre 2026
+B03 · Collecte du 30 novembre 2026
 
 **Date et lieu** · 27 mai 1986 · Washington · Berlin · Moscou  
 **Langues** · anglais  

@@ -1,10 +1,10 @@
 # Te Tiriti o Waitangi · les neuf feuilles
 
-Les huit fac-similés versés au Tour 03 complètent [la feuille de Waitangi déjà archivée](../A02-waitangi/waitangi.jpg). Archives New Zealand conserve les neuf témoins signés en 1840 sous la cote générale **ACGO 8341 IA9 8 / 9**. Huit feuilles utilisent le māori. La troisième utilise l’anglais. [Index officiel des feuilles, textes et signatures](https://nzhistory.govt.nz/politics/treaty/making-the-treaty/treaty-of-waitangi-signing-locations).
+Les huit fac-similés conservés sous A03 complètent [la feuille de Waitangi déjà archivée](../A02-waitangi/waitangi.jpg). Archives New Zealand conserve les neuf témoins signés en 1840 sous la cote générale **ACGO 8341 IA9 8 / 9**. Huit feuilles utilisent le māori. La troisième utilise l’anglais. [Index officiel des feuilles, textes et signatures](https://nzhistory.govt.nz/politics/treaty/making-the-treaty/treaty-of-waitangi-signing-locations).
 
 | Feuille | Témoin | Langue | Fichier de diffusion |
 | --- | --- | --- | --- |
-| 1 | [Waitangi](../A02-waitangi/waitangi.jpg) | māori | JPEG 3 091 × 5 788 px, Tour 01 |
+| 1 | [Waitangi](../A02-waitangi/waitangi.jpg) | māori | JPEG 3 091 × 5 788 px, cote A02 |
 | 2 | [Manukau-Kāwhia](feuille-02/README.md) | Māori | JPEG 5213 × 8038 px en 3 fragments |
 | 3 | [Waikato–Manukau](feuille-03/README.md) | anglais | JPEG 3979 × 4800 px |
 | 4 | [He mea i tāia](feuille-04/README.md) | Māori | JPEG 2977 × 4677 px |

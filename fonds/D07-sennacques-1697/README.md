@@ -33,4 +33,4 @@ Le fichier reconstitué fait 35 613 335 octets. SHA-256 `a3e8dbbf7cc58bde1c8a7d7
 
 Original conservé à Sound & Vision, La Haye, collection Brienne. Les notices Harvard Dataverse version 2.0 des photographies et des résultats informatiques portent la mention CC0 1.0. L’article et son supplément paraissent dans *Nature Communications*, 12, 1184 (2021), sous CC BY 4.0, sous réserve des crédits spécifiques indiqués dans la publication. Le fichier de lecture est un extrait paginé du supplément de Dambrogio et al. [Photographies de la collection](https://doi.org/10.7910/DVN/2CPWNS) · [Résultats numériques](https://doi.org/10.7910/DVN/QXQ39L) · [Licence de la publication](https://creativecommons.org/licenses/by/4.0/)
 
-[Registre des recherches du Tour 07](../../registre-tour-07.csv)
+[registre des pistes](../../catalogue/pistes.csv)

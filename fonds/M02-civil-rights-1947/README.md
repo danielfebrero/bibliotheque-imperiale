@@ -1,6 +1,6 @@
 # To Secure These Rights, rapport fédéral sur les droits civiques
 
-M02 · Tour 02 · Collecte du 30 novembre 2026
+M02 · Collecte du 30 novembre 2026
 
 **Date et lieu** · octobre 1947 · rendu public le 29 octobre · Washington, États-Unis  
 **Langues** · anglais  

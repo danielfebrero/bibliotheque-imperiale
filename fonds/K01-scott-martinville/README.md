@@ -1,6 +1,6 @@
 # Au clair de la lune, phonautogramme du 9 avril 1860
 
-K01 · Tour 02 · Collecte du 30 novembre 2026
+K01 · Collecte du 30 novembre 2026
 
 **Date et lieu** · 9 avril 1860 · restitutions de 2008 et 2009 · Paris, France  
 **Langues** · français chanté  

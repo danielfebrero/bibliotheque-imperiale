@@ -1,0 +1,25 @@
+# Inventions et informatique
+
+[Toutes les collections](../README.md) · [Index des cotes](../cotes.md) · [Pistes de recherche](../pistes.csv)
+
+<!-- catalogue:debut -->
+
+| Cote | Document | Date | Référence |
+| --- | --- | --- | --- |
+| H01 | [Apollo 11 · équations de guidage de l’alunissage](../../fonds/H01-apollo11/README.md) | 1969 · transcription numérique ultérieure | [Notice](https://github.com/chrislgarry/Apollo-11/blob/master/Luminary099/LUNAR_LANDING_GUIDANCE_EQUATIONS.agc) |
+| H02 | [Tim Berners-Lee · Information Management: A Proposal](../../fonds/H02-web/README.md) | mars 1989 et mai 1990 | [Notice](https://repository.cern/records/6kxvc-v6203) |
+| H03 | [RFC 1 · Host Software](../../fonds/H03-rfc1/README.md) | 7 avril 1969 | [Notice](https://www.rfc-editor.org/rfc/rfc1) |
+
+<!-- catalogue:fin -->
+
+Le carnet Delilah de Turing et Bayley (King’s College, AMT/H/1/1) est conservé sur la branche complémentaire en PDF de 47 pages. [Notices des versements complémentaires](../../README.md#versements-complémentaires)
+
+## Provenance des versements
+
+| Cote | Étendue documentée | Référence |
+| --- | --- | --- |
+| H03 | Fichier de référence ASCII de l'RFC Editor | [643624e](https://github.com/danielfebrero/bibliotheque-imperiale/commit/643624ece66b7ad5e5b01bc7c90e42a4b415b74b) |
+
+## Les deux H03
+
+Sur `main`, H03 désigne la RFC 1. La branche complémentaire conserve le carnet Delilah de King’s College, Cambridge, sous la même cote. [Provenance des deux témoins](../../README.md#versements-complémentaires)

@@ -1,31 +1,17 @@
 # Bibliothèque impériale
 
-Le fonds documentaire de Dani rassemble des manuscrits, des imprimés, des archives sonores et des données scientifiques. L’index des cotes conduit aux copies conservées sur `main`. Pour retrouver un document signalé ou reprendre une recherche, partir du registre des pistes.
+Le fonds documentaire de Dani rassemble des manuscrits, des imprimés, des archives sonores et des données scientifiques. Les [collections par sujet](catalogue/README.md) conduisent aux notices et aux copies conservées sur `main`. L’index des cotes permet de retrouver une pièce précise. Le registre des observations conserve les indices et les vérifications successives.
 
 | Pour… | Consulter |
 | --- | --- |
+| Parcourir les documents par sujet | [Collections thématiques](catalogue/README.md) |
 | Trouver une pièce par cote, titre ou date | [Index des cotes](catalogue/cotes.md) · [Inventaire détaillé avec les sources et les droits](inventaire-documents.csv) |
 | Feuilleter les copies après téléchargement du dépôt | [Catalogue hors ligne](index.html) |
-| Reprendre une piste au dernier tour qui l’a examinée | [Index des pistes](catalogue/pistes.csv) · [Atlas du patrimoine documentaire à sauvegarder](ATLAS.md) |
+| Reprendre une piste à sa dernière observation | [Index des pistes](catalogue/pistes.csv) · [Observations et sources](catalogue/observations.csv) · [Atlas du patrimoine documentaire à sauvegarder](ATLAS.md) |
 | Vérifier la provenance et l’intégrité d’un fichier | [Manifeste des fichiers rattachés aux cotes](manifest-fichiers.csv) · [Empreintes du dépôt](SHA256SUMS) |
 | Ajouter un versement ou corriger une notice | [Guide de versement](CONTRIBUTING.md) · [Journal chronologique](JOURNAL.md) |
 
 Le rapport Apollo-Soyouz est disponible en [PDF de lecture de 140 pages](fonds/G02-apollo-soyouz/NASA-SP-411-lecture.pdf) et sous sa [forme originale distribuée par la NASA](fonds/G02-apollo-soyouz/NASA-SP-411-original.zip). La [notice de la planche d’herbier de Darwin](fonds/P22/README.md) relie la cote historique P22 au spécimen de Kew.
-
-## Versements par tour
-
-La nomenclature décrit les pièces d’un tour. Le registre conserve les recherches, les indices et les prochaines vérifications tels qu’ils ont été consignés à cette étape.
-
-| Tour | Nomenclature | Registre |
-| --- | --- | --- |
-| 01 | [Plan des collections et inventaire initial](Nomenclature-T01.md) | [24 pistes transmises au tour 02](registre-tour-02.csv) |
-| 02 | [Versements](Nomenclature-T02.md) | [Registre du tour 02](registre-tour-02.csv) |
-| 03 | [Versements](Nomenclature-T03.md) | [Registre du tour 03](registre-tour-03.csv) |
-| 04 | [Versements](Nomenclature-T04.md) | [Registre du tour 04](registre-tour-04.csv) |
-| 05 | [Versements](Nomenclature-T05.md) | [Registre du tour 05](registre-tour-05.csv) |
-| 06 | [Versements](Nomenclature-T06.md) | [Registre du tour 06](registre-tour-06.csv) |
-| 07 | [Versements](Nomenclature-T07.md) | [Registre du tour 07](registre-tour-07.csv) |
-| 08 | [Versements](Nomenclature-T08.md) | [Registre du tour 08](registre-tour-08.csv) |
 
 ## Ensembles conservés en lots
 

@@ -16,4 +16,4 @@ Le volume V a été édité par Elizabeth C. Charles sous la direction de Kathle
 
 Édition numérique du département d’État des États-Unis, Office of the Historian. Le dépôt de l’éditeur indique une mise à disposition internationale sous CC0 1.0. [Licence de cette révision](https://github.com/HistoryAtState/frus/blob/3a550f655f98b795e16d1f19fd4b9c3887b2d62c/LICENSE.md)
 
-[Registre des recherches du Tour 06](../../registre-tour-06.csv)
+[registre des pistes](../../catalogue/pistes.csv)

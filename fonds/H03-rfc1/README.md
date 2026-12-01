@@ -10,6 +10,6 @@ Le document instaure le mode de publication ouvert (les « Request for Comments 
 | --- | --- | ---: | --- |
 | [rfc1.txt](rfc1.txt) | Texte de référence ASCII de l'RFC Editor, intact | 21 088 | `a61eb4ac9d40ac189b17214417ae6d29d4edabd86cadd31f44728faed3e600c0` |
 
-**Étendue et limites** · Texte seul. Le repérage des papiers de Crocker et des documents préparatoires de l’ARPANET figure au [registre du Tour 08](../../registre-tour-08.csv).
+**Étendue et limites** · Texte seul. Le repérage des papiers de Crocker et des documents préparatoires de l’ARPANET figure au [registre des pistes](../../catalogue/pistes.csv).
 
 **Crédits et droits** · Diffusion illimitée selon la politique de l'RFC Editor ; texte de 1969 sans mention de droits d'auteur.

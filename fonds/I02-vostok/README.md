@@ -14,6 +14,6 @@ Le deutérium (température locale reconstruite), le CO₂ atmosphérique et le 
 | [readme_petit1999.txt](readme_petit1999.txt) | Notice du jeu de données Petit et al. 1999 | 7 344 | `07007fe224cb54230c21ceaae9068cdf233b70b04331db5b8c2eca5e43eca147` |
 | [readme_vostok.txt](readme_vostok.txt) | Notice générale de la carotte | 7 462 | `7ca2a84e0e9d20678753ea1e8404163bfae8fb40c20c762fd00c394f5de7194a` |
 
-**Étendue et limites** · Les fichiers de Petit et al. donnent l’âge GT4 de la glace pour le deutérium et l’âge du gaz pour le CO₂ et le méthane. Les jeux de 2004, 2011 et 2017 (chronologie partagée EPICA, ECM, dd) restent à réunir ; piste au [registre du Tour 08](../../registre-tour-08.csv).
+**Étendue et limites** · Les fichiers de Petit et al. donnent l’âge GT4 de la glace pour le deutérium et l’âge du gaz pour le CO₂ et le méthane. Les jeux de 2004, 2011 et 2017 (chronologie partagée EPICA, ECM, dd) restent à réunir ; piste au [registre des pistes](../../catalogue/pistes.csv).
 
 **Crédits et droits** · Données NOAA/WDC Paleoclimatology, librement diffusées. Citation · Petit, J.R. et al. (1999), contribution IGBP PAGES/World Data Center for Paleoclimatology.

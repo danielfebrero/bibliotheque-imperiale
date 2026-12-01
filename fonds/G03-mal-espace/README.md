@@ -1,6 +1,6 @@
 # Research Opportunities in Space Motion Sickness, rapport de 1983
 
-G03 · Tour 02 · Collecte du 30 novembre 2026
+G03 · Collecte du 30 novembre 2026
 
 **Date et lieu** · février 1983 · États-Unis · résultats américains et soviétiques  
 **Langues** · anglais  

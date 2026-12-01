@@ -1,25 +1,29 @@
-# Verser une pièce et tenir le catalogue
+# Ajouter une pièce ou poursuivre une recherche
 
-## Identifier le témoin
+## Identifier la pièce
 
-Chercher d’abord le titre, le dépositaire et sa cote dans l’[inventaire principal](inventaire-documents.csv), les [versements complémentaires](README.md#versements-complémentaires) et l’[index des pistes](catalogue/pistes.csv). Une nouvelle photographie ou un nouveau format d’un témoin déjà versé peut rejoindre son dossier. Une autre édition, un autre exemplaire ou une autre branche exige une référence explicite. P22 désigne à la fois une piste sur les spécimens et la planche de Darwin entrée au fonds. La pièce conserve cette cote historique.
+Chercher le titre, le dépositaire et sa référence dans les [collections par sujet](catalogue/README.md), l’[index des cotes](catalogue/cotes.md) et les [versements complémentaires](README.md#versements-complémentaires). Une autre vue d’un même témoin peut rejoindre sa notice. Pour des exemplaires distincts ou une cote utilisée sur deux branches, préciser le dépositaire, la référence stable et la branche.
 
-Pour une pièce localisée, indiquer l’institution, sa cote, un lien pérenne, la version et les folios, pages ou vues effectivement lus et copiés. Consigner séparément les lacunes du témoin et celles de la copie. Pour un document recherché, reporter dans le registre du tour la preuve de son existence et la prochaine vérification. Pour une existence incertaine, indiquer ce qui permettrait de la confirmer. Les règles de copie personnelle et de diffusion figurent dans l’[atlas](ATLAS.md).
+## Mettre à jour la collection
 
-## Choisir le fichier à modifier
-
-| Événement | Source à éditer |
+| Situation | Où écrire |
 | --- | --- |
-| Pièce versée ou complément à une pièce | Notice dans `fonds/`, [inventaire des unités](inventaire-documents.csv) et [manifeste des fichiers](manifest-fichiers.csv). Relever la version, la provenance, la taille et le SHA-256. Pour des fragments, indiquer aussi l’ordre et l’empreinte du fichier reconstitué. |
-| Piste nouvelle ou réexaminée | Registre CSV du tour. Réutiliser l’identifiant d’une piste qui se poursuit. Lorsqu’une piste en ouvre une autre, lui donner son propre identifiant et citer la piste parente. Conserver les états antérieurs dans leurs registres. |
-| Nouveau tour | Nomenclature, registre du tour, [journal](JOURNAL.md) et tableau des tours dans l’[accueil](README.md). Pour une nouvelle unité, ajouter une notice au [catalogue hors ligne](index.html) avec sa cote comme ancre. |
-| Changement de preuve ou de conservation dans le périmètre de l’atlas | Mettre en concordance la Page du laboratoire et [ATLAS.md](ATLAS.md). Sur GitHub, une copie réservée à l’usage personnel est représentée par ses métadonnées publiables et son état de conservation. |
+| Pièce localisée et versée | Créer ou enrichir sa notice dans `fonds/`. Indiquer la cote, le dépositaire, les pages effectivement lues, la version copiée, les lacunes et les droits. Dans l’[inventaire](inventaire-documents.csv), inscrire une ligne par cote et renseigner le champ `domaine` avec le sujet de la collection. |
+| Plusieurs pièces dans un même dossier | Donner à chaque pièce sa notice `COTE.md` et relier les notices depuis le README du dossier. |
+| Fichier conservé | Ajouter au [manifeste](manifest-fichiers.csv) son chemin, sa provenance, son rôle, sa taille et son SHA-256. Pour des fragments, documenter l’ordre et l’empreinte du fichier réassemblé. |
+| Provenance ou découverte nouvelle | Compléter la notice thématique et le [journal daté](JOURNAL.md). Mettre en concordance l’[atlas](ATLAS.md) et la Page du laboratoire lorsque le statut ou la conservation d’une pièce de l’atlas change. |
 
-Le registre de synthèse reprend les champs de la dernière observation pour l’état, la cote signalée, la source et le contrôle suivant. Pour l’intitulé, la cible, l’origine ou la priorité, il reprend la dernière valeur renseignée. Les colonnes `pistes_parentes`, `tours_sources` et `dernier_registre` permettent de remonter aux observations. Une cote signalée peut désigner une pièce de comparaison. Le statut de conservation se lit dans la notice correspondante.
+L’étendue de la lecture, celle du témoin et celle de la copie se décrivent séparément. Sur le dépôt public, une pièce réservée à l’usage personnel figure par ses métadonnées publiables et son état de conservation.
 
-## Régénérer et vérifier
+## Consigner une observation
 
-Dans un clone Git complet, ajouter d’abord à l’index Git les nouveaux fichiers destinés à la publication. Le script utilise uniquement Python 3 et Git. Depuis la racine du dépôt, ces commandes reconstruisent les index puis vérifient leur concordance.
+Ajouter une ligne au [registre commun](catalogue/observations.csv). Chaque observation reçoit un identifiant OBS unique et croissant. Conserver l’identifiant de la piste quand la recherche se poursuit. Renseigner la date lorsqu’elle est connue, la source, la cote éventuellement signalée, le fait constaté et la prochaine vérification. Pour une nouvelle piste issue d’une autre, citer l’identifiant parent. La colonne `reference_anterieure` permet de consulter à la ligne près les observations importées des anciens registres.
+
+L’[index des pistes](catalogue/pistes.csv) reprend l’état, la cote signalée et l’action à mener de l’observation la plus récente. Pour l’intitulé, la cible, l’origine et la priorité, il reprend la dernière valeur renseignée. Les identifiants des observations permettent de relire toute la succession, y compris les résultats partiels ou contradictoires. P22 conserve ses deux usages documentés, la piste sur les spécimens et la cote de la planche de Darwin.
+
+## Vérifier et publier
+
+Dans un clone Git complet, ajouter d’abord à l’index Git les nouveaux fichiers destinés à la publication. Le catalogue hors ligne présente une fiche par cote sous le même sujet que l’inventaire. Les tableaux délimités par les commentaires `catalogue:debut` et `catalogue:fin` sont régénérés. Les notes éditoriales et les références de provenance se rédigent en dehors de ces tableaux.
 
 ```sh
 python3 outils/catalogue.py --ecrire
@@ -27,4 +31,4 @@ python3 outils/catalogue.py
 git diff HEAD --stat
 ```
 
-Le script produit [l’index des cotes](catalogue/cotes.md), [l’index des pistes](catalogue/pistes.csv) et [les empreintes](SHA256SUMS). Il compare les copies aux tailles et aux empreintes des manifestes, vérifie les liens locaux du catalogue HTML et la présence de chaque cote dans celui-ci. Examiner la différence, inclure les fichiers régénérés dans le même commit et citer ce commit dans le suivi du versement. Pour contrôler une copie extraite sans Git, exécuter `sha256sum -c SHA256SUMS` ou, sur macOS, `shasum -a 256 -c SHA256SUMS`.
+Le script reconstruit les index, les tableaux des collections et les empreintes des fichiers suivis. Il vérifie les copies contre les manifestes et les liens locaux du catalogue HTML. Relire la différence et inclure les fichiers régénérés dans le même commit. Pour vérifier une copie extraite sans Git, exécuter `sha256sum -c SHA256SUMS` ou, sur macOS, `shasum -a 256 -c SHA256SUMS`.

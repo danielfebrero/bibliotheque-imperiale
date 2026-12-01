@@ -17,4 +17,4 @@ Les deux objets ont la même date de création dans leurs métadonnées PDF. La 
 
 Crédit au ministère de l’Énergie et de l’Électrification de l’URSS, à la Manuscript Division de la Library of Congress et au National Security Archive, source de ces copies. Les fac-similés d’un document d’administration publique conservent leurs marques d’origine. Pour la réutilisation des copies du dépositaire, son guide précise les conditions d’attribution et de maintien des mentions. [National Security Archive](https://www.nsarchive.org/) · [Guide du dépositaire, p. 15](https://nsarchive.gwu.edu/sites/default/files/2022-05/guide-for-researchers-GWU-5-19-22.pdf#page=15)
 
-[Registre des recherches du Tour 06](../../registre-tour-06.csv)
+[registre des pistes](../../catalogue/pistes.csv)

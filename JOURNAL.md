@@ -1,16 +1,16 @@
 # Journal des versements
 
-## Tour 01 · 30 novembre 2026
+## Constitution du fonds · 30 novembre 2026
 
-Chaque versement réunit une unité documentaire, son entrée dans l’inventaire et la provenance de chacun de ses fichiers. L’empreinte SHA-256 porte sur les octets conservés. Le registre du tour 02 rassemble les fonds connexes et les vérifications à mener.
+Chaque versement réunit une unité documentaire, son entrée dans l’inventaire et la provenance de chacun de ses fichiers. L’empreinte SHA-256 porte sur les octets conservés. Le registre initial rassemble les fonds connexes et les vérifications à mener.
 
-La branche `tour-01-mi-parcours` identifie l’état des dix premières unités. Le bilan complet se trouve dans `Nomenclature-T01.md` à la clôture du tour.
+L’[état des dix premières unités](https://github.com/danielfebrero/bibliotheque-imperiale/tree/d86de2e484b0e828657f5b8677171f90a1c882c8) documente la première collecte. Le bilan initial figure dans la [version historique du relevé](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T01.md).
 
-### Clôture du premier tour
+### Inventaire initial
 
 Les quatre derniers versements sont H01 (Apollo 11), H02 (propositions du World Wide Web), I01 (CO₂ du Mauna Loa) et G02 (rapport médical Apollo-Soyouz). Chaque versement a son propre commit et met à jour l’inventaire et le manifeste.
 
-Le fonds compte 20 unités. L’original NASA est conservé dans un ZIP accompagné d’un PDF de lecture. Le [registre du deuxième tour](registre-tour-02.csv) recense 24 pistes avec leur source et leur critère de validation.
+Le fonds compte 20 unités. L’original NASA est conservé dans un ZIP accompagné d’un PDF de lecture. Le [registre des observations](catalogue/observations.csv) recense 24 pistes avec leur source et leur critère de validation.
 
 ## Supplément J01 · Cabinet marquant · 30 novembre 2026
 
@@ -20,7 +20,7 @@ La notice `LIRE-MOI.md` et le fichier `SOURCES.md` sont conservés avec le lot. 
 
 [Ouvrir le dossier Cabinet marquant](fonds/J01-cabinet-marquant/README.md).
 
-## Suite du Tour 02 · 30 novembre 2026
+## Droits civiques, herbier, son et médecine spatiale · 30 novembre 2026
 
 - [B03 · Les Soviétiques et Berlin, mémorandum à George Shultz](fonds/B03-berlin-1986/README.md) · Division TEI complète d284, tirée de la révision `07d3b195e27c6ccf52bf142383cc46780fb00764` du volume officiel, avec déclarations d’espaces de noms pour une lecture autonome. Cette analyse américaine éclaire les tensions sur la circulation diplomatique à Berlin et les désaccords de lecture visibles dans les annotations marginales.
 
@@ -32,15 +32,15 @@ La notice `LIRE-MOI.md` et le fichier `SOURCES.md` sont conservés avec le lot. 
 
 - [K01 · Au clair de la lune, phonautogramme du 9 avril 1860](fonds/K01-scott-martinville/README.md) · Deux fichiers Ogg de diffusion d’origine pour les restitutions de mars 2008 et mai 2009, préservés sans réencodage. Les durées de 11,12 s et 20,78 s documentent deux étapes de la lecture acoustique. La trace de voix sur papier est devenue audible bien après sa capture. Les deux restitutions rendent perceptible la différence de vitesse retenue par les restaurateurs.
 
-[Inventaire du Tour 02](Nomenclature-T02.md) · [Suivi des 24 pistes et des sept nouveaux ensembles](registre-tour-03.csv)
+[Relevé de provenance](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T02.md) · [Observations de recherche](catalogue/observations.csv)
 
-## Tour 03 · 30 novembre 2026
+## Waitangi, Oztoticpac et Stomachion · 30 novembre 2026
 
-Huit feuilles de Te Tiriti o Waitangi complètent le témoin A02. Le tour ajoute la carte d’Oztoticpac, le télégramme Secto 10009 sur Berlin et deux détails du *Stomachion*. Les fichiers de diffusion sont conservés avec leur provenance et leurs droits. Les deux grands JPEG de Te Tiriti sont répartis en fragments contrôlés à la reconstitution.
+Huit feuilles de Te Tiriti o Waitangi complètent le témoin A02. Le versement ajoute la carte d’Oztoticpac, le télégramme Secto 10009 sur Berlin et deux détails du *Stomachion*. Les fichiers de diffusion sont conservés avec leur provenance et leurs droits. Les deux grands JPEG de Te Tiriti sont répartis en fragments contrôlés à la reconstitution.
 
-Trois lexiques kusunda rejoignent le fonds de sauvetage numérique. Les listes PDF complètent la notice des huit vidéos de terrain et le repérage des deux jeux audio. [Nomenclature du Tour 03](Nomenclature-T03.md) · [Lexiques et empreintes](fonds/sauvetage-numerique-2026-11-30/03-kusunda/README-lexiques.md).
+Trois lexiques kusunda rejoignent le fonds de sauvetage numérique. Les listes PDF complètent la notice des huit vidéos de terrain et le repérage des deux jeux audio. [Relevé de provenance](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T03.md) · [Lexiques et empreintes](fonds/sauvetage-numerique-2026-11-30/03-kusunda/README-lexiques.md).
 
-## Tour 04 · 30 novembre 2026
+## Cartes, manuscrits et témoignages · 30 novembre 2026
 
 - [F03 · Codex maya de Dresde](fonds/F03-codex-dresde/README.md). PDF officiel en 78 vues, manifeste IIIF, notice METS et index de la pagination.
 - [J02 · Universalis cosmographia · mappemonde de Waldseemüller](fonds/J02-waldseemuller-1507/README.md). Assemblage des douze feuilles, JPEG 2000 de 29 700 × 16 500 px, aperçu et métadonnées IIIF.
@@ -48,11 +48,11 @@ Trois lexiques kusunda rejoignent le fonds de sauvetage numérique. Les listes P
 
 Cinq autres unités et dix fichiers de conservation (32 160 536 octets). Les références A04, B05 et G04 complètent respectivement la brochure haïtienne, le télégramme chiffré et la planche de mortalité. Le numéro inaugural du *Cherokee Phoenix* est conservé en quatre JPEG pleine définition. Deux états du texte EpiDoc de P.Oxy. IV 744 prolongent le dossier des lettres d’Oxyrhynque.
 
-Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les reproductions NARA de la feuille Zimmermann et les fichiers EpiDoc sont identifiés par version. [Nomenclature, copies déposées et commits](Nomenclature-T04.md) · [Pistes issues de la collecte](registre-tour-04.csv)
+Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les reproductions NARA de la feuille Zimmermann et les fichiers EpiDoc sont identifiés par version. [Relevé de provenance](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T04.md) · [Observations de recherche](catalogue/observations.csv)
 
-[Inventaire du Tour 04](Nomenclature-T04.md).
+[Relevé de provenance](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T04.md).
 
-## Tour 05 · 30 novembre 2026
+## Presse cherokee, papyrus et tables astronomiques · 30 novembre 2026
 
 - [M06 · Cherokee Phoenix · deuxième numéro](fonds/M06-cherokee-phoenix-1828-02-28/README.md). Les quatre pages en JPEG IIIF à pleine définition, octet pour octet.
 
@@ -76,7 +76,7 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 
 - [L06 · Résolution 2625 (XXV) · relations amicales et coopération entre les États](fonds/textes-libertes-et-cooperation-2026-11-30/resolution-ag-2625-1970-records.pdf). Extrait anglais de quatre pages des Documents officiels, conservé octet pour octet.
 
-## Tour 06 · 30 novembre 2026
+## Herculanum et Tchernobyl · 30 novembre 2026
 
 - [D06 · Herculanum · le texte conservé du papyrus PHerc. 1667](fonds/D06-herculanum-pherc-1667/README.md). Panorama officiel de 12 000 × 924 pixels, copié à l’octet près. La notice délimite la portion du rouleau qui a survécu et renvoie à la transcription révisée.
 
@@ -90,17 +90,17 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 
 - [C09 · Tchernobyl · l’allocution de Gorbatchev transmise aux Nations Unies](fonds/C09-tchernobyl-gorbatchev-onu/README.md). A/41/339 est versé dans les six langues officielles. La nomenclature met en regard les dates du rapport soviétique initial, de l’offre américaine, des premières estimations, du retour de mission de l’AIEA et de l’allocution publique.
 
-## 30 novembre 2026 · Tour 07
+## Correspondances du XVIIᵉ siècle · 30 novembre 2026
 
 - [B06 · William Perwich à Lord Arlington · la dépêche chiffrée de Paris](fonds/B06-perwich-paris-1670/README.md). Grille de 500 signes, relecture de 414 signes traçables, passages en clair et trois pages de l’édition de 1903. La p. 83 de 1903 omet le passage chiffré. La relecture reproduit l’ordre des colonnes et conserve les lectures incertaines.
 
 - [D07 · Jacques Sennacques à Pierre Le Pers · la lettre restée fermée](fonds/D07-sennacques-1697/README.md). Deux TIFF du pli, note scientifique illustrée et archive complète des 178 textures de surface en six fragments. Une seconde demande d’acte de décès restée dans le coffre postal. Le dépliage numérique a révélé le texte en conservant le pli fermé. Deux lacunes sont signalées.
 
-## Tour 08 · 1er décembre 2026
+## Voynich, Vostok, ARPANET et ExComm · 1er décembre 2026
 
 La collecte du 30 novembre ajoute six unités et quatre vues à M07.
 
-- [M07 · Cherokee Phoenix, édition du 6 mars 1828](fonds/M07-cherokee-phoenix-1828-03-06/README.md). Quatre JPEG IIIF pleine définition du lot `batch_gua_cph_ver02` s’ajoutent au PDF du Tour 05. Deux lots de mêmes dimensions coexistent, la version la plus récente est déposée.
+- [M07 · Cherokee Phoenix, édition du 6 mars 1828](fonds/M07-cherokee-phoenix-1828-03-06/README.md). Quatre JPEG IIIF pleine définition du lot `batch_gua_cph_ver02` s’ajoutent au PDF déjà conservé. Deux lots de mêmes dimensions coexistent, la version la plus récente est déposée.
 - [D08 · Logia d'Oxyrhynque, P.Oxy. I 1](fonds/D08-logia-oxyrhynque/README.md). Édition DCLP en vigueur (TM 62838) et état historique du corpus. Le répertoire `DDB_EpiDoc_XML` du dépôt idp.data est réduit au seul `p.koeln` depuis la migration ; la suite des séries Oxyrhynque est une piste de première priorité.
 - [C10 · Première réunion d'ExComm, 16 octobre 1962](fonds/C10-excomm-16-10-1962/README.md). Division TEI complète FRUS d18 du volume XI, transcription des enregistrements du Bureau ovale, copie de lecture comprise.
 - [G05 · Nightingale, diagramme de 1859](fonds/G05-nightingale-1859/README.md). Reproduction NLM du second état imprimé. Le fac-similé intégral de l'édition de 1859 (Wellcome fecwftff) reste à réunir.
@@ -108,10 +108,16 @@ La collecte du 30 novembre ajoute six unités et quatre vues à M07.
 - [I02 · Vostok, 420 000 ans](fonds/I02-vostok/README.md). Deutérium, CO₂, méthane et notices NOAA, version Petit et al. 1999.
 - [F05 · Manuscrit de Voynich](fonds/F05-voynich/README.md). Les 213 vues IIIF pleine définition de la Beinecke, reliure comprise, 560 960 374 octets, et le manifeste IIIF.
 
-[Nomenclature et commits de collecte](Nomenclature-T08.md) · [Registre des quinze pistes](registre-tour-08.csv).
+[Relevé de provenance](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T08.md) · [Observations de recherche](catalogue/observations.csv).
 
 ## Classement du 1er décembre 2026
 
-L’[index des cotes](catalogue/cotes.md) donne accès aux 63 unités de l’inventaire principal. L’[index des pistes](catalogue/pistes.csv) regroupe 107 observations des tours 02 à 08 sous 65 identifiants, avec leur dernier état et les registres d’origine. Le catalogue hors ligne intègre la notice de la planche de Darwin (P22) et renvoie à la notice du cabinet J01 pour ses quatre PDF en fragments.
+L’[index des cotes](catalogue/cotes.md) donne accès aux 63 unités de l’inventaire principal. L’[index des pistes](catalogue/pistes.csv) regroupe 107 observations des registres antérieurs sous 65 identifiants, avec leur dernier état et les observations d’origine. Le catalogue hors ligne intègre la notice de la planche de Darwin (P22) et renvoie à la notice du cabinet J01 pour ses quatre PDF en fragments.
 
-Les [quatre versements complémentaires](README.md#versements-complémentaires) sont cités avec leur branche et la référence de leur dépositaire. Les correspondances F05 et H03 figurent dans l’[atlas](ATLAS.md) et dans la [nomenclature du tour 08](Nomenclature-T08.md). Le [guide de versement](CONTRIBUTING.md) décrit le recalcul des index et des empreintes.
+Les [quatre versements complémentaires](README.md#versements-complémentaires) sont cités avec leur branche et la référence de leur dépositaire. Les correspondances F05 et H03 figurent dans l’[atlas](ATLAS.md) et dans le [relevé de provenance](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T08.md). Le [guide de versement](CONTRIBUTING.md) décrit le recalcul des index et des empreintes.
+
+Dans les commits d’origine de quatre versements, C05 désigne la pièce aujourd’hui cotée C10 (ExComm), D05 la pièce D08 (*Logia*), F04 le manuscrit F05 (Voynich) et M06 le numéro de presse M07. Les références du dépositaire permettent de vérifier chaque correspondance. [Relevé des cotes d’origine](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T08.md)
+
+## Classement par sujet · 1er décembre 2026
+
+Les [collections](catalogue/README.md) réunissent les notices par sujet. Les cotes identifient les pièces et les identifiants OBS relient chaque piste à ses observations dans le [registre commun](catalogue/observations.csv). Les documents de conservation gardent leurs références et leurs empreintes. [État des instruments avant reclassement](https://github.com/danielfebrero/bibliotheque-imperiale/tree/3cd43a536c6d12579939938fc150c15543918097)

@@ -1,6 +1,6 @@
 # Une planche de Darwin au Chili, Azara lanceolata
 
-P22 · Tour 02 · 30 novembre 2026
+P22 · 30 novembre 2026
 
 **Producteur ou fonds** · Royal Botanic Gardens, Kew · herbier K  
 **Date du document** · 1834  

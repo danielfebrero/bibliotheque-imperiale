@@ -16,4 +16,4 @@ Le National Security Archive indique avoir obtenu la pièce par la procédure am
 
 Crédit au Bureau of Intelligence and Research du département d’État pour le télégramme et au National Security Archive pour cet exemplaire. L’Archive décrit les conditions de réutilisation de ses copies documentaires et réserve les mentions jointes. Le PDF est reproduit dans son intégralité. [National Security Archive](https://www.nsarchive.org/) · [Guide du dépositaire, p. 15](https://nsarchive.gwu.edu/sites/default/files/2022-05/guide-for-researchers-GWU-5-19-22.pdf#page=15)
 
-[Registre des recherches du Tour 06](../../registre-tour-06.csv)
+[registre des pistes](../../catalogue/pistes.csv)

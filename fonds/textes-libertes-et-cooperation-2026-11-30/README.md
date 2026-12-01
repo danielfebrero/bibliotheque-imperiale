@@ -4,12 +4,12 @@ Versement du 30 novembre 2026.
 
 | Cote | Pièce | PDF | Source |
 | --- | --- | --- | --- |
-| L01 | Kant · Principes métaphysiques du droit et Projet de paix perpétuelle | [PDF · 491 vues](kant-principes-et-paix-1837.pdf) | [Édition de 1837, Google Books](https://play.google.com/store/books/details?id=GkVfAAAAcAAJ) |
-| L02 | Charte des Nations Unies et Statut de la Cour internationale de Justice | [PDF · 54 vues](charte-nations-unies.pdf) | [Copie certifiée conforme, Nations Unies](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
-| L03 | Déclaration universelle des droits de l’homme | [PDF · 8 vues](declaration-universelle-1948-fr.pdf) | [Texte français, Haut-Commissariat aux droits de l’homme](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
-| L04 | Principes de Nuremberg · rapport de la Commission du droit international | [PDF · 30 vues](rapport-a-1316-1950-principes-nuremberg-fr.pdf) | [Rapport A/1316, Bibliothèque numérique de l’ONU](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
-| L05 | Traité sur l’espace extra-atmosphérique | [PDF · 64 vues](traite-espace-1967-unts-610.pdf) | [Recueil des traités, fichier anglais](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
-| L06 | Résolution 2625 (XXV) · relations amicales et coopération entre les États | [PDF · 4 vues](resolution-ag-2625-1970-records.pdf) | [Notice et versions linguistiques, Bibliothèque numérique de l’ONU](https://digitallibrary.un.org/record/202170?ln=fr) |
+| [L01](L01.md) | Kant · Principes métaphysiques du droit et Projet de paix perpétuelle | [PDF · 491 vues](kant-principes-et-paix-1837.pdf) | [Édition de 1837, Google Books](https://play.google.com/store/books/details?id=GkVfAAAAcAAJ) |
+| [L02](L02.md) | Charte des Nations Unies et Statut de la Cour internationale de Justice | [PDF · 54 vues](charte-nations-unies.pdf) | [Copie certifiée conforme, Nations Unies](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
+| [L03](L03.md) | Déclaration universelle des droits de l’homme | [PDF · 8 vues](declaration-universelle-1948-fr.pdf) | [Texte français, Haut-Commissariat aux droits de l’homme](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
+| [L04](L04.md) | Principes de Nuremberg · rapport de la Commission du droit international | [PDF · 30 vues](rapport-a-1316-1950-principes-nuremberg-fr.pdf) | [Rapport A/1316, Bibliothèque numérique de l’ONU](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
+| [L05](L05.md) | Traité sur l’espace extra-atmosphérique | [PDF · 64 vues](traite-espace-1967-unts-610.pdf) | [Recueil des traités, fichier anglais](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
+| [L06](L06.md) | Résolution 2625 (XXV) · relations amicales et coopération entre les États | [PDF · 4 vues](resolution-ag-2625-1970-records.pdf) | [Notice et versions linguistiques, Bibliothèque numérique de l’ONU](https://digitallibrary.un.org/record/202170?ln=fr) |
 
 ## L01 · Kant · Principes métaphysiques du droit et Projet de paix perpétuelle
 
