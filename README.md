@@ -1,8 +1,8 @@
 # Bibliothèque impériale
 
-Fonds documentaire de Dani · état au 30 novembre 2026.
+Fonds documentaire de Dani · état au 1er décembre 2026.
 
-Le catalogue principal compte 57 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
+Le catalogue principal compte 63 unités. Le cabinet J01 réunit douze pièces historiques (1699–1897). Le [registre du Tour 02](registre-tour-02.csv) conserve les 24 pistes initiales.
 
 [Feuilleter le fonds hors ligne](index.html) · [Nomenclature du Tour 01](Nomenclature-T01.md) · [Registre du Tour 02](registre-tour-02.csv) · [Notice P22](fonds/P22/README.md) · [Cabinet marquant J01](fonds/J01-cabinet-marquant/README.md)
 
@@ -83,3 +83,17 @@ Cinq unités et dix copies de conservation ont rejoint le fonds. Le numéro inau
 - [B06 · William Perwich à Lord Arlington · la dépêche chiffrée de Paris](fonds/B06-perwich-paris-1670/README.md)
 
 - [D07 · Jacques Sennacques à Pierre Le Pers · la lettre restée fermée](fonds/D07-sennacques-1697/README.md)
+
+## Versements du Tour 08
+
+Six nouvelles unités et un complément à M07. Les quatre vues IIIF du numéro du 6 mars accompagnent désormais le PDF.
+
+- [Cherokee Phoenix · édition du 6 mars 1828](fonds/M07-cherokee-phoenix-1828-03-06/README.md)
+- [Logia d'Oxyrhynque · P.Oxy. I 1](fonds/D08-logia-oxyrhynque/README.md)
+- [Crise de Cuba · première réunion d'ExComm, 16 octobre 1962](fonds/C10-excomm-16-10-1962/README.md)
+- [Florence Nightingale · diagramme de 1859](fonds/G05-nightingale-1859/README.md)
+- [RFC 1 · Host Software, 7 avril 1969](fonds/H03-rfc1/README.md)
+- [Carotte de glace de Vostok · 420 000 ans](fonds/I02-vostok/README.md)
+- [Manuscrit de Voynich · 213 vues pleine définition](fonds/F05-voynich/README.md)
+
+[Nomenclature du Tour 08](Nomenclature-T08.md) · [Registre des quinze pistes](registre-tour-08.csv).

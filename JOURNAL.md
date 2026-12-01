@@ -95,3 +95,17 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 - [B06 · William Perwich à Lord Arlington · la dépêche chiffrée de Paris](fonds/B06-perwich-paris-1670/README.md). Grille de 500 signes, relecture de 414 signes traçables, passages en clair et trois pages de l’édition de 1903. La p. 83 de 1903 omet le passage chiffré. La relecture reproduit l’ordre des colonnes et conserve les lectures incertaines.
 
 - [D07 · Jacques Sennacques à Pierre Le Pers · la lettre restée fermée](fonds/D07-sennacques-1697/README.md). Deux TIFF du pli, note scientifique illustrée et archive complète des 178 textures de surface en six fragments. Une seconde demande d’acte de décès restée dans le coffre postal. Le dépliage numérique a révélé le texte en conservant le pli fermé. Deux lacunes sont signalées.
+
+## Tour 08 · 1er décembre 2026
+
+La collecte du 30 novembre ajoute six unités et quatre vues à M07.
+
+- [M07 · Cherokee Phoenix, édition du 6 mars 1828](fonds/M07-cherokee-phoenix-1828-03-06/README.md). Quatre JPEG IIIF pleine définition du lot `batch_gua_cph_ver02` s’ajoutent au PDF du Tour 05. Deux lots de mêmes dimensions coexistent, la version la plus récente est déposée.
+- [D08 · Logia d'Oxyrhynque, P.Oxy. I 1](fonds/D08-logia-oxyrhynque/README.md). Édition DCLP en vigueur (TM 62838) et état historique du corpus. Le répertoire `DDB_EpiDoc_XML` du dépôt idp.data est réduit au seul `p.koeln` depuis la migration ; la suite des séries Oxyrhynque est une piste de première priorité.
+- [C10 · Première réunion d'ExComm, 16 octobre 1962](fonds/C10-excomm-16-10-1962/README.md). Division TEI complète FRUS d18 du volume XI, transcription des enregistrements du Bureau ovale, copie de lecture comprise.
+- [G05 · Nightingale, diagramme de 1859](fonds/G05-nightingale-1859/README.md). Reproduction NLM du second état imprimé. Le fac-similé intégral de l'édition de 1859 (Wellcome fecwftff) reste à réunir.
+- [H03 · RFC 1, Host Software](fonds/H03-rfc1/README.md). Fichier de référence de l'RFC Editor, 7 avril 1969.
+- [I02 · Vostok, 420 000 ans](fonds/I02-vostok/README.md). Deutérium, CO₂, méthane et notices NOAA, version Petit et al. 1999.
+- [F05 · Manuscrit de Voynich](fonds/F05-voynich/README.md). Les 213 vues IIIF pleine définition de la Beinecke, reliure comprise, 560 960 374 octets, et le manifeste IIIF.
+
+[Nomenclature et commits de collecte](Nomenclature-T08.md) · [Registre des quinze pistes](registre-tour-08.csv).
