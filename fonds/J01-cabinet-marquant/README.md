@@ -2,7 +2,7 @@
 
 Ce dossier rassemble les 12 pièces historiques décrites dans [LIRE-MOI.md](LIRE-MOI.md). Le relevé des provenances, attributions et droits figure dans [SOURCES.md](SOURCES.md). Ces deux notices ont été copiées depuis l’archive jointe; le présent README et [manifest.csv](manifest.csv) documentent leur conservation dans le dépôt.
 
-Les six images et les deux PDF les plus petits sont conservés sous leurs noms d’origine. Quatre PDF sont conservés en fragments binaires, selon la convention déjà utilisée dans `fonds/P22`. Les fragments ne sont pas des documents lisibles séparément; leur concaténation restitue les octets originaux.
+Les six images et les deux PDF les plus petits sont conservés sous leurs noms d’origine. Quatre PDF sont conservés en fragments binaires, selon la convention déjà utilisée dans `fonds/P22-herbier-darwin`. Les fragments ne sont pas des documents lisibles séparément; leur concaténation restitue les octets originaux.
 
 ## Réassemblage des PDF
 

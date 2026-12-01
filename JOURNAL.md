@@ -38,7 +38,7 @@ La notice `LIRE-MOI.md` et le fichier `SOURCES.md` sont conservés avec le lot. 
 
 Huit feuilles de Te Tiriti o Waitangi complètent le témoin A02. Le versement ajoute la carte d’Oztoticpac, le télégramme Secto 10009 sur Berlin et deux détails du *Stomachion*. Les fichiers de diffusion sont conservés avec leur provenance et leurs droits. Les deux grands JPEG de Te Tiriti sont répartis en fragments contrôlés à la reconstitution.
 
-Trois lexiques kusunda rejoignent le fonds de sauvetage numérique. Les listes PDF complètent la notice des huit vidéos de terrain et le repérage des deux jeux audio. [Relevé de provenance](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T03.md) · [Lexiques et empreintes](fonds/sauvetage-numerique-2026-11-30/03-kusunda/README-lexiques.md).
+Trois lexiques kusunda rejoignent le fonds de sauvetage numérique. Les listes PDF complètent la notice des huit vidéos de terrain et le repérage des deux jeux audio. [Relevé de provenance](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T03.md) · [Lexiques et empreintes](fonds/K02-lexiques-kusunda/README.md).
 
 ## Cartes, manuscrits et témoignages · 30 novembre 2026
 
@@ -64,17 +64,17 @@ Le contrôle du tableau de Nightingale confirme les 24 lignes du CSV G01. Les re
 
 ## Libertés, responsabilité et coopération internationale · 30 novembre 2026
 
-- [L01 · Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](fonds/textes-libertes-et-cooperation-2026-11-30/kant-principes-et-paix-1837.pdf). Fac-similé de l’exemplaire remis, 491 vues, conservé octet pour octet.
+- [L01 · Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](fonds/L01-kant-droit-et-paix/kant-principes-et-paix-1837.pdf). Fac-similé de l’exemplaire remis, 491 vues, conservé octet pour octet.
 
-- [L02 · Charte des Nations Unies et Statut de la Cour internationale de Justice](fonds/textes-libertes-et-cooperation-2026-11-30/charte-nations-unies.pdf). Copie certifiée conforme de 54 vues, identique au PDF remis et au fichier du dépositaire.
+- [L02 · Charte des Nations Unies et Statut de la Cour internationale de Justice](fonds/L02-charte-nations-unies/charte-nations-unies.pdf). Copie certifiée conforme de 54 vues, identique au PDF remis et au fichier du dépositaire.
 
-- [L03 · Déclaration universelle des droits de l’homme](fonds/textes-libertes-et-cooperation-2026-11-30/declaration-universelle-1948-fr.pdf). Exemplaire français remis, 8 pages, conservé octet pour octet.
+- [L03 · Déclaration universelle des droits de l’homme](fonds/L03-declaration-universelle/declaration-universelle-1948-fr.pdf). Exemplaire français remis, 8 pages, conservé octet pour octet.
 
-- [L04 · Principes de Nuremberg · rapport de la Commission du droit international](fonds/textes-libertes-et-cooperation-2026-11-30/rapport-a-1316-1950-principes-nuremberg-fr.pdf). Rapport officiel français complet, 30 vues, conservé tel que téléchargé.
+- [L04 · Principes de Nuremberg · rapport de la Commission du droit international](fonds/L04-principes-nuremberg/rapport-a-1316-1950-principes-nuremberg-fr.pdf). Rapport officiel français complet, 30 vues, conservé tel que téléchargé.
 
-- [L05 · Traité sur l’espace extra-atmosphérique](fonds/textes-libertes-et-cooperation-2026-11-30/traite-espace-1967-unts-610.pdf). Le fichier du Recueil en 64 vues, identique à l’exemplaire remis.
+- [L05 · Traité sur l’espace extra-atmosphérique](fonds/L05-traite-espace/traite-espace-1967-unts-610.pdf). Le fichier du Recueil en 64 vues, identique à l’exemplaire remis.
 
-- [L06 · Résolution 2625 (XXV) · relations amicales et coopération entre les États](fonds/textes-libertes-et-cooperation-2026-11-30/resolution-ag-2625-1970-records.pdf). Extrait anglais de quatre pages des Documents officiels, conservé octet pour octet.
+- [L06 · Résolution 2625 (XXV) · relations amicales et coopération entre les États](fonds/L06-relations-amicales/resolution-ag-2625-1970-records.pdf). Extrait anglais de quatre pages des Documents officiels, conservé octet pour octet.
 
 ## Herculanum et Tchernobyl · 30 novembre 2026
 
@@ -121,3 +121,17 @@ Dans les commits d’origine de quatre versements, C05 désigne la pièce aujour
 ## Classement par sujet · 1er décembre 2026
 
 Les [collections](catalogue/README.md) réunissent les notices par sujet. Les cotes identifient les pièces et les identifiants OBS relient chaque piste à ses observations dans le [registre commun](catalogue/observations.csv). Les documents de conservation gardent leurs références et leurs empreintes. [État des instruments avant reclassement](https://github.com/danielfebrero/bibliotheque-imperiale/tree/3cd43a536c6d12579939938fc150c15543918097)
+
+## Rangement des pièces et des pistes · 1er décembre 2026
+
+P22 porte le nom de l’herbier de Darwin. L01 à L06 ont chacun leur dossier dans [Droits, traités et sociétés](catalogue/collections/droits-traites-et-societes.md).
+
+Cinq cotes décrivent des copies déjà conservées au 30 novembre 2026. Leurs 30 fichiers de conservation gardent leurs SHA-256. Les vingt fiches de recherche rejoignent le [registre commun](catalogue/observations.csv) et sont accessibles [par sujet](catalogue/recherches/README.md).
+
+- [C11 · The Soviet “War Scare” · rapport sur Able Archer 83](fonds/C11-able-archer/README.md) · PDF officiel de 109 vues, caviardages conservés.
+- [D09 · Papyrus d’Herculanum PHerc. 172 · images de détection d’encre](fonds/D09-herculanum-pherc-172/README.md) · Deux rendus JPEG et 53 images de segments dans un ZIP conservé en six fragments.
+- [I03 · Continuous Plankton Recorder · trois jeux de données sur le plancton](fonds/I03-plancton-cpr/README.md) · Deux ZIP Darwin Core en fragments, le CSV d’abondance BCO-DMO v6 sous gzip et sa table de taxons.
+- [K02 · Trois lexiques kusunda du Népal](fonds/K02-lexiques-kusunda/README.md) · Trois PDF de 10, 10 et 21 pages conservés à l’octet près.
+- [M08 · Canada c. Fontaine · arrêt sur les dossiers des pensionnats](fonds/M08-arret-fontaine/README.md) · PDF bilingue publié par la Cour, 45 pages.
+
+[Arborescence antérieure](https://github.com/danielfebrero/bibliotheque-imperiale/tree/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds) · [Empreintes du versement](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/sauvetage-numerique-2026-11-30/SHA256SUMS)

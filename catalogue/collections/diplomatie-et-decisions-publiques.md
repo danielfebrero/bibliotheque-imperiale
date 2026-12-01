@@ -22,6 +22,7 @@
 | C08 | [Tchernobyl · le rapport d’urgence soviétique du 26 avril 1986](../../fonds/C08-tchernobyl-rapport-urgent-sovietique/README.md) | 26 avril 1986 | [Notice](https://nsarchive.gwu.edu/document/24642-document-4-srochnoe-donesenie-o-vzryve-v-verkhney-chasti-reaktornog) |
 | C09 | [Tchernobyl · l’allocution de Gorbatchev transmise aux Nations Unies](../../fonds/C09-tchernobyl-gorbatchev-onu/README.md) | 14 mai 1986 | [Notice](https://digitallibrary.un.org/record/117537) |
 | C10 | [Crise de Cuba · première réunion d'ExComm](../../fonds/C10-excomm-16-10-1962/README.md) | 16 octobre 1962 | [Notice](https://history.state.gov/historicaldocuments/frus1961-63v11/d18) |
+| C11 | [The Soviet “War Scare” · rapport sur Able Archer 83](../../fonds/C11-able-archer/README.md) | 15 février 1990 · déclassification partielle le 14 octobre 2015 | [Notice](https://www.archives.gov/files/declassification/iscap/pdf/2013-015-doc1.pdf) |
 
 <!-- catalogue:fin -->
 
@@ -49,3 +50,5 @@
 | Pertes supposées dans les premières heures | 2 mai · télégramme STATE 137633 | [C07 · note d’Abramowitz](../../fonds/C07-tchernobyl-estimation-inr/README.md). Les estimations traduisent l’incertitude des analystes à cette date. |
 | 9 mai · appel de Hans Blix à son retour de mission | 10 mai · Washington, 00 h 09 UTC | [C06 · compte rendu de Richard Kennedy](../../fonds/C06-tchernobyl-retour-blix/README.md). Le rédacteur rapporte les déclarations de Blix et de Rosen. |
 | 14 mai · allocution télévisée en URSS | 14 mai · lettre soviétique à l’ONU | [C09 · A/41/339, version française](../../fonds/C09-tchernobyl-gorbatchev-onu/A-41-339-FR.pdf). La lettre précède le discours en annexe. |
+
+[Fiches de recherche · Diplomatie et décisions publiques](../recherches/README.md#diplomatie-et-décisions-publiques)

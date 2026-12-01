@@ -27,3 +27,5 @@ La cote G06 de la branche complémentaire désigne le rapport sanitaire de 1858,
 ## Collation des sources
 
 Le tableau de Nightingale a été collationné sur les 24 mois du CSV G01. Les deux états EpiDoc de la lettre d’Hilarion documentent l’évolution du corpus et préservent les mêmes lectures du papyrus.
+
+[Fiches de recherche · Médecine et santé](../recherches/README.md#médecine-et-santé)

@@ -1,3 +1,0 @@
-# Diapositives de Segregation Story, Gordon Parks
-
-La fondation documente la découverte de plus de 200 diapositives couleur. Les légendes montrent comment les scènes domestiques des Thornton et les signes de ségrégation coexistent dans une même série. L’édition augmentée de 2022 réunit des vues supplémentaires. [Exposition](https://www.gordonparksfoundation.org/exhibitions/gordon-parks-foundation-gallery/gordon-parks-the-restraints-open-and-hidden) · [Édition augmentée](https://www.gordonparksfoundation.org/publications/gordon-parks/segregation-story-expanded-edition) · [Demandes de reproduction](https://www.gordonparksfoundation.org/about-the-foundation/contact)

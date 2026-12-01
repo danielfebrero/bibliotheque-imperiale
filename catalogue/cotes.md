@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 63 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 68 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -38,6 +38,7 @@ Les 63 unités de l’inventaire principal sont classées par cote. Le titre mè
 | C08 | [Tchernobyl · le rapport d’urgence soviétique du 26 avril 1986](../fonds/C08-tchernobyl-rapport-urgent-sovietique/README.md) | 26 avril 1986 | [Notice](https://nsarchive.gwu.edu/document/24642-document-4-srochnoe-donesenie-o-vzryve-v-verkhney-chasti-reaktornog) |
 | C09 | [Tchernobyl · l’allocution de Gorbatchev transmise aux Nations Unies](../fonds/C09-tchernobyl-gorbatchev-onu/README.md) | 14 mai 1986 | [Notice](https://digitallibrary.un.org/record/117537) |
 | C10 | [Crise de Cuba · première réunion d'ExComm](../fonds/C10-excomm-16-10-1962/README.md) | 16 octobre 1962 | [Notice](https://history.state.gov/historicaldocuments/frus1961-63v11/d18) |
+| C11 | [The Soviet “War Scare” · rapport sur Able Archer 83](../fonds/C11-able-archer/README.md) | 15 février 1990 · déclassification partielle le 14 octobre 2015 | [Notice](https://www.archives.gov/files/declassification/iscap/pdf/2013-015-doc1.pdf) |
 
 ## D
 
@@ -51,6 +52,7 @@ Les 63 unités de l’inventaire principal sont classées par cote. Le titre mè
 | D06 | [Herculanum · le texte conservé du papyrus PHerc. 1667](../fonds/D06-herculanum-pherc-1667/README.md) | Papyrus antique, carbonisé en 79 apr. J.-C. · publication numérique le 25 juin 2026 | [Notice](https://scrollprize.org/firstscroll) |
 | D07 | [Jacques Sennacques à Pierre Le Pers · la lettre restée fermée](../fonds/D07-sennacques-1697/README.md) | 31 juillet 1697 | [Notice](https://letterlocking.org/uh0217) |
 | D08 | [Logia d'Oxyrhynque · P.Oxy. I 1](../fonds/D08-logia-oxyrhynque/README.md) | vers 200 de notre ère | [Notice](https://papyri.info/current/62838) |
+| D09 | [Papyrus d’Herculanum PHerc. 172 · images de détection d’encre](../fonds/D09-herculanum-pherc-172/README.md) | Antiquité · rendus répertoriés le 30 novembre 2026 | [Notice](https://scrollprize.org/data_browser/PHerc0172) |
 
 ## E
 
@@ -94,6 +96,7 @@ Les 63 unités de l’inventaire principal sont classées par cote. Le titre mè
 | --- | --- | --- | --- |
 | I01 | [CO₂ atmosphérique · moyennes mensuelles du Mauna Loa](../fonds/I01-mauna-loa/README.md) | mars 1958 à octobre 2026, fichier du 19 novembre 2026 | [Notice](https://gml.noaa.gov/ccgg/trends/data.html) |
 | I02 | [Carotte de glace de Vostok · 420 000 ans de climat](../fonds/I02-vostok/README.md) | forage 1990–1998 · enregistrement 420 000 ans | [Notice](https://www.ncei.noaa.gov/pub/data/paleo/icecore/antarctica/vostok/) |
+| I03 | [Continuous Plankton Recorder · trois jeux de données sur le plancton](../fonds/I03-plancton-cpr/README.md) | 1946–2022, selon la série | [Notice](https://www.cprsurvey.org/data/data-policy/) |
 
 ## J
 
@@ -107,17 +110,18 @@ Les 63 unités de l’inventaire principal sont classées par cote. Le titre mè
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
 | K01 | [Au clair de la lune, phonautogramme du 9 avril 1860](../fonds/K01-scott-martinville/README.md) | 9 avril 1860 · restitutions de 2008 et 2009 | [Notice](https://www.firstsounds.org/sounds/scott.php#36) |
+| K02 | [Trois lexiques kusunda du Népal](../fonds/K02-lexiques-kusunda/README.md) | 26 août 2019 · version 1.1 | [Notice](https://zenodo.org/records/3377537) |
 
 ## L
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| L01 | [Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](../fonds/textes-libertes-et-cooperation-2026-11-30/L01.md) | 1837 · Projet de paix perpétuelle paru en 1795 | [Notice](https://play.google.com/store/books/details?id=GkVfAAAAcAAJ) |
-| L02 | [Charte des Nations Unies et Statut de la Cour internationale de Justice](../fonds/textes-libertes-et-cooperation-2026-11-30/L02.md) | 26 juin 1945 | [Notice](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
-| L03 | [Déclaration universelle des droits de l’homme](../fonds/textes-libertes-et-cooperation-2026-11-30/L03.md) | 10 décembre 1948 | [Notice](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
-| L04 | [Principes de Nuremberg · rapport de la Commission du droit international](../fonds/textes-libertes-et-cooperation-2026-11-30/L04.md) | 1950 · deuxième session de la Commission | [Notice](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
-| L05 | [Traité sur l’espace extra-atmosphérique](../fonds/textes-libertes-et-cooperation-2026-11-30/L05.md) | 27 janvier 1967 · entrée en vigueur le 10 octobre 1967 | [Notice](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
-| L06 | [Résolution 2625 (XXV) · relations amicales et coopération entre les États](../fonds/textes-libertes-et-cooperation-2026-11-30/L06.md) | 24 octobre 1970 | [Notice](https://digitallibrary.un.org/record/202170?ln=fr) |
+| L01 | [Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](../fonds/L01-kant-droit-et-paix/README.md) | 1837 · Projet de paix perpétuelle paru en 1795 | [Notice](https://play.google.com/store/books/details?id=GkVfAAAAcAAJ) |
+| L02 | [Charte des Nations Unies et Statut de la Cour internationale de Justice](../fonds/L02-charte-nations-unies/README.md) | 26 juin 1945 | [Notice](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
+| L03 | [Déclaration universelle des droits de l’homme](../fonds/L03-declaration-universelle/README.md) | 10 décembre 1948 | [Notice](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
+| L04 | [Principes de Nuremberg · rapport de la Commission du droit international](../fonds/L04-principes-nuremberg/README.md) | 1950 · deuxième session de la Commission | [Notice](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
+| L05 | [Traité sur l’espace extra-atmosphérique](../fonds/L05-traite-espace/README.md) | 27 janvier 1967 · entrée en vigueur le 10 octobre 1967 | [Notice](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
+| L06 | [Résolution 2625 (XXV) · relations amicales et coopération entre les États](../fonds/L06-relations-amicales/README.md) | 24 octobre 1970 | [Notice](https://digitallibrary.un.org/record/202170?ln=fr) |
 
 ## M
 
@@ -130,9 +134,10 @@ Les 63 unités de l’inventaire principal sont classées par cote. Le titre mè
 | M05 | [Entretien de Fountain Hughes, 11 juin 1949](../fonds/M05-fountain-hughes/README.md) | 11 juin 1949 | [Notice](https://www.loc.gov/item/afc1950037_afs09990a/?embed=resources) |
 | M06 | [Cherokee Phoenix · deuxième numéro](../fonds/M06-cherokee-phoenix-1828-02-28/README.md) | 28 février 1828 | [Notice](https://gahistoricnewspapers.galileo.usg.edu/lccn/sn83020866/1828-02-28/ed-1/) |
 | M07 | [Cherokee Phoenix · troisième numéro](../fonds/M07-cherokee-phoenix-1828-03-06/README.md) | 6 mars 1828 | [Notice](https://digitalcollections.library.gsu.edu/digital/collection/printed/id/4189) |
+| M08 | [Canada c. Fontaine · arrêt sur les dossiers des pensionnats](../fonds/M08-arret-fontaine/README.md) | 6 octobre 2017 | [Notice](https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/16797/1/document.do) |
 
 ## P
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| P22 | [Une planche de Darwin au Chili, Azara lanceolata](../fonds/P22/README.md) | 1834 | [Notice](https://www.gbif.org/occurrence/912393571) |
+| P22 | [Une planche de Darwin au Chili, Azara lanceolata](../fonds/P22-herbier-darwin/README.md) | 1834 | [Notice](https://www.gbif.org/occurrence/912393571) |

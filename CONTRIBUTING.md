@@ -8,8 +8,9 @@ Chercher le titre, le dépositaire et sa référence dans les [collections par s
 
 | Situation | Où écrire |
 | --- | --- |
-| Pièce localisée et versée | Créer ou enrichir sa notice dans `fonds/`. Indiquer la cote, le dépositaire, les pages effectivement lues, la version copiée, les lacunes et les droits. Dans l’[inventaire](inventaire-documents.csv), inscrire une ligne par cote et renseigner le champ `domaine` avec le sujet de la collection. |
-| Plusieurs pièces dans un même dossier | Donner à chaque pièce sa notice `COTE.md` et relier les notices depuis le README du dossier. |
+| Pièce localisée et versée | Ranger la pièce dans `fonds/COTE-sujet/` et décrire la copie dans le `README.md` de ce dossier. Indiquer la cote, le dépositaire, les pages effectivement lues, la version copiée, les lacunes et les droits. Dans l’[inventaire](inventaire-documents.csv), inscrire une ligne par cote et renseigner le champ `domaine` avec le sujet de la collection. |
+| Ensemble conservé sous une seule cote | Décrire ses composantes, leurs fichiers et leur ordre dans la notice de la cote. |
+| Piste sans copie de la pièce | Inscrire l’observation au registre commun. Une [fiche de recherche](catalogue/recherches/README.md) peut réunir les sources et renvoyer à une pièce apparentée déjà versée. |
 | Fichier conservé | Ajouter au [manifeste](manifest-fichiers.csv) son chemin, sa provenance, son rôle, sa taille et son SHA-256. Pour des fragments, documenter l’ordre et l’empreinte du fichier réassemblé. |
 | Provenance ou découverte nouvelle | Compléter la notice thématique et le [journal daté](JOURNAL.md). Mettre en concordance l’[atlas](ATLAS.md) et la Page du laboratoire lorsque le statut ou la conservation d’une pièce de l’atlas change. |
 

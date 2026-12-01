@@ -14,6 +14,7 @@
 | D06 | [Herculanum · le texte conservé du papyrus PHerc. 1667](../../fonds/D06-herculanum-pherc-1667/README.md) | Papyrus antique, carbonisé en 79 apr. J.-C. · publication numérique le 25 juin 2026 | [Notice](https://scrollprize.org/firstscroll) |
 | D07 | [Jacques Sennacques à Pierre Le Pers · la lettre restée fermée](../../fonds/D07-sennacques-1697/README.md) | 31 juillet 1697 | [Notice](https://letterlocking.org/uh0217) |
 | D08 | [Logia d'Oxyrhynque · P.Oxy. I 1](../../fonds/D08-logia-oxyrhynque/README.md) | vers 200 de notre ère | [Notice](https://papyri.info/current/62838) |
+| D09 | [Papyrus d’Herculanum PHerc. 172 · images de détection d’encre](../../fonds/D09-herculanum-pherc-172/README.md) | Antiquité · rendus répertoriés le 30 novembre 2026 | [Notice](https://scrollprize.org/data_browser/PHerc0172) |
 | E01 | [Plaque de cuivre de Laguna](../../fonds/E01-laguna/README.md) | vers 900 · datation à collationner | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKLaguna.xml) |
 | E02 | [Stèle de Canggal ou Gunung Wukir](../../fonds/E02-canggal/README.md) | 654 Śaka · 732 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKCanggal.xml) |
 | E03 | [Inscription de Kalasan](../../fonds/E03-kalasan/README.md) | 700 Śaka · 778 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKKalasan.xml) |
@@ -44,3 +45,5 @@ Les copies de Tombouctou portent les cotes F05 (WDL 466, une vue) et F06 (WDL 46
 ## Cotes partagées entre branches
 
 Sur `main`, F05 désigne le manuscrit de Voynich (**Beinecke MS 408**). Sur la branche `versements-complementaires-2026-11-30`, [F05 désigne la vue de Tombouctou, WDL 466](https://github.com/danielfebrero/bibliotheque-imperiale/blob/5957e251f453ae5dbeed16707890f788f473fc18/fonds/F05-tombouctou-calcul-astronomique/README.md). H03 présente la même ambiguïté. Sur `main`, elle identifie [Host Software, RFC Editor, RFC 1](../../fonds/H03-rfc1/README.md). Sur la branche complémentaire, elle identifie le [carnet Delilah, King’s College, Cambridge, AMT/H/1/1](https://github.com/danielfebrero/bibliotheque-imperiale/blob/5957e251f453ae5dbeed16707890f788f473fc18/fonds/H03-turing-delilah/README.md). Citer la branche et l’identifiant du dépositaire pour chacune de ces pièces.
+
+[Fiches de recherche · Manuscrits et inscriptions](../recherches/README.md#manuscrits-et-inscriptions)

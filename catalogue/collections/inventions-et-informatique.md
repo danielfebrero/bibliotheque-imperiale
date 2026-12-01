@@ -23,3 +23,5 @@ Le carnet Delilah de Turing et Bayley (King’s College, AMT/H/1/1) est conserv�
 ## Les deux H03
 
 Sur `main`, H03 désigne la RFC 1. La branche complémentaire conserve le carnet Delilah de King’s College, Cambridge, sous la même cote. [Provenance des deux témoins](../../README.md#versements-complémentaires)
+
+[Fiches de recherche · Inventions et informatique](../recherches/README.md#inventions-et-informatique)

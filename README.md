@@ -11,13 +11,13 @@ Le fonds documentaire de Dani rassemble des manuscrits, des imprimés, des archi
 | Vérifier la provenance et l’intégrité d’un fichier | [Manifeste des fichiers rattachés aux cotes](manifest-fichiers.csv) · [Empreintes du dépôt](SHA256SUMS) |
 | Ajouter un versement ou corriger une notice | [Guide de versement](CONTRIBUTING.md) · [Journal chronologique](JOURNAL.md) |
 
-Le rapport Apollo-Soyouz est disponible en [PDF de lecture de 140 pages](fonds/G02-apollo-soyouz/NASA-SP-411-lecture.pdf) et sous sa [forme originale distribuée par la NASA](fonds/G02-apollo-soyouz/NASA-SP-411-original.zip). La [notice de la planche d’herbier de Darwin](fonds/P22/README.md) relie la cote historique P22 au spécimen de Kew.
+Le rapport Apollo-Soyouz est disponible en [PDF de lecture de 140 pages](fonds/G02-apollo-soyouz/NASA-SP-411-lecture.pdf) et sous sa [forme originale distribuée par la NASA](fonds/G02-apollo-soyouz/NASA-SP-411-original.zip). La [notice de la planche d’herbier de Darwin](fonds/P22-herbier-darwin/README.md) relie la cote historique P22 au spécimen de Kew.
 
-## Ensembles conservés en lots
+## Repères dans le fonds
 
-- **Sauvetage numérique du 30 novembre 2026.** Les vingt fiches distinguent le document recherché, les copies versées et les conditions d’accès. Ce lot a son propre registre, en dehors du décompte des cotes de l’inventaire principal. [Notices du lot](fonds/sauvetage-numerique-2026-11-30/README.md) · [Registre des vingt références](fonds/sauvetage-numerique-2026-11-30/registre.csv)
-- **Cabinet marquant, J01.** Une seule cote réunit douze pièces. La notice identifie les quatre PDF conservés en fragments et donne leurs empreintes après réassemblage. [Guide du cabinet](fonds/J01-cabinet-marquant/README.md) · [Notices d’origine](fonds/J01-cabinet-marquant/LIRE-MOI.md) · [Provenances](fonds/J01-cabinet-marquant/SOURCES.md)
-- **Libertés et coopération, L01 à L06.** Les six textes ont chacun une cote dans l’inventaire et partagent un dossier de consultation. [Textes, sources et PDF](fonds/textes-libertes-et-cooperation-2026-11-30/README.md)
+Les [dossiers de recherche](catalogue/recherches/README.md) indiquent quels témoins ont une copie dans le fonds. Les sources et les vérifications figurent dans le [registre commun](catalogue/observations.csv).
+
+Le [cabinet J01](fonds/J01-cabinet-marquant/README.md) réunit douze pièces sous une même cote. Son [inventaire d’origine](fonds/J01-cabinet-marquant/LIRE-MOI.md) et ses [provenances](fonds/J01-cabinet-marquant/SOURCES.md) accompagnent les fichiers. Les six textes sur les libertés et la coopération ont chacun leur dossier, de [L01 · Kant](fonds/L01-kant-droit-et-paix/README.md) à [L06 · Relations amicales](fonds/L06-relations-amicales/README.md).
 
 ## Versements complémentaires
 

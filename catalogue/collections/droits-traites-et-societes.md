@@ -10,12 +10,12 @@
 | A02 | [Te Tiriti o Waitangi · feuille de Waitangi](../../fonds/A02-waitangi/README.md) | 1840 | [Notice](https://www.archives.govt.nz/discover-our-stories/the-treaty-of-waitangi/the-sheets-and-signatures-of-te-tiriti-o-waitangi) |
 | A03 | [Te Tiriti o Waitangi · huit feuilles complémentaires](../../fonds/A03-waitangi/README.md) | 1840 | [Notice](https://nzhistory.govt.nz/politics/treaty/making-the-treaty/treaty-of-waitangi-signing-locations) |
 | A04 | [Affiche de la déclaration d’indépendance d’Haïti](../../fonds/A04-haiti-affiche/README.md) | 1er janvier 1804 (texte) | [Notice](https://haitidoi.com/2015/12/08/dessalines-reader-1-january-1804-4/) |
-| L01 | [Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](../../fonds/textes-libertes-et-cooperation-2026-11-30/L01.md) | 1837 · Projet de paix perpétuelle paru en 1795 | [Notice](https://play.google.com/store/books/details?id=GkVfAAAAcAAJ) |
-| L02 | [Charte des Nations Unies et Statut de la Cour internationale de Justice](../../fonds/textes-libertes-et-cooperation-2026-11-30/L02.md) | 26 juin 1945 | [Notice](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
-| L03 | [Déclaration universelle des droits de l’homme](../../fonds/textes-libertes-et-cooperation-2026-11-30/L03.md) | 10 décembre 1948 | [Notice](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
-| L04 | [Principes de Nuremberg · rapport de la Commission du droit international](../../fonds/textes-libertes-et-cooperation-2026-11-30/L04.md) | 1950 · deuxième session de la Commission | [Notice](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
-| L05 | [Traité sur l’espace extra-atmosphérique](../../fonds/textes-libertes-et-cooperation-2026-11-30/L05.md) | 27 janvier 1967 · entrée en vigueur le 10 octobre 1967 | [Notice](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
-| L06 | [Résolution 2625 (XXV) · relations amicales et coopération entre les États](../../fonds/textes-libertes-et-cooperation-2026-11-30/L06.md) | 24 octobre 1970 | [Notice](https://digitallibrary.un.org/record/202170?ln=fr) |
+| L01 | [Kant · Principes métaphysiques du droit et Projet de paix perpétuelle](../../fonds/L01-kant-droit-et-paix/README.md) | 1837 · Projet de paix perpétuelle paru en 1795 | [Notice](https://play.google.com/store/books/details?id=GkVfAAAAcAAJ) |
+| L02 | [Charte des Nations Unies et Statut de la Cour internationale de Justice](../../fonds/L02-charte-nations-unies/README.md) | 26 juin 1945 | [Notice](https://treaties.un.org/doc/Publication/CTC/uncharter.pdf) |
+| L03 | [Déclaration universelle des droits de l’homme](../../fonds/L03-declaration-universelle/README.md) | 10 décembre 1948 | [Notice](https://www.ohchr.org/sites/default/files/UDHR/Documents/UDHR_Translations/frn.pdf) |
+| L04 | [Principes de Nuremberg · rapport de la Commission du droit international](../../fonds/L04-principes-nuremberg/README.md) | 1950 · deuxième session de la Commission | [Notice](https://digitallibrary.un.org/record/704679/files/A_1316-FR.pdf) |
+| L05 | [Traité sur l’espace extra-atmosphérique](../../fonds/L05-traite-espace/README.md) | 27 janvier 1967 · entrée en vigueur le 10 octobre 1967 | [Notice](https://treaties.un.org/doc/Publication/UNTS/Volume%20610/volume-610-I-8843-English.pdf) |
+| L06 | [Résolution 2625 (XXV) · relations amicales et coopération entre les États](../../fonds/L06-relations-amicales/README.md) | 24 octobre 1970 | [Notice](https://digitallibrary.un.org/record/202170?ln=fr) |
 | M01 | [Codex de Huexotzinco, huit planches de 1531](../../fonds/M01-huexotzinco/README.md) | 1531 | [Notice](https://www.loc.gov/item/mss47662-2657/) |
 | M02 | [To Secure These Rights, rapport fédéral sur les droits civiques](../../fonds/M02-civil-rights-1947/README.md) | octobre 1947 · rendu public le 29 octobre | [Notice](https://archive.org/details/tosecuretheserig00unit_0) |
 | M03 | [Carte des terres d’Oztoticpac](../../fonds/M03-oztoticpac/README.md) | vers 1540 | [Notice](https://www.loc.gov/item/88690436/) |
@@ -23,6 +23,7 @@
 | M05 | [Entretien de Fountain Hughes, 11 juin 1949](../../fonds/M05-fountain-hughes/README.md) | 11 juin 1949 | [Notice](https://www.loc.gov/item/afc1950037_afs09990a/?embed=resources) |
 | M06 | [Cherokee Phoenix · deuxième numéro](../../fonds/M06-cherokee-phoenix-1828-02-28/README.md) | 28 février 1828 | [Notice](https://gahistoricnewspapers.galileo.usg.edu/lccn/sn83020866/1828-02-28/ed-1/) |
 | M07 | [Cherokee Phoenix · troisième numéro](../../fonds/M07-cherokee-phoenix-1828-03-06/README.md) | 6 mars 1828 | [Notice](https://digitalcollections.library.gsu.edu/digital/collection/printed/id/4189) |
+| M08 | [Canada c. Fontaine · arrêt sur les dossiers des pensionnats](../../fonds/M08-arret-fontaine/README.md) | 6 octobre 2017 | [Notice](https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/16797/1/document.do) |
 
 <!-- catalogue:fin -->
 
@@ -53,3 +54,9 @@
 | 7 | [Te Manuao Herara (Bunbury)](../../fonds/A03-waitangi/feuille-07/README.md) | [3b82d48](https://github.com/danielfebrero/bibliotheque-imperiale/commit/3b82d48a6a1f7d39cac698e309413dbf4bb22516) |
 | 8 | [Te Raukawa Moana (Henry Williams)](../../fonds/A03-waitangi/feuille-08/README.md) | [b75fdf4](https://github.com/danielfebrero/bibliotheque-imperiale/commit/b75fdf43e13c08b5b045e931a7ee8a5a35b93fc0) |
 | 9 | [Te Tairāwhiti (Turanga)](../../fonds/A03-waitangi/feuille-09/README.md) | [6edb4de](https://github.com/danielfebrero/bibliotheque-imperiale/commit/6edb4dee355c508a418ee37e7c27621085b0e41a) |
+
+## Libertés et coopération internationale
+
+Les six textes L01 à L06 ont été versés le 30 novembre 2026. La notice de chaque cote donne accès à son PDF, à sa source et à son empreinte. [Bordereau du versement d’origine](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/textes-libertes-et-cooperation-2026-11-30/README.md) · [Six empreintes d’origine](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/textes-libertes-et-cooperation-2026-11-30/SHA256SUMS)
+
+[Fiches de recherche · Droits, traités et sociétés](../recherches/README.md#droits-traités-et-sociétés)
