@@ -1,0 +1,39 @@
+{
+  "institution": "Fondation Le Corbusier",
+  "ouvrage": "Unité d’habitation de Marseille",
+  "identifiant_merimee": "PA00081373",
+  "adresse": "280 boulevard Michelet, Marseille",
+  "reperes_graphiques": [
+    {
+      "cote": "FLC 25367",
+      "sujet": "Coupe des duplex traversants emboîtés de part et d’autre d’une rue intérieure.",
+      "page_pdf": 147,
+      "page_imprimee": 145
+    },
+    {
+      "cote": "FLC 26294",
+      "sujet": "Combinaisons des cellules types pour composer des logements de plusieurs tailles.",
+      "page_pdf": 147,
+      "page_imprimee": 145
+    }
+  ],
+  "classements": [
+    {
+      "date": "1986-06-20",
+      "portee": "Façades, terrasse et aménagements, portique, hall, circulations visées par l’arrêté et appartement de visite 643."
+    },
+    {
+      "date": "1995-10-12",
+      "portee": "Appartement 50, avec les éléments de sa cuisine."
+    },
+    {
+      "date": "2023-12-19",
+      "portee": "Parc et, dans son périmètre, poste de collecte des ordures et maison près de l’entrée ouest."
+    }
+  ],
+  "sources": [
+    "https://lecorbusier-worldheritage.org/wp-content/uploads/2019/08/dossier-de-candidature-en.pdf#page=147",
+    "https://pop.culture.gouv.fr/notice/merimee/PA00081373"
+  ],
+  "nature": "Relevé de cotes et d’informations patrimoniales établi d’après les deux publications."
+}

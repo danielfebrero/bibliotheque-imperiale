@@ -1,0 +1,39 @@
+{
+  "lieu": "Hiroshima, Japon",
+  "pieces": [
+    {
+      "type": "dessin de témoin",
+      "auteur": "Hajime Tasaka",
+      "depositaire": "Hiroshima Peace Memorial Museum",
+      "cote": "GE02-14",
+      "date_scene": "1945-08-06",
+      "heure_scene_locale": "14:00",
+      "age_du_temoin_ans": 15,
+      "lieu_scene": "Devant l’hôpital de la Croix-Rouge de Hiroshima",
+      "dimensions_cm": {
+        "hauteur": 38,
+        "largeur": 27.1
+      },
+      "description": "Tasaka décrit une mère qui demande de l’eau pour elle et son enfant.",
+      "url": "https://hpmm-db.jp/list/detail/?cate=picture_en&data_id=49870&search_type=detail"
+    },
+    {
+      "type": "télégramme humanitaire",
+      "auteur": "Fritz Bilfinger",
+      "date": "1945-08-30",
+      "depositaire": "Archives audiovisuelles du Comité international de la Croix-Rouge",
+      "cote": "ACICR B G 008/76-079, délégation de Tokyo",
+      "description": "Le délégué rend compte de la situation sanitaire après son passage dans la ville et demande l’organisation rapide de secours.",
+      "url": "https://avarchives.icrc.org/Film/31649"
+    },
+    {
+      "type": "photographie du même hôpital",
+      "auteur": "Shunkichi Kikuchi",
+      "date": "1945-10-06",
+      "source_signalee": "Hiroshima Peace Media Center",
+      "url": "https://commons.wikimedia.org/wiki/File:Hiroshima_red_cross_hospital_october_1945.jpg",
+      "fichier_public": "https://upload.wikimedia.org/wikipedia/commons/1/11/Hiroshima_red_cross_hospital_october_1945.jpg"
+    }
+  ],
+  "nature": "Catalogue de rapprochement à partir des notices publiques. Les trois dates correspondent à trois documents distincts."
+}

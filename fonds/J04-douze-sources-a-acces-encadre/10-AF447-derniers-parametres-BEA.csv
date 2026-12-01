@@ -1,0 +1,6 @@
+date_utc,heure_fin_enregistrement_utc,parametre,valeur,unite,convention
+2009-06-01,02:14:28,vitesse_verticale,-10912,ft/min,verticale ascendante positive
+2009-06-01,02:14:28,vitesse_sol,107,kt,
+2009-06-01,02:14:28,assiette,16.2,degres,cabree
+2009-06-01,02:14:28,inclinaison,5.3,degres,gauche
+2009-06-01,02:14:28,cap_magnetique,270,degres,depuis le nord magnetique

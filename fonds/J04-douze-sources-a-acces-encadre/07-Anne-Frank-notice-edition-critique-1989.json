@@ -1,0 +1,33 @@
+{
+  "source_edition": "Bibliothèque nationale de France, Catalogue général",
+  "notice": "FRBNF35032224",
+  "ark": "ark:/12148/cb35032224q",
+  "isbn_10": "2-7021-1768-6",
+  "titre": "Les Journaux d’Anne Frank",
+  "titre_neerlandais": "De Dagboeken van Anne Frank",
+  "autrice": "Anne Frank (1929-1945)",
+  "producteur_scientifique": "Institut national néerlandais pour la documentation de guerre",
+  "etablissement_du_texte": [
+    "David Barnouw",
+    "Gerrold van der Stroom"
+  ],
+  "traduction_du_neerlandais": [
+    "Philippe Noble",
+    "Isabelle Rosselin-Bobulesco"
+  ],
+  "editeur": "Calmann-Lévy",
+  "lieu": "Paris",
+  "annee": 1989,
+  "pages": 760,
+  "contenu": "Édition française réunissant les trois versions du journal.",
+  "source": "https://catalogue.bnf.fr/ark:/12148/cb35032224q",
+  "droits_des_metadonnees": "BnF, Licence Ouverte. Sélection et mise en forme des données bibliographiques.",
+  "contexte_juridique": {
+    "juridiction": "Cour de justice de l’Union européenne",
+    "affaire": "C-788/24",
+    "date": "2026-07-09",
+    "edition_concernee": "Édition scientifique en ligne des manuscrits en néerlandais",
+    "reference": "CELEX:62024CJ0788",
+    "texte": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:62024CJ0788"
+  }
+}
