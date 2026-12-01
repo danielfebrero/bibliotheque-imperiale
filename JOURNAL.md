@@ -173,3 +173,7 @@ Le [versement complémentaire](https://github.com/danielfebrero/bibliotheque-imp
 Le [lot J04](fonds/J04-douze-sources-a-acces-encadre/README.md) rejoint le fonds principal. Le SHA-256 du fac-similé WDL 9672 a été vérifié sur deux exemplaires. Douze documents complètent les pièces et relevés de la première collecte, dont le fac-similé officiel de 712 pages du Sénat des États-Unis et l’arrêté de classement du parc de la Cité radieuse. Les deux dessins FLC 25367 et FLC 26294 sont documentés et conservés dans l’exemplaire personnel chiffré. Trois PDF sont reconstituables dans leur état d’origine à partir des fragments et des [empreintes de contrôle](catalogue/reassemblages.csv).
 
 La [sauvegarde chiffrée J04](collection-personnelle-chiffree/J04/) comprend dix fragments. Le [manifeste](collection-personnelle-chiffree/manifeste.csv) donne leurs empreintes et le SHA-256 du ZIP privé de 104 501 624 octets. Les 39 fichiers du bordereau public J04, dont le jugement réemployé en M08, et les trois PDF réassemblés concordent avec les empreintes du versement.
+
+## Béliers hydrauliques · 1er décembre 2026
+
+[H04 · Béliers hydrauliques, de Montgolfier aux Ayères de Passy](fonds/H04-beliers-hydrauliques/README.md) conserve la planche II de Montgolfier, son mémoire de 1803, trois essais publiés en 1805 et le catalogue d’Ernest Bollée fils. Les sources locales documentent les installations de Passy et de Reignier-Ésery. P50 suit le plan et les mesures de Passy. P51 suit le catalogue Deloule signalé par la librairie Alain Brieux.

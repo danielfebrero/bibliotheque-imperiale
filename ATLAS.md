@@ -42,6 +42,12 @@ Dani a remis les sept fichiers de cette [collection](catalogue/collections/contr
 
 Les pistes [P48 et P49](catalogue/pistes.csv) concernent six fichiers cités dans les contributions. P48 recherche `plaque.txt`, `dessin.svg`, `planche.png` et `planter.py`, mentionnés à la page 4 du fascicule Globe Tree. P49 recherche `modele.py` et `modele.json`, mentionnés à la page 4 de *Quatre faces, ou rien*. Leur conservation comme fichiers autonomes reste à établir.
 
+## Béliers hydrauliques en Haute-Savoie
+
+Le bélier Deloule des Ayères d’en Bas, à Passy, remontait l’eau sur environ 80 m selon le témoignage publié par Culture, Histoire et Patrimoine de Passy. L’achat vers 1912 est rapporté à travers une correspondance de 1955. Le plan coté et les mesures de débit de cette installation restent à retrouver sous P50. Le catalogue Deloule d’environ 1900–1910 est localisé par sa notice sous P51. [Témoignage de Passy](https://www.histoire-passy-montblanc.fr/nos-publications/notre-revue-vatusium-10-a-13/vatusium-n%C2%B0-14/leau-en-ahier-den-bas-et-le-belier/) · [Pistes P50 et P51](catalogue/pistes.csv)
+
+[H04](fonds/H04-beliers-hydrauliques/README.md) conserve quatre PDF historiques de comparaison, dont la planche II de Montgolfier, un compte rendu de trois essais et le catalogue d’Ernest Bollée fils. La notice recalcule les rapports des essais publiés en 1805 et donne des ordres de grandeur pour Globe Tree.
+
 ## Périmètre et priorités de recherche
 
 Le premier périmètre couvre les témoins grecs, latins et arabes transmis par des manuscrits, des reliures ou des inventaires, en Méditerranée, en Europe et au Sahel. Le deuxième suit les imprimés et les pièces de procédure des XVIᵉ–XIXᵉ siècles, du Mexique et d’Haïti jusqu’aux dépôts qui les conservent. Le troisième couvre les observations et les enregistrements dont la valeur scientifique dépend aussi du protocole, des dates et du vocabulaire associé. Le registre secondaire ouvre ce périmètre à la Nouvelle-Zélande et au Népal.

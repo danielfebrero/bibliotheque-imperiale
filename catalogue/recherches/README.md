@@ -45,6 +45,8 @@ Ces fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre les f
 | Piste | Document | Lecture et conservation |
 | --- | --- | --- |
 | P29 | [Carnet Delilah de Turing et Bayley](turing-bayley.md) | Carnet localisé. La branche complémentaire conserve le PDF de 47 pages de King’s College, AMT/H/1/1. [H03 sur la branche complémentaire](https://github.com/danielfebrero/bibliotheque-imperiale/blob/5957e251f453ae5dbeed16707890f788f473fc18/fonds/H03-turing-delilah/README.md) |
+| P50 | [Plan et mesures du bélier des Ayères d’en Bas, Passy](../../fonds/H04-beliers-hydrauliques/README.md#recherche-du-plan-de-passy) | Installation attestée par un témoignage publié. Plan coté et débits recherchés. Quatre sources historiques de comparaison conservées en H04. |
+| P51 | [Tarif n° 8 de Deloule Frères, vers 1900–1910](../../fonds/H04-beliers-hydrauliques/README.md#recherche-du-plan-de-passy) | Exemplaire de 123 p. signalé par la librairie Alain Brieux, réf. 100298. Présence d’un bélier au catalogue à vérifier sur l’imprimé. |
 
 ## Manuscrits et inscriptions
 

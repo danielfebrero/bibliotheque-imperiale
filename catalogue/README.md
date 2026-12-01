@@ -11,10 +11,10 @@ Choisir un sujet pour ouvrir les notices des pièces, consulter leurs sources ou
 | [Contributions personnelles](collections/contributions-personnelles.md) | 5 |
 | [Diplomatie et décisions publiques](collections/diplomatie-et-decisions-publiques.md) | 17 |
 | [Droits, traités et sociétés](collections/droits-traites-et-societes.md) | 19 |
-| [Inventions et informatique](collections/inventions-et-informatique.md) | 3 |
+| [Inventions et informatique](collections/inventions-et-informatique.md) | 4 |
 | [Manuscrits et inscriptions](collections/manuscrits-et-inscriptions.md) | 19 |
 | [Médecine et santé](collections/medecine-et-sante.md) | 5 |
-| **Total** | **80** |
+| **Total** | **81** |
 
 <!-- catalogue:fin -->
 
