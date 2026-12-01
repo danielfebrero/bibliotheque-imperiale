@@ -11,6 +11,7 @@
 | H03 | [RFC 1 · Host Software](../../fonds/H03-rfc1/README.md) | 7 avril 1969 | [Notice](https://www.rfc-editor.org/rfc/rfc1) |
 | H04 | [Béliers hydrauliques, de Montgolfier aux Ayères de Passy](../../fonds/H04-beliers-hydrauliques/README.md) | 1802–1803 à vers 1900 | [Notice](https://cnum.cnam.fr/pgi/redir.php?ident=M11114) |
 | H05 | [Trompe hydraulique de la galerie Becquey, Rancié](../../fonds/H05-trompe-rancie/README.md) | 1828 | [Notice](https://annales.minesparis.psl.eu/numeros/ANN_1828_S02_04/ANN_1828_S02_04.pdf#page=111) |
+| H06 | [Al-Jazarī, l’horloge à l’éléphant et le lave-mains en forme de paon](../../fonds/H06-automates-al-jazari/README.md) | 715 H / 1315 | [Notice](https://www.metmuseum.org/art/collection/search/451402) |
 
 <!-- catalogue:fin -->
 

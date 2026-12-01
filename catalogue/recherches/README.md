@@ -70,3 +70,7 @@ Ces fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre les f
 Le bordereau du 30 novembre 2026 dénombre 30 fichiers de conservation pour 148 072 875 octets. Les cinq cotes C11, D09, I03, K02 et M08 reprennent ces copies. Chaque observation garde sa ligne de provenance. Le registre commun couvre aussi les recherches issues d’autres fonds.
 
 [Bordereau d’origine](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/sauvetage-numerique-2026-11-30/README.md) · [Registre d’origine](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/sauvetage-numerique-2026-11-30/registre.csv) · [Empreintes d’origine](https://github.com/danielfebrero/bibliotheque-imperiale/blob/154cdf388978c314df3882e8b6aeb16196e6fc02/fonds/sauvetage-numerique-2026-11-30/SHA256SUMS) · [Manifeste actuel](../../manifest-fichiers.csv)
+
+## Feuillet 8 de l’album de Saint-Gervais
+
+La piste P55 part d’une discordance dans le catalogue de la BnF. Les 18 tirages numérisés et leur numérotation matérielle sont réunis sous [I07](../../fonds/I07-tete-rousse-1892/README.md). Le feuillet 8 reste à identifier.

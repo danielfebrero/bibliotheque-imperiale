@@ -181,3 +181,15 @@ La [sauvegarde chiffrée J04](collection-personnelle-chiffree/J04/) comprend dix
 ## Trompe hydraulique de Rancié · 1er décembre 2026
 
 [H05 · Trompe hydraulique de la galerie Becquey](fonds/H05-trompe-rancie/README.md) réunit trois PDF extraits des *Annales des mines* de 1828. La planche VII et la description du tome III sont rapprochées du mémoire complet des essais du tome IV. Les 27 vues ont été contrôlées contre les scans sources. La piste P52 et le manifeste donnent les références et les empreintes des copies.
+
+## Cinq versements du 1er décembre 2026
+
+| Cote | Pièces examinées et conservées |
+| --- | --- |
+| [D12 · Papyrus PHerc. Paris. 4, un passage dans deux scans](fonds/D12-herculanum-pherc-paris-4/README.md) | Deux vues du même passage comparent le scan de 2023 et l’acquisition à 2,4 µm de Grenoble. |
+| [H06 · Al-Jazarī, l’horloge à l’éléphant et le lave-mains en forme de paon](fonds/H06-automates-al-jazari/README.md) | L’éléphant du Met et les deux faces du feuillet au paon de Cleveland permettent de rapprocher deux machines du traité. |
+| [I07 · La catastrophe de Saint-Gervais et le plan du glacier de Tête-Rousse](fonds/I07-tete-rousse-1892/README.md) | Le plan levé le 19 juillet accompagne le mémoire complet et 18 vues photographiques. La notice BnF passe de F. 7 à F. 9. |
+| [B07 · Marie-Antoinette à Fersen, la lettre caviardée du 4 janvier 1792](fonds/B07-marie-antoinette-fersen/README.md) | La lettre et les cartes élémentaires se consultent en clair. Le montage complet des cinq lignes est aussi conservé dans la collection personnelle chiffrée. |
+| [I08 · La descente de Huygens sur Titan en trois photographies](fonds/I08-huygens-titan/README.md) | Trois photographies DISR suivent la descente de 16,2 km jusqu’au sol. Un triptyque les réunit sur une page. |
+
+Les observations OBS-0167 à OBS-0171 consignent les vérifications, notamment la lacune de numérotation de l’album de Saint-Gervais. Les 29 fichiers de source, l’extrait du plan et le triptyque figurent au [manifeste](manifest-fichiers.csv). Le montage complet du CRC a sa [sauvegarde chiffrée](collection-personnelle-chiffree/B07/Fersen.zip).

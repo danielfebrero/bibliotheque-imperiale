@@ -21,6 +21,7 @@ Ranger chaque exemplaire personnel chiffré dans le dossier privé « Collection
 | Cote ou piste | Exemplaire classé |
 | --- | --- |
 | [B06 · Perwich](fonds/B06-perwich-paris-1670/README.md) | Deux photographies de la dépêche de 1670, The National Archives, SP 78/129, f. 180r. |
+| [B07 · Marie-Antoinette à Fersen](fonds/B07-marie-antoinette-fersen/README.md) | Montage du CRC, cinq lignes de la lettre du 4 janvier 1792. |
 | [I04 · Carrington](fonds/I04-carrington-soleil-1859/README.md) | Fac-similé du compte rendu de 1859, trois pages. Le croquis diffusé par l’USGS a sa propre copie publique. |
 | [I05 · Hodgson](fonds/I05-hodgson-soleil-1859/README.md) | Fac-similé du second compte rendu, deux pages. Le diagramme agrandi est recherché sous P46. |
 | [J03 · Mercier](fonds/J03-mercier-clarisses-annecy/README.md) | Exemplaire de la Médiathèque Valais contenant l’étude sur les clarisses, 637 vues. Les six cartes de 1788 sont recherchées sous P45. |
@@ -51,6 +52,16 @@ Le bélier Deloule des Ayères d’en Bas, à Passy, remontait l’eau sur envir
 ## La trompe hydraulique de Rancié
 
 Le dossier [H05](fonds/H05-trompe-rancie/README.md) réunit la planche VII de la galerie Becquey, la description de l’appareil dans le tome III et les essais du tome IV des *Annales des mines* (1828). Le rapprochement des deux tomes restitue la coupe à l’échelle et les conditions du relevé. L’essai en sortie directe donne environ 100 L/s d’air calculés pour 36 L/s d’eau motrice, avec 8,61 m de chute. [Vues du mémoire des essais](fonds/H05-trompe-rancie/rancie-memoire-essais-1828.pdf#page=12) · [Piste P52](catalogue/pistes.csv)
+
+## Cinq versements du 1er décembre 2026
+
+| Cote et notice | Étendue de la copie |
+| --- | --- |
+| [D12 · Papyrus PHerc. Paris. 4, un passage dans deux scans](fonds/D12-herculanum-pherc-paris-4/README.md) | Deux vues du même passage comparent le scan de 2023 et l’acquisition à 2,4 µm de Grenoble. |
+| [H06 · Al-Jazarī, l’horloge à l’éléphant et le lave-mains en forme de paon](fonds/H06-automates-al-jazari/README.md) | L’éléphant du Met et les deux faces du feuillet au paon de Cleveland permettent de rapprocher deux machines du traité. |
+| [I07 · La catastrophe de Saint-Gervais et le plan du glacier de Tête-Rousse](fonds/I07-tete-rousse-1892/README.md) | Le plan levé le 19 juillet accompagne le mémoire complet et 18 vues photographiques. La notice BnF passe de F. 7 à F. 9. |
+| [B07 · Marie-Antoinette à Fersen, la lettre caviardée du 4 janvier 1792](fonds/B07-marie-antoinette-fersen/README.md) | La lettre et les cartes élémentaires se consultent en clair. Le montage complet des cinq lignes est aussi conservé dans la collection personnelle chiffrée. |
+| [I08 · La descente de Huygens sur Titan en trois photographies](fonds/I08-huygens-titan/README.md) | Trois photographies DISR suivent la descente de 16,2 km jusqu’au sol. Un triptyque les réunit sur une page. |
 
 ## Périmètre et priorités de recherche
 
@@ -122,6 +133,7 @@ Fixer la version par le DOI **10.26008/1912/bco-dmo.765141.6**. Comparer les en-
 
 | Cote et témoin localisé | Ce qui a été lu | Copie conservée |
 | --- | --- | --- |
+| [B07 · Marie-Antoinette à Fersen](fonds/B07-marie-antoinette-fersen/README.md) | Montage du CRC, cinq lignes de la lettre du 4 janvier 1792. |
 | [I04 · Carrington](fonds/I04-carrington-soleil-1859/README.md) | P. 13–15. Il fait bouger l’image pour tester une fuite de lumière et note la disparition des plages blanches à 11 h 23, heure de Greenwich. | Trois pages en privé. Reproduction USGS du dessin en accès public. |
 | [I05 · Hodgson](fonds/I05-hodgson-soleil-1859/README.md) | P. 15–16. À Highgate, il estime la durée à cinq minutes et l’extinction vers 11 h 25. Son agrandissement est mentionné en note. | Deux pages en privé. Le dessin exposé reste recherché sous P46. |
 | [I06 · Kew et Greenwich](fonds/I06-kew-greenwich-1859/README.md) | En-têtes et lignes du 1er septembre. À 11 h 20, H vaut 17 265,3 nT à Kew et 17 357,4 nT à Greenwich. | Les six fichiers de l’édition numérique v1.0 de 2023 sont conservés avec leurs empreintes. |

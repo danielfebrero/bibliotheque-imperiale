@@ -17,6 +17,7 @@
 | D09 | [Papyrus d’Herculanum PHerc. 172 · images de détection d’encre](../../fonds/D09-herculanum-pherc-172/README.md) | Antiquité · rendus répertoriés le 30 novembre 2026 | [Notice](https://scrollprize.org/data_browser/PHerc0172) |
 | D10 | [Lugano · quatre empreintes de fragments sur une reliure](../../fonds/D10-lugano-empreintes/README.md) | XIVᵉ siècle · reliure d’un imprimé de 1588 | [Notice](https://fragmentarium.ms/overview/F-nlzw) |
 | D11 | [Heqanakht à Mérisou · louer des terres à Perhaa](../../fonds/D11-heqanakht-lettre-i/README.md) | Vers 1961–1917 av. J.-C. · XIIᵉ dynastie | [Notice](https://www.metmuseum.org/art/collection/search/545445) |
+| D12 | [Papyrus PHerc. Paris. 4, un passage dans deux scans](../../fonds/D12-herculanum-pherc-paris-4/README.md) | Antiquité · scans de 2023 et de 2026 | [Notice](https://scrollprize.org/firstscroll) |
 | E01 | [Plaque de cuivre de Laguna](../../fonds/E01-laguna/README.md) | vers 900 · datation à collationner | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKLaguna.xml) |
 | E02 | [Stèle de Canggal ou Gunung Wukir](../../fonds/E02-canggal/README.md) | 654 Śaka · 732 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKCanggal.xml) |
 | E03 | [Inscription de Kalasan](../../fonds/E03-kalasan/README.md) | 700 Śaka · 778 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKKalasan.xml) |

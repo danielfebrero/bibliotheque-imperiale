@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 82 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 87 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -23,6 +23,7 @@ Les 82 unités de l’inventaire principal sont classées par cote. Le titre mè
 | B04 | [Démarche alliée sur la circulation à Berlin](../fonds/B04-berlin-demarche/README.md) | 29 mai 1986 | [Notice](https://history.state.gov/historicaldocuments/frus1981-88v10/d285) |
 | B05 | [Télégramme Zimmermann · feuille de déchiffrement](../fonds/B05-zimmermann-dechiffrement/README.md) | 2 mars 1917 (notice du dossier) | [Notice](https://docsteach.org/document/zimmermann-telegram-decode-worksheet/) |
 | B06 | [William Perwich à Lord Arlington · la dépêche chiffrée de Paris](../fonds/B06-perwich-paris-1670/README.md) | 9 avril 1670 (nouveau style) | [Notice](https://www.nationalarchives.gov.uk/explore-the-collection/the-collection-blog/undeciphered-letter-from-louis-xivs-france/) |
+| B07 | [Marie-Antoinette à Fersen, la lettre caviardée du 4 janvier 1792](../fonds/B07-marie-antoinette-fersen/README.md) | 4 janvier 1792 · étude publiée en 2021 | [Notice](https://www.culture.gouv.fr/thematiques/sciences-du-patrimoine/thematiques-de-recherche/etude-des-materiaux/L-analyse-des-encres-des-lettres-de-Marie-Antoinette) |
 
 ## C
 
@@ -55,6 +56,7 @@ Les 82 unités de l’inventaire principal sont classées par cote. Le titre mè
 | D09 | [Papyrus d’Herculanum PHerc. 172 · images de détection d’encre](../fonds/D09-herculanum-pherc-172/README.md) | Antiquité · rendus répertoriés le 30 novembre 2026 | [Notice](https://scrollprize.org/data_browser/PHerc0172) |
 | D10 | [Lugano · quatre empreintes de fragments sur une reliure](../fonds/D10-lugano-empreintes/README.md) | XIVᵉ siècle · reliure d’un imprimé de 1588 | [Notice](https://fragmentarium.ms/overview/F-nlzw) |
 | D11 | [Heqanakht à Mérisou · louer des terres à Perhaa](../fonds/D11-heqanakht-lettre-i/README.md) | Vers 1961–1917 av. J.-C. · XIIᵉ dynastie | [Notice](https://www.metmuseum.org/art/collection/search/545445) |
+| D12 | [Papyrus PHerc. Paris. 4, un passage dans deux scans](../fonds/D12-herculanum-pherc-paris-4/README.md) | Antiquité · scans de 2023 et de 2026 | [Notice](https://scrollprize.org/firstscroll) |
 
 ## E
 
@@ -93,6 +95,7 @@ Les 82 unités de l’inventaire principal sont classées par cote. Le titre mè
 | H03 | [RFC 1 · Host Software](../fonds/H03-rfc1/README.md) | 7 avril 1969 | [Notice](https://www.rfc-editor.org/rfc/rfc1) |
 | H04 | [Béliers hydrauliques, de Montgolfier aux Ayères de Passy](../fonds/H04-beliers-hydrauliques/README.md) | 1802–1803 à vers 1900 | [Notice](https://cnum.cnam.fr/pgi/redir.php?ident=M11114) |
 | H05 | [Trompe hydraulique de la galerie Becquey, Rancié](../fonds/H05-trompe-rancie/README.md) | 1828 | [Notice](https://annales.minesparis.psl.eu/numeros/ANN_1828_S02_04/ANN_1828_S02_04.pdf#page=111) |
+| H06 | [Al-Jazarī, l’horloge à l’éléphant et le lave-mains en forme de paon](../fonds/H06-automates-al-jazari/README.md) | 715 H / 1315 | [Notice](https://www.metmuseum.org/art/collection/search/451402) |
 
 ## I
 
@@ -104,6 +107,8 @@ Les 82 unités de l’inventaire principal sont classées par cote. Le titre mè
 | I04 | [Le Soleil du 1er septembre 1859 · Richard C. Carrington](../fonds/I04-carrington-soleil-1859/README.md) | 1er septembre 1859 · publication le 11 novembre 1859 | [Notice](https://doi.org/10.1093/mnras/20.1.13) |
 | I05 | [Le Soleil du 1er septembre 1859 · Richard Hodgson](../fonds/I05-hodgson-soleil-1859/README.md) | 1er septembre 1859 · publication le 11 novembre 1859 | [Notice](https://doi.org/10.1093/mnras/20.1.15a) |
 | I06 | [Tempête géomagnétique de 1859 · mesures de Kew et de Greenwich](../fonds/I06-kew-greenwich-1859/README.md) | 25 août–5 septembre 1859 · édition numérique v1.0, novembre 2023 | [Notice](https://doi.org/10.5285/c03ec758-d74d-4267-97fe-1be409f4c366) |
+| I07 | [La catastrophe de Saint-Gervais et le plan du glacier de Tête-Rousse](../fonds/I07-tete-rousse-1892/README.md) | Juillet 1892 | [Notice](https://catalogue.bnf.fr/ark:/12148/cb405894128) |
+| I08 | [La descente de Huygens sur Titan en trois photographies](../fonds/I08-huygens-titan/README.md) | 14 janvier 2005 | [Notice](https://science.nasa.gov/resource/first-images-from-titan/) |
 
 ## J
 
