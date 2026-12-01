@@ -14,4 +14,6 @@ La collecte du 30 novembre 2026 a été intégrée le 1er décembre. Six unités
 
 La branche de collecte portait le nom de Tour 05. Les commits cités utilisent les anciennes cotes C05 pour ExComm (désormais C10), D05 pour les *Logia* (D08), F04 pour le Voynich (F05) et M06 pour le numéro du 6 mars (M07). Le [Tour 05 publié](Nomenclature-T05.md) conserve ses propres cotes et son registre.
 
-[Registre des quinze pistes](registre-tour-08.csv) · [Provenance et empreintes des fichiers](manifest-fichiers.csv) · [Catalogue hors ligne](index.html#tour-08)
+Sur `main`, F05 désigne le manuscrit de Voynich (**Beinecke MS 408**). Sur la branche `versements-complementaires-2026-11-30`, [F05 désigne la vue de Tombouctou, WDL 466](https://github.com/danielfebrero/bibliotheque-imperiale/blob/5957e251f453ae5dbeed16707890f788f473fc18/fonds/F05-tombouctou-calcul-astronomique/README.md). Citer la branche et l’identifiant du dépositaire lorsque la cote est ambiguë.
+
+[Atlas et règles de conservation](ATLAS.md) · [Registre des quinze pistes](registre-tour-08.csv) · [Provenance et empreintes des fichiers](manifest-fichiers.csv) · [Catalogue hors ligne](index.html#tour-08)
