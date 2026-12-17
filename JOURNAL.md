@@ -193,3 +193,7 @@ La [sauvegarde chiffrée J04](collection-personnelle-chiffree/J04/) comprend dix
 | [I08 · La descente de Huygens sur Titan en trois photographies](fonds/I08-huygens-titan/README.md) | Trois photographies DISR suivent la descente de 16,2 km jusqu’au sol. Un triptyque les réunit sur une page. |
 
 Les observations OBS-0167 à OBS-0171 consignent les vérifications, notamment la lacune de numérotation de l’album de Saint-Gervais. Les 29 fichiers de source, l’extrait du plan et le triptyque figurent au [manifeste](manifest-fichiers.csv). Le montage complet du CRC a sa [sauvegarde chiffrée](collection-personnelle-chiffree/B07/Fersen.zip).
+
+## Intégration de H07 et vérification de B07 · 17 décembre 2026
+
+Les quatre fichiers de [H07](fonds/H07-wright-kitty-hawk/README.md) concordent avec les tailles, les identifiants Git et les SHA-256 du bordereau. Les trois témoins rejoignent les index du fonds principal. Le registre général reprend P58 et OBS-0172, et précise le contrôle demandé pour le feuillet 8 sous P55. Le ZIP chiffré [B07](collection-personnelle-chiffree/B07/Fersen.zip) restitué depuis `main` est identique à l’exemplaire privé. Le contrôle porte sur les octets publiés et sur l’intégrité du conteneur ZIP.

@@ -32,7 +32,7 @@ Le 19 juillet, une semaine après la catastrophe de Saint-Gervais, Joseph Vallot
 | 18 | [Arrivée de la coulée sur la rive droite](album/f18.jpg) |
 | 19 | [Parties moyenne et supérieure du glacier de Bionnasset](album/f19.jpg) |
 
-**Le feuillet 8 reste à localiser.** Le titre de la BnF annonce 19 photographies. Sa description détaillée et la série numérisée énumèrent 18 vues, de F. 1 à F. 7 puis de F. 9 à F. 19. Les tirages apparentés du fonds de la Restauration des terrains en montagne confirment deux motifs voisins, le bâtiment est et le pont. Ils ne permettent pas d’attribuer un contenu à F. 8. La prochaine vérification porte sur le montage matériel SG WC-1011 ou sur un autre inventaire portant la même cote.
+**Le feuillet 8 reste à localiser.** Le titre de la BnF annonce 19 photographies. Sa description détaillée et la série numérisée énumèrent 18 vues, de F. 1 à F. 7 puis de F. 9 à F. 19. Les tirages apparentés du fonds de la Restauration des terrains en montagne confirment deux motifs voisins, le bâtiment est et le pont. Ils ne permettent pas d’attribuer un contenu à F. 8. Une vérification a été demandée à la BnF le 1er décembre 2026 pour le microfilm MFILM SG WC-1011 et, si nécessaire, le montage original SG WC-1011. L’existence d’un tirage distinct numéroté 8 reste incertaine.
 
 Vérification du 1er décembre 2026. Les trois planches et les légendes du reportage ont été examinées. Les 18 JPEG proviennent des copies de la même numérisation BnF diffusées sur Wikimedia Commons. Leurs tailles et leurs empreintes SHA-1 ont été confrontées aux métadonnées du diffuseur. Les légendes emploient l’orthographe historique « Bionnasset ».
 

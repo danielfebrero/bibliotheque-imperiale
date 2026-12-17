@@ -73,4 +73,4 @@ Le bordereau du 30 novembre 2026 dénombre 30 fichiers de conservation pour 148�
 
 ## Feuillet 8 de l’album de Saint-Gervais
 
-La piste P55 part d’une discordance dans le catalogue de la BnF. Les 18 tirages numérisés et leur numérotation matérielle sont réunis sous [I07](../../fonds/I07-tete-rousse-1892/README.md). Le feuillet 8 reste à identifier.
+La piste P55 part d’une discordance dans le catalogue de la BnF. Les 18 tirages numérisés et leur numérotation matérielle sont réunis sous [I07](../../fonds/I07-tete-rousse-1892/README.md). L’existence d’un feuillet distinct numéroté 8 reste incertaine. La BnF a été sollicitée pour vérifier le microfilm MFILM SG WC-1011 et le montage SG WC-1011.

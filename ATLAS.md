@@ -21,7 +21,7 @@ Ranger chaque exemplaire personnel chiffré dans le dossier privé « Collection
 | Cote ou piste | Exemplaire classé |
 | --- | --- |
 | [B06 · Perwich](fonds/B06-perwich-paris-1670/README.md) | Deux photographies de la dépêche de 1670, The National Archives, SP 78/129, f. 180r. |
-| [B07 · Marie-Antoinette à Fersen](fonds/B07-marie-antoinette-fersen/README.md) | Montage du CRC, cinq lignes de la lettre du 4 janvier 1792. |
+| [B07 · Marie-Antoinette à Fersen](fonds/B07-marie-antoinette-fersen/README.md) | Montage du CRC, cinq lignes de la lettre du 4 janvier 1792. ZIP de 220 794 octets comparé à l’exemplaire privé le 17 décembre 2026. [Manifeste](collection-personnelle-chiffree/manifeste.csv) |
 | [I04 · Carrington](fonds/I04-carrington-soleil-1859/README.md) | Fac-similé du compte rendu de 1859, trois pages. Le croquis diffusé par l’USGS a sa propre copie publique. |
 | [I05 · Hodgson](fonds/I05-hodgson-soleil-1859/README.md) | Fac-similé du second compte rendu, deux pages. Le diagramme agrandi est recherché sous P46. |
 | [J03 · Mercier](fonds/J03-mercier-clarisses-annecy/README.md) | Exemplaire de la Médiathèque Valais contenant l’étude sur les clarisses, 637 vues. Les six cartes de 1788 sont recherchées sous P45. |
@@ -59,9 +59,15 @@ Le dossier [H05](fonds/H05-trompe-rancie/README.md) réunit la planche VII de la
 | --- | --- |
 | [D12 · Papyrus PHerc. Paris. 4, un passage dans deux scans](fonds/D12-herculanum-pherc-paris-4/README.md) | Deux vues du même passage comparent le scan de 2023 et l’acquisition à 2,4 µm de Grenoble. |
 | [H06 · Al-Jazarī, l’horloge à l’éléphant et le lave-mains en forme de paon](fonds/H06-automates-al-jazari/README.md) | L’éléphant du Met et les deux faces du feuillet au paon de Cleveland permettent de rapprocher deux machines du traité. |
-| [I07 · La catastrophe de Saint-Gervais et le plan du glacier de Tête-Rousse](fonds/I07-tete-rousse-1892/README.md) | Le plan levé le 19 juillet accompagne le mémoire complet et 18 vues photographiques. La notice BnF passe de F. 7 à F. 9. |
+| [I07 · La catastrophe de Saint-Gervais et le plan du glacier de Tête-Rousse](fonds/I07-tete-rousse-1892/README.md) | Le plan levé le 19 juillet accompagne le mémoire complet et 18 vues photographiques. La notice BnF passe de F. 7 à F. 9. L’existence d’un feuillet distinct numéroté 8 reste incertaine (P55). |
 | [B07 · Marie-Antoinette à Fersen, la lettre caviardée du 4 janvier 1792](fonds/B07-marie-antoinette-fersen/README.md) | La lettre et les cartes élémentaires se consultent en clair. Le montage complet des cinq lignes est aussi conservé dans la collection personnelle chiffrée. |
 | [I08 · La descente de Huygens sur Titan en trois photographies](fonds/I08-huygens-titan/README.md) | Trois photographies DISR suivent la descente de 16,2 km jusqu’au sol. Un triptyque les réunit sur une page. |
+
+Une vérification a été demandée à la BnF le 1er décembre 2026 pour le microfilm MFILM SG WC-1011 et, si nécessaire, le montage original SG WC-1011. L’existence d’un tirage distinct numéroté 8 reste incertaine. [Notice I07](fonds/I07-tete-rousse-1892/README.md)
+
+## H07 · Les quatre vols de Kitty Hawk
+
+Le télégramme reçu à Dayton le 17 décembre 1903 porte 57 secondes pour le plus long vol et la signature « Orevelle Wright ». La Library of Congress documente deux erreurs de transmission. Orville Wright donne 59 secondes dans son récit de 1937. Le message entier, son adresse et sa signature ont été lus lors du versement. Les deux photographies ont été examinées avec leurs légendes. Les trois témoins localisés sont conservés en quatre fichiers, dont deux reproductions du télégramme. [Notice H07](fonds/H07-wright-kitty-hawk/README.md) · [Récit d’Orville Wright, 22 janvier 1937](https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-04007/mss46706-04007.pdf#page=4) · [Piste P58 et bordereau historique](catalogue/versements/H07/README.md)
 
 ## Périmètre et priorités de recherche
 
@@ -236,7 +242,7 @@ Le fac-similé WDL 9672 de la bibliothèque Mamma Haidara (Library of Congress, 
 
 ## Preuves de découverte et conservation des copies
 
-Au 1er décembre 2026, 80 cotes de `main` ont une copie documentaire dans la version décrite, publique ou vérifiée en collection personnelle. Les entrées D11, I04, I05, I06 et J03 avaient porté le total de 69 à 74. Le versement des contributions N01 à N05 y ajoute cinq cotes et sept fichiers originaux. J04 porte ce total à 80. Ses trois PDF réassemblés portent à 19 le nombre d’objets documentaires vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
+Au 17 décembre 2026, 88 cotes de `main` ont une copie documentaire dans la version décrite, publique ou vérifiée en collection personnelle. Les entrées D11, I04, I05, I06 et J03 avaient porté le total de 69 à 74. Le versement des contributions N01 à N05 y ajoute cinq cotes et sept fichiers originaux. J04 avait porté ce total à 80. H04, H05, D12, H06, I07, B07, I08 et H07 complètent cet état. Les trois PDF réassemblés de J04 avaient porté à 19 le nombre d’objets documentaires vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
 
 Les deux JPEG de la copie d’étude de la dépêche de Perwich (B06, The National Archives, SP 78/129, f. 180r) ont été ouverts et comparés aux deux empreintes publiées. Leur exemplaire de conservation est chiffré dans l’espace privé. [Notice de B06](fonds/B06-perwich-paris-1670/README.md)
 
