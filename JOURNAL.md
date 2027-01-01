@@ -223,3 +223,7 @@ Cinq fichiers NOAA conservés en plus de l’export mensuel de novembre. Compara
 ## P39 · Repères dans les dossiers du procès Mabo · 1er janvier 2027
 
 Les volumes 1, 9 et 13 de la série 1 de MS 9518 et une séquence du fonds GRAHAM_T001 ont été identifiés sur inventaire. Les versions de l’acte de 1982 et les conditions d’accès aux pièces restent à vérifier auprès des dépositaires. [Fiche P39, OBS-0182](catalogue/recherches/mabo.md).
+
+## M10 · Les deux planches mesurées de Manzanar · 1er janvier 2027
+
+Les deux TIFF originaux de HABS CA-2399-B ont été conservés. Les cartouches donnent Zoltan Sugar et le projet de 1994. Le plan et les élévations, puis les coupes et l’ossature, ont été examinés. L’index photographique déjà versé est complété par les planches. Les huit photographies restent à examiner. [Notice M10](fonds/M10-manzanar/README.md) · [P24, OBS-0183](catalogue/observations.csv).

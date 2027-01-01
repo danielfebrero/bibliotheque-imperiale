@@ -79,7 +79,9 @@ Le télégramme reçu à Dayton le 17 décembre 1903 porte 57 secondes pour le p
 
 **Témoin localisé et conservé.** La [feuille de légendes HABS CA-2399-B](fonds/M10-manzanar/ca2083cap.pdf) est déposée en entier, une page lue. Elle décrit huit vues de Brian Grogan prises à l’été 1994, dont le poste, l’ancienne enseigne d’entrée et la route. Le dépositaire est la Library of Congress, Prints and Photographs Division. La [référence ca2083](https://www.loc.gov/resource/hhh.ca2083.sheet/?st=pdf) identifie le poste. [Notice M10](fonds/M10-manzanar/README.md).
 
-**Recherche ouverte (P24, OBS-0178).** La notice du poste signale aussi deux planches mesurées. Leurs numérisations et les huit photographies restent à examiner. La notice institutionnelle du [relevé général, CA-2399](https://www.loc.gov/item/ca1969/) décrit un dossier distinct.
+**Témoins localisés et conservés (P24, OBS-0183).** Les deux planches mesurées de Zoltan Sugar pour le projet de 1994 ont été examinées et copiées en TIFF source. La [première planche](fonds/M10-manzanar/00001a.tif) donne le plan et quatre élévations du poste avec les portes d’entrée. La [seconde](fonds/M10-manzanar/00002a.tif) montre l’ossature de toiture, le plan de plafond et deux coupes. Les cartouches et ces vues ont été lus. [Notice M10 et empreintes](fonds/M10-manzanar/README.md).
+
+**Documents recherchés (P24, OBS-0178 et OBS-0183).** Les huit photographies, attestées par la notice du poste, restent à examiner dans leurs fichiers individuels. La notice institutionnelle du [relevé général, CA-2399](https://www.loc.gov/item/ca1969/) décrit un dossier distinct.
 
 ## Périmètre et priorités de recherche
 
@@ -274,7 +276,7 @@ Le fac-similé WDL 9672 de la bibliothèque Mamma Haidara (Library of Congress, 
 
 ## Preuves de découverte et conservation des copies
 
-Au 1er janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **91 cotes** sur `main`. Les trois vues de D13 s’ajoutent aux copies publiques. La feuille de légendes de M10 complète le fonds. Les cinq PDF de M09 forment un seul dossier comparatif de 42 466 375 octets de fac-similés.
+Au 1er janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **91 cotes** sur `main`. Les trois vues de D13 s’ajoutent aux copies publiques. La feuille de légendes et les deux planches mesurées de M10 sont conservées. Les cinq PDF de M09 forment un seul dossier comparatif de 42 466 375 octets de fac-similés.
 
 Au 17 décembre 2026, 88 cotes de `main` ont une copie documentaire dans la version décrite, publique ou vérifiée en collection personnelle. Les entrées D11, I04, I05, I06 et J03 avaient porté le total de 69 à 74. Le versement des contributions N01 à N05 y ajoute cinq cotes et sept fichiers originaux. J04 avait porté ce total à 80. H04, H05, D12, H06, I07, B07, I08 et H07 complètent cet état. Les trois PDF réassemblés de J04 avaient porté à 19 le nombre d’objets documentaires vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
 
