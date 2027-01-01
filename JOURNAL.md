@@ -255,3 +255,7 @@ La Royal Astronomical Society catalogue le volume des séances ordinaires et le 
 ## F03 · Les huit pages des tables d’éclipses · 1er janvier 2027
 
 Les six JPEG du groupe ORIGINAL manquants (pages 51, 52 et 55–58) ont été examinés et copiés intégralement. Ils complètent les pages 53 et 54. On voit la séparation rouge des registres, les nombres en points et barres et des motifs figurés. [Notice F03](fonds/F03-codex-dresde/README.md) · [P20, OBS-0192](catalogue/observations.csv).
+
+## P20 · Provenance du PDF Förstemann de 74 vues · 1er janvier 2027
+
+Les PDF FAMSI et Wikimedia concordent octet pour octet. Trois planches publiées par la SLUB servent de comparaison. La page de titre de l’exemplaire imprimé reste recherchée. [Notice F03](fonds/F03-codex-dresde/README.md) · [P20, OBS-0193](catalogue/observations.csv).

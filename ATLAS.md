@@ -175,7 +175,9 @@ Fixer la version par le DOI **10.26008/1912/bco-dmo.765141.6**. Comparer les en-
 
 **F03 · Série complète en JPEG ORIGINAL (P20, OBS-0192).** Les six JPEG du groupe ORIGINAL manquants (pages 51, 52 et 55–58) ont été examinés et copiés intégralement. Ils complètent les pages 53 et 54. On voit la séparation rouge des registres, les nombres en points et barres et des motifs figurés. Les pages 51 à 58 correspondent aux vues 54 à 61 du PDF. [Notice, sources et empreintes F03](fonds/F03-codex-dresde/README.md) · [Index de la numérisation](fonds/F04-dresde-tables-de-venus/index-des-vues-HD.csv).
 
-**Document recherché.** L’identification de l’édition du fac-similé Förstemann diffusé en 74 vues reste ouverte. Comparer la page de titre, l’imprimeur et la disposition des planches du PDF Förstemann de 74 vues avec les exemplaires institutionnels de 1880 et de 1892. [PDF à identifier](https://commons.wikimedia.org/wiki/File:F%C3%B6rstemann_Dresden_Codex.pdf).
+**P20 · Filiation numérique vérifiée (OBS-0193).** Les PDF de FAMSI et de Wikimedia sont identiques octet pour octet. La notice FAMSI attribue la copie à Linda Schele, qui l’avait reçue de Floyd Lounsbury. Les 74 vues sont des images des feuillets, sans couverture ni page de titre. Les vues PDF 30–37 correspondent visuellement aux pages 51–58 de la numérisation SLUB de l’original. La vue PDF 29 correspond au détail publié pour la planche L de 1880. Les vues PDF 21 et 65 correspondent aux planches XXI et XXXVI de l’exemplaire de 1892 (SLUB, **Lit.var.7.i**). Ces correspondances établissent le contenu, tandis que l’édition de l’exemplaire Schele–Lounsbury attend une preuve matérielle. [Notice FAMSI](https://www.famsi.org/mayawriting/codices/dresden.html) · [Comparaison et empreinte](fonds/F03-codex-dresde/README.md).
+
+**Document recherché.** Retrouver la couverture, la page de titre ou le dossier de numérisation de l’exemplaire Schele–Lounsbury. Faire préciser sa cote et les conditions propres à la conservation et à la rediffusion du PDF. [Règles de publication des images FAMSI](https://www.famsi.org/research/copyright.htm).
 
 ### Le premier poème du Shījīng dans deux imprimés
 
