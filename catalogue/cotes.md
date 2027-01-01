@@ -63,7 +63,7 @@ Les 91 unités de l’inventaire principal sont classées par cote. Le titre mè
 
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
-| E01 | [Plaque de cuivre de Laguna](../fonds/E01-laguna/README.md) | vers 900 · datation à collationner | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKLaguna.xml) |
+| E01 | [Plaque de cuivre de Laguna](../fonds/E01-laguna/README.md) | 822 Śaka (900 apr. J.-C.) | [Notice](https://dharmalekha.info/texts/INSIDENK00457) |
 | E02 | [Stèle de Canggal ou Gunung Wukir](../fonds/E02-canggal/README.md) | 654 Śaka · 732 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKCanggal.xml) |
 | E03 | [Inscription de Kalasan](../fonds/E03-kalasan/README.md) | 700 Śaka · 778 de notre ère | [Notice](https://github.com/erc-dharma/tfc-nusantara-epigraphy/blob/master/xml/DHARMA_INSIDENKKalasan.xml) |
 

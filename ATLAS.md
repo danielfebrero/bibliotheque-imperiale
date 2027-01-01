@@ -107,6 +107,12 @@ La valeur est dite **majeure** lorsqu’une pièce éclaire directement un évé
 
 ## Témoins retrouvés ou localisés
 
+### La plaque de cuivre de Laguna
+
+**E01 · Témoin localisé, P12.** La plaque conservée au National Museum of the Philippines porte un acte de décharge de dette. La première ligne des deux éditions DHARMA, la lecture de Postma et la date publiée par le musée concordent sur **822 Śaka (900 apr. J.-C.)**. Les deux titres XML indiquent 820 Śaka. [Notice E01](fonds/E01-laguna/README.md) · [Postma, p. 185–186](https://sealang.net/oldmalay/archives/postma1992laguna.pdf#page=4)
+
+La photographie de la face gravée a été examinée et conservée avec les deux XML. L’édition du 18 décembre 2026 porte le nouvel identifiant **IDENK N. 457**. La lecture autonome des chiffres gravés reste à faire. [Photographie](fonds/E01-laguna/plaque-laguna-manille-2025.jpg) · [Deuxième état XML](fonds/E01-laguna/DHARMA_INSIDENK00457.xml)
+
 ### Haïti et la brochure des Gonaïves
 
 Julia Gaffield a retrouvé en 2010 aux National Archives britanniques un exemplaire officiel imprimé de la déclaration du 1er janvier 1804. Sa cote est **CO 137/111/1**. Le fonds A01 contient les huit photographies de la brochure. L’affiche **MFQ 1/184** constitue un second témoin, reconnaissable à son texte disposé en colonnes sur une seule feuille. [Récit de la découverte](https://haitidoi.com/doi/finding-the-declaration/) · [Catalogue de Kew](https://discovery.nationalarchives.gov.uk/details/r/C12756259) · [Huit vues conservées](https://github.com/danielfebrero/bibliotheque-imperiale/tree/51db51d995a6d4cbbdfdaf840bfd32379f74be08/fonds/A01-haiti) · [Notice de l’affiche](https://github.com/danielfebrero/bibliotheque-imperiale/blob/51db51d995a6d4cbbdfdaf840bfd32379f74be08/fonds/A04-haiti-affiche/README.md)

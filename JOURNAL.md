@@ -211,3 +211,7 @@ L’[index photographique HABS CA-2399-B](fonds/M10-manzanar/ca2083cap.pdf), une
 ## D13 · Fragments du dossier d’Heqanakht · 1er janvier 2027
 
 Trois JPEG du Met et la notice de l’API conservent les six fragments 22.3.523a–f. Les images ont été examinées. La rédaction et la survie de l’état des créances demandé au verso de la lettre I restent incertaines. [Notice D13](fonds/D13-heqanakht-fragments/README.md) · [P47, OBS-0179](catalogue/observations.csv).
+
+## E01 · La date de Laguna · 1er janvier 2027
+
+La date 822 Śaka (900 apr. J.-C.) est retenue pour le catalogue. La ligne 1 des deux états DHARMA, Postma et le National Museum convergent. Le titre 820 Śaka est documenté. Le XML IDENK N. 457 et une photographie originale rejoignent la copie de l’ancien XML. La photographie a été examinée et la lecture indépendante des chiffres gravés reste ouverte. [Notice E01](fonds/E01-laguna/README.md) · [P12, OBS-0180](catalogue/observations.csv).
