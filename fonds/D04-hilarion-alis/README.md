@@ -16,3 +16,18 @@ Les deux fichiers conservent le texte grec et ses lectures sur 15 lignes au rect
 La migration de 2026 a changé le chemin, le schéma XML et l’en-tête. Le champ 1904 du nouveau fichier date l’édition de Grenfell et Hunt. L’en-tête antérieur indique la date antique. Le texte, les variantes et les sauts de ligne des deux faces concordent entre les deux XML.
 
 Crédit · Duke Databank of Documentary Papyri, diffusé par Papyri.info. Fichiers intacts sous [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). La photographie du dépositaire reste accessible sur la page d’exposition. [Édition lisible de Papyri.info](https://papyri.info/editions/p.oxy/4/744)
+
+
+## S14 · Le recto dans le frontispice de Milligan
+
+**Témoin localisé et copié.** George Milligan, *Selections from the Greek Papyri*, Cambridge University Press, 1910, frontispice, vue 10 du PDF de numérisation Internet Archive `selectionsfromgr00mill`. La légende crédite l’Egypt Exploration Fund. Elle donne le 17 juin 1 av. J.-C. à Alexandrie et des dimensions de 25 × 14,7 cm. L’inventaire actuel de la Thomas Fisher Rare Book Library indique 24 × 14,3 cm. La notice APIS dans Papyri.info donne 25 × 14,3 cm. Chaque mesure est conservée avec sa source. [Frontispice dans le PDF source](https://upload.wikimedia.org/wikipedia/commons/f/fc/Selections_from_the_Greek_papyri%3B_%28IA_selectionsfromgr00mill%29.pdf#page=10) · [Inventaire de Toronto](https://discoverarchives.library.utoronto.ca/downloads/papyri-collection.pdf#page=8) · [Notice APIS et édition grecque](https://papyri.info/hgv/20442)
+
+**Lecture contrôlée.** Sur le recto reproduit, le début de la salutation à Alis et la ligne de date séparée au bas de la lettre ont été repérés avec l’édition grecque. La légende du frontispice a été lue. Le texte édité donne sur le verso une ligne d’adresse distincte. Le frontispice conservé reproduit uniquement le recto. Le passage des lignes 9–10 et son interprétation restent à collationner avec les meilleures vues.
+
+**Copie.** Le PDF d’une page est extrait du PDF de diffusion. Son rendu a été comparé pixel pour pixel à la vue 10 à la même définition. L’édition imprimée de 1910 est dans le domaine public. Crédit · George Milligan, Egypt Exploration Fund, Cambridge University Press, exemplaire numérisé diffusé par Internet Archive et Wikimedia Commons. SHA-256 du PDF source complet `2f1856ed32dbec1a2ee5fd9f2d318a493e673b2c03ca06faaa87b6a0ab23eb84`. [Fiche du fac-similé et droits](https://commons.wikimedia.org/wiki/File:Selections_from_the_Greek_papyri;_(IA_selectionsfromgr00mill).pdf)
+
+| Fichier conservé | Nature | Octets | SHA-256 |
+| --- | --- | ---: | --- |
+| [milligan-frontispice-10.pdf](milligan-frontispice-10.pdf) | George Milligan (1910), frontispice · vue 10 extraite sans rééchantillonnage | 120435 | `091867ff5daea43926447f3352bcc9111567bef410ede126bbf3184318d2c563` |
+
+**Document recherché.** L’adresse du verso est attestée par l’édition et la notice APIS. Une photographie du verso et les conditions de réutilisation des vues modernes restent à vérifier auprès de Toronto. Cote de l’original **MS. Col. 175, M3 75**, numéro APIS **F0827**. Cote interne **D04** sur `main`. [Observations P10 et S14](../../catalogue/observations.csv)

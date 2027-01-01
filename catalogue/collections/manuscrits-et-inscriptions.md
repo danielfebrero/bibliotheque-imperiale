@@ -7,7 +7,7 @@
 | Cote | Document | Date | Référence |
 | --- | --- | --- | --- |
 | D01 | [Qaṣīdah · un poème de droit à Tombouctou](../../fonds/D01-tombouctou/README.md) | manuscrit ancien · date de copie non établie ici | [Notice](https://www.loc.gov/item/2021667246/) |
-| D02 | [La lettre du jeune Théon à son père](../../fonds/D02-theon/README.md) | IIe–IIIe siècle de notre ère | [Notice](https://papyri.info/ddbdp/p.oxy;1;119) |
+| D02 | [La lettre du jeune Théon à son père](../../fonds/D02-theon/README.md) | IIe–IIIe siècle de notre ère | [Notice](https://digital.bodleian.ox.ac.uk/objects/27f88677-25da-458b-814a-ebd87682dc82/) |
 | D03 | [Shījīng 詩經 · Livre des odes](../../fonds/D03-shijing/README.md) | Chine ancienne · édition numérique moderne | [Notice](https://github.com/chinese-poetry/chinese-poetry/blob/master/%E8%AF%97%E7%BB%8F/shijing.json) |
 | D04 | [Papyrus d’Oxyrhynque · lettre d’Hilarion à Alis](../../fonds/D04-hilarion-alis/README.md) | 1 av. J.-C. · édition imprimée de 1904 | [Notice](https://papyri.info/editions/p.oxy/4/744) |
 | D05 | [The Oxyrhynchus Papyri · édition originale du volume IV](../../fonds/D05-oxyrhynchus-papyri-IV-1904/README.md) | 1904 | [Notice](https://archive.org/details/oxyrhynchuspapyr04gren) |

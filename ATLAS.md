@@ -157,6 +157,12 @@ La version 6 du jeu **BCO-DMO 765141** rassemble des observations de phytoplanct
 
 Fixer la version par le DOI **10.26008/1912/bco-dmo.765141.6**. Comparer les en-têtes et quelques identifiants de taxons aux tables du producteur, puis l’empreinte du CSV après décompression au relevé de conservation. Garder ensemble données, dictionnaire, méthodes et licence pour permettre une nouvelle analyse écologique. [DOI de la version 6](https://doi.org/10.26008/1912/bco-dmo.765141.6) · [Contrôle du CSV conservé](https://github.com/danielfebrero/bibliotheque-imperiale/blob/51db51d995a6d4cbbdfdaf840bfd32379f74be08/fonds/sauvetage-numerique-2026-11-30/09-plancton/README-atlantique-ouest.md)
 
+### Deux lettres familiales d’Oxyrhynque
+
+**D02 · Témoin localisé et conservé (P10, OBS-0184).** Les Bodleian Libraries conservent le papyrus de Théon **MS. Gr. class. f. 66 (P)**, **P.Oxy. I 119**, **TM 28410**. Les deux faces ont été examinées et copiées en JPEG institutionnels. La salutation de Théon à son père est lisible au recto. Au verso, le début de l’adresse a été repéré avec l’édition. [Recto](fonds/D02-theon/theon-recto.jpg) · [Verso](fonds/D02-theon/theon-verso.jpg) · [Notice et licence](fonds/D02-theon/README.md).
+
+**D04 · Témoin localisé et document recherché (S14, OBS-0185).** Le [frontispice de George Milligan (1910)](fonds/D04-hilarion-alis/milligan-frontispice-10.pdf) montre le recto de **P.Oxy. IV 744**, original conservé à la Thomas Fisher Rare Book Library, **MS. Col. 175, M3 75**. La légende a été lue, la salutation et la date repérées avec l’édition et la page copiée en PDF. Une vue du verso reste recherchée. [Notice D04](fonds/D04-hilarion-alis/README.md).
+
 ### La lettre d’Heqanakht à Mérisou
 
 **D11 · Témoin localisé.** Le papyrus 22.3.516 du Met, vers 1961–1917 av. J.-C., relie une location de terres à Perhaa aux rations d’un employé. La traduction publiée donne à Nakht un sac d’orge pour le mois et un demi-sac à ses dépendants au premier jour du mois. Les colonnes et les lacunes ont été examinées sur les deux faces. Les quatre vues en définition originale et la notice du musée sont conservées. [Fac-similés et provenance](fonds/D11-heqanakht-lettre-i/README.md) · [Notice du Met](https://www.metmuseum.org/art/collection/search/545445)

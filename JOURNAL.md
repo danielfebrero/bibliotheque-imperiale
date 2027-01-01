@@ -227,3 +227,7 @@ Les volumes 1, 9 et 13 de la série 1 de MS 9518 et une séquence du fonds GRAHA
 ## M10 · Les deux planches mesurées de Manzanar · 1er janvier 2027
 
 Les deux TIFF originaux de HABS CA-2399-B ont été conservés. Les cartouches donnent Zoltan Sugar et le projet de 1994. Le plan et les élévations, puis les coupes et l’ossature, ont été examinés. L’index photographique déjà versé est complété par les planches. Les huit photographies restent à examiner. [Notice M10](fonds/M10-manzanar/README.md) · [P24, OBS-0183](catalogue/observations.csv).
+
+## D02 et D04 · Les lettres de Théon et d’Hilarion · 1er janvier 2027
+
+Les deux vues Digital Bodleian de Théon ont été conservées. Elles montrent la salutation au recto et les traces de l’adresse au verso. Le frontispice de Milligan (1910) a été extrait et comparé à la vue source. Il montre le recto de la lettre d’Hilarion. Le verso reste recherché en image. [D02](fonds/D02-theon/README.md) · [D04](fonds/D04-hilarion-alis/README.md) · [P10 et S14, OBS-0184 et OBS-0185](catalogue/observations.csv).
