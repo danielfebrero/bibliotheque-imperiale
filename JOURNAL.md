@@ -235,3 +235,7 @@ Les deux vues Digital Bodleian de Théon ont été conservées. Elles montrent l
 ## G05 · Les chiffres du diagramme de Nightingale · 1er janvier 2027
 
 Les 96 valeurs de la transcription du tableau II de 1859 concordent avec le CSV déjà collationné en G04. Les 72 taux ont été recalculés. Une erreur d’effectif dans Protovis a été quantifiée pour juillet 1854. Le JSON stdlib est conservé. Le fac-similé complet reste recherché. [Notice et données G05](fonds/G05-nightingale-1859/README.md) · [P15 et S13, OBS-0186 et OBS-0187](catalogue/observations.csv).
+
+## F03 · Deux pages du codex de Dresde sur les éclipses · 1er janvier 2027
+
+Les pages 53 et 54 du codex ont été examinées et copiées dans les JPEG ORIGINAL de la SLUB. L’index relie les pages numérotées aux vues 56 et 57 du PDF. Le motif de D54b a été rapproché de la description épigraphique publiée. [Notice et copies F03](fonds/F03-codex-dresde/README.md) · [P20, OBS-0188](catalogue/observations.csv).
