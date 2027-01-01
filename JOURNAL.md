@@ -197,3 +197,9 @@ Les observations OBS-0167 à OBS-0171 consignent les vérifications, notamment l
 ## Intégration de H07 et vérification de B07 · 17 décembre 2026
 
 Les quatre fichiers de [H07](fonds/H07-wright-kitty-hawk/README.md) concordent avec les tailles, les identifiants Git et les SHA-256 du bordereau. Les trois témoins rejoignent les index du fonds principal. Le registre général reprend P58 et OBS-0172, et précise le contrôle demandé pour le feuillet 8 sous P55. Le ZIP chiffré [B07](collection-personnelle-chiffree/B07/Fersen.zip) restitué depuis `main` est identique à l’exemplaire privé. Le contrôle porte sur les octets publiés et sur l’intégrité du conteneur ZIP.
+
+## M09 · De la gare au premier logement · 1er janvier 2027
+
+Le [dossier de Wałbrzych](fonds/M09-walbrzych-1946/README.md) réunit cinq fascicules d’août 1946. Les cinq articles ont été lus sur les images et les cinq PDF conservés tels que diffusés. *Gazeta Ludowa* annonce dès le 12 août les 157 familles, deux jours avant *Trybuna Dolnośląska*. La mention PAP du 13 aide à comprendre pourquoi plusieurs textes se ressemblent. La cinquième vue de *Wolność* remplace une indication de page incertaine.
+
+Les [observations OBS-0174 à OBS-0177](catalogue/observations.csv) ouvrent P59. La commission du logement de Gorce est la première piste à examiner pour confronter le calendrier d’accueil annoncé aux décisions locales. Les procès-verbaux restent à lire.

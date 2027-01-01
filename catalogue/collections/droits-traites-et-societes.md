@@ -25,6 +25,7 @@
 | M06 | [Cherokee Phoenix · deuxième numéro](../../fonds/M06-cherokee-phoenix-1828-02-28/README.md) | 28 février 1828 | [Notice](https://gahistoricnewspapers.galileo.usg.edu/lccn/sn83020866/1828-02-28/ed-1/) |
 | M07 | [Cherokee Phoenix · troisième numéro](../../fonds/M07-cherokee-phoenix-1828-03-06/README.md) | 6 mars 1828 | [Notice](https://digitalcollections.library.gsu.edu/digital/collection/printed/id/4189) |
 | M08 | [Canada c. Fontaine · arrêt sur les dossiers des pensionnats](../../fonds/M08-arret-fontaine/README.md) | 6 octobre 2017 | [Notice](https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/16797/1/document.do) |
+| M09 | [Les familles de mineurs arrivées de France dans le bassin de Wałbrzych](../../fonds/M09-walbrzych-1946/README.md) | 4–18 août 1946 | [Notice](https://sbc.org.pl/dlibra/publication/edition/466788) |
 
 <!-- catalogue:fin -->
 

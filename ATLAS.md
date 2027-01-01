@@ -69,6 +69,12 @@ Une vérification a été demandée à la BnF le 1er décembre 2026 pour le micr
 
 Le télégramme reçu à Dayton le 17 décembre 1903 porte 57 secondes pour le plus long vol et la signature « Orevelle Wright ». La Library of Congress documente deux erreurs de transmission. Orville Wright donne 59 secondes dans son récit de 1937. Le message entier, son adresse et sa signature ont été lus lors du versement. Les deux photographies ont été examinées avec leurs légendes. Les trois témoins localisés sont conservés en quatre fichiers, dont deux reproductions du télégramme. [Notice H07](fonds/H07-wright-kitty-hawk/README.md) · [Récit d’Orville Wright, 22 janvier 1937](https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-04007/mss46706-04007.pdf#page=4) · [Piste P58 et bordereau historique](catalogue/versements/H07/README.md)
 
+## M09 · Les familles de mineurs arrivées de France à Wałbrzych
+
+**P59 · 1er janvier 2027.** [Cinq numéros de presse polonaise](fonds/M09-walbrzych-1946/README.md) sont conservés sur `main` en cinq PDF institutionnels, 28 vues. Les cinq articles ont été lus. Les notices de la ŚBC et de la MBC signalent le domaine public. Le 4 août 1946, *Pionier* évoque 150 familles dirigées vers Piastowo. Du 12 au 18 août, quatre journaux décrivent 157 familles dans 44 wagons. *Gazeta Robotnicza* mentionne l’agence PAP le 13. Les chiffres cumulés et le nom de la gare varient. L’identité des deux groupes reste indéterminée.
+
+**Recherche ouverte.** Les journaux annoncent un logement le deuxième jour. Pour retrouver une décision locale, consulter d’abord les [procès-verbaux de la commission du logement de Gorce, 84/928/0/1.4/12](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/28461412). Trois notices d’archives ont été examinées. Aucune page des délibérations n’a été lue. [Observations OBS-0174 à OBS-0177](catalogue/observations.csv) · [Manifeste des copies](manifest-fichiers.csv)
+
 ## Périmètre et priorités de recherche
 
 Le premier périmètre couvre les témoins grecs, latins et arabes transmis par des manuscrits, des reliures ou des inventaires, en Méditerranée, en Europe et au Sahel. Le deuxième suit les imprimés et les pièces de procédure des XVIᵉ–XIXᵉ siècles, du Mexique et d’Haïti jusqu’aux dépôts qui les conservent. Le troisième couvre les observations et les enregistrements dont la valeur scientifique dépend aussi du protocole, des dates et du vocabulaire associé. Le registre secondaire ouvre ce périmètre à la Nouvelle-Zélande et au Népal.
@@ -241,6 +247,8 @@ Le [lot J04](fonds/J04-douze-sources-a-acces-encadre/README.md) rejoint le fonds
 Le fac-similé WDL 9672 de la bibliothèque Mamma Haidara (Library of Congress, 2021667260) compte 1 263 972 octets. Son SHA-256 recalculé est `48b71c73631a61d6f506be7eafb462081a65e98f1588beca9ce30942d8f95302`. [Relevé de la collecte initiale](catalogue/integrite-J04.csv) · [Bordereau du versement](fonds/J04-douze-sources-a-acces-encadre/integrite.csv)
 
 ## Preuves de découverte et conservation des copies
+
+Au 1er janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **89 cotes** sur `main`. Les cinq PDF de M09 forment un seul dossier comparatif de 42 466 375 octets de fac-similés.
 
 Au 17 décembre 2026, 88 cotes de `main` ont une copie documentaire dans la version décrite, publique ou vérifiée en collection personnelle. Les entrées D11, I04, I05, I06 et J03 avaient porté le total de 69 à 74. Le versement des contributions N01 à N05 y ajoute cinq cotes et sept fichiers originaux. J04 avait porté ce total à 80. H04, H05, D12, H06, I07, B07, I08 et H07 complètent cet état. Les trois PDF réassemblés de J04 avaient porté à 19 le nombre d’objets documentaires vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
 

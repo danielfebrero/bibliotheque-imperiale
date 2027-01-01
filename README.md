@@ -15,6 +15,8 @@ Le fonds documentaire de Dani rassemble des manuscrits, des imprimés, des archi
 
 Le rapport Apollo-Soyouz est disponible en [PDF de lecture de 140 pages](fonds/G02-apollo-soyouz/NASA-SP-411-lecture.pdf) et sous sa [forme originale distribuée par la NASA](fonds/G02-apollo-soyouz/NASA-SP-411-original.zip). La [notice de la planche d’herbier de Darwin](fonds/P22-herbier-darwin/README.md) relie la cote historique P22 au spécimen de Kew.
 
+[M09 · Les familles de mineurs arrivées de France à Wałbrzych](fonds/M09-walbrzych-1946/README.md) rapproche cinq journaux polonais d’août 1946. Le dossier suit les familles de la gare au logement et distingue les chiffres du convoi des totaux publiés.
+
 ## Repères dans le fonds
 
 Les [dossiers de recherche](catalogue/recherches/README.md) indiquent quels témoins ont une copie dans le fonds. Les sources et les vérifications figurent dans le [registre commun](catalogue/observations.csv).
