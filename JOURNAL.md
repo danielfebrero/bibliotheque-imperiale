@@ -251,3 +251,7 @@ Le PDF pédagogique de la Library of Congress est conservé. Ses douze vues ont 
 ## P46 · Registres pour retrouver le dessin de Hodgson · 1er janvier 2027
 
 La Royal Astronomical Society catalogue le volume des séances ordinaires et le registre des soumissions couvrant novembre 1859. Les notices ont été consultées. L’entrée du 11 novembre et l’agrandissement restent à retrouver. [P46, OBS-0191](catalogue/observations.csv) · [Notice I05](fonds/I05-hodgson-soleil-1859/README.md).
+
+## F03 · Les huit pages des tables d’éclipses · 1er janvier 2027
+
+Les six JPEG du groupe ORIGINAL manquants (pages 51, 52 et 55–58) ont été examinés et copiés intégralement. Ils complètent les pages 53 et 54. On voit la séparation rouge des registres, les nombres en points et barres et des motifs figurés. [Notice F03](fonds/F03-codex-dresde/README.md) · [P20, OBS-0192](catalogue/observations.csv).

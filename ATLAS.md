@@ -169,11 +169,13 @@ Fixer la version par le DOI **10.26008/1912/bco-dmo.765141.6**. Comparer les en-
 
 **Document recherché (S13, OBS-0187).** La légende de la planche de Toronto et un extrait de la page 9 ont été lus. Le fac-similé de l’édition de 1859 (16 pages et trois planches) reste à réunir. L’image du tableau II est signalée à la [vue 21 de l’exemplaire Harvard](https://nrs.lib.harvard.edu/urn-3:hms.count:1177146?n=21), dont l’accès reste à confirmer. La planche NLM et le fichier de données sont conservés sous G05.
 
-### Deux pages des tables d’éclipses du codex de Dresde
+### Les huit pages des tables d’éclipses du codex de Dresde
 
 **F03 · Témoins localisés et conservés (P20, OBS-0188).** Les pages [53](fonds/F03-codex-dresde/page-53-hd.jpg) et [54](fonds/F03-codex-dresde/page-54-hd.jpg) du manuscrit **Mscr.Dresd.R.310** ont été examinées et copiées en JPEG institutionnels de 3 874 × 7 649 px. La page 53 montre des figures entre les séries de signes et de nombres. Le motif de la partie inférieure de la page 54 a été repéré avec une étude qui l’identifie à une éclipse solaire. Les glyphes qui l’entourent restent à transcrire. [Notice, sources et empreintes F03](fonds/F03-codex-dresde/README.md).
 
-**Recherche ouverte.** Les autres pages des tables d’éclipses figurent dans le PDF de F03 et leur localisation est connue. Leurs JPEG de pleine définition restent à verser. L’identification de l’édition du fac-similé Förstemann diffusé en 74 vues reste ouverte. [Index de la numérisation](fonds/F04-dresde-tables-de-venus/index-des-vues-HD.csv).
+**F03 · Série complète en JPEG ORIGINAL (P20, OBS-0192).** Les six JPEG du groupe ORIGINAL manquants (pages 51, 52 et 55–58) ont été examinés et copiés intégralement. Ils complètent les pages 53 et 54. On voit la séparation rouge des registres, les nombres en points et barres et des motifs figurés. Les pages 51 à 58 correspondent aux vues 54 à 61 du PDF. [Notice, sources et empreintes F03](fonds/F03-codex-dresde/README.md) · [Index de la numérisation](fonds/F04-dresde-tables-de-venus/index-des-vues-HD.csv).
+
+**Document recherché.** L’identification de l’édition du fac-similé Förstemann diffusé en 74 vues reste ouverte. Comparer la page de titre, l’imprimeur et la disposition des planches du PDF Förstemann de 74 vues avec les exemplaires institutionnels de 1880 et de 1892. [PDF à identifier](https://commons.wikimedia.org/wiki/File:F%C3%B6rstemann_Dresden_Codex.pdf).
 
 ### Le premier poème du Shījīng dans deux imprimés
 
