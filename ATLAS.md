@@ -147,6 +147,8 @@ Fixer la version par le DOI **10.26008/1912/bco-dmo.765141.6**. Comparer les en-
 
 **D11 · Témoin localisé.** Le papyrus 22.3.516 du Met, vers 1961–1917 av. J.-C., relie une location de terres à Perhaa aux rations d’un employé. La traduction publiée donne à Nakht un sac d’orge pour le mois et un demi-sac à ses dépendants au premier jour du mois. Les colonnes et les lacunes ont été examinées sur les deux faces. Les quatre vues en définition originale et la notice du musée sont conservées. [Fac-similés et provenance](fonds/D11-heqanakht-lettre-i/README.md) · [Notice du Met](https://www.metmuseum.org/art/collection/search/545445)
 
+**D13 · Témoin localisé et conservé.** Les six fragments 22.3.523a–f du Met ont été examinés sur les trois JPEG institutionnels. Deux vues portent une échelle. La description du musée donne des mentions de grain et de comptabilité. Le hiératique reste à collationner. [Fac-similés et provenance](fonds/D13-heqanakht-fragments/README.md) · [Notice du Met](https://www.metmuseum.org/art/collection/search/545452)
+
 ### L’éclat solaire du 1er septembre 1859
 
 | Cote et témoin localisé | Ce qui a été lu | Copie conservée |
@@ -184,7 +186,7 @@ Pour authentifier un exemplaire retrouvé, comparer la page de titre, l’adress
 
 Pour retenir un candidat, relever une cote distincte et un passage qui recouvre les dernières lignes lisibles de WDL 466 puis se poursuit au-delà. Faire comparer le raccord et les variantes par un second lecteur. Conserver les cotes, les transcriptions autorisées et l’argument d’identification, y compris si le rapprochement échoue.
 
-**P47 · Le compte rendu de Perhaa a-t-il été rédigé ?** Au verso de D11, Heqanakht réclame un état écrit des créances recouvrées. Sa demande est lisible en traduction. La réponse éventuelle demeure hypothétique. Les six fragments comptables 22.3.523a–f offrent des noms et des mentions de grain à comparer avant toute identification. [Lettre I du Met](https://www.metmuseum.org/art/collection/search/545445) · [Fragments comptables](https://www.metmuseum.org/art/collection/search/545452)
+**P47 · Le compte rendu de Perhaa a-t-il été rédigé ?** Au verso de D11, Heqanakht réclame un état écrit des créances recouvrées. Sa demande est lisible en traduction. La réponse éventuelle demeure hypothétique. Les six fragments 22.3.523a–f sont localisés et leurs trois vues conservées sous [D13](fonds/D13-heqanakht-fragments/README.md). Le lien avec une éventuelle réponse reste à démontrer par la comparaison des noms, quantités et formulations. [Lettre I du Met](https://www.metmuseum.org/art/collection/search/545445) · [Fragments comptables](https://www.metmuseum.org/art/collection/search/545452)
 
 ## Registre des pistes secondaires
 
@@ -254,7 +256,7 @@ Le fac-similé WDL 9672 de la bibliothèque Mamma Haidara (Library of Congress, 
 
 ## Preuves de découverte et conservation des copies
 
-Au 1er janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **90 cotes** sur `main`. La feuille de légendes de M10 complète le fonds. Les cinq PDF de M09 forment un seul dossier comparatif de 42 466 375 octets de fac-similés.
+Au 1er janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **91 cotes** sur `main`. Les trois vues de D13 s’ajoutent aux copies publiques. La feuille de légendes de M10 complète le fonds. Les cinq PDF de M09 forment un seul dossier comparatif de 42 466 375 octets de fac-similés.
 
 Au 17 décembre 2026, 88 cotes de `main` ont une copie documentaire dans la version décrite, publique ou vérifiée en collection personnelle. Les entrées D11, I04, I05, I06 et J03 avaient porté le total de 69 à 74. Le versement des contributions N01 à N05 y ajoute cinq cotes et sept fichiers originaux. J04 avait porté ce total à 80. H04, H05, D12, H06, I07, B07, I08 et H07 complètent cet état. Les trois PDF réassemblés de J04 avaient porté à 19 le nombre d’objets documentaires vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
 

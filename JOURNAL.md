@@ -207,3 +207,7 @@ Les [observations OBS-0174 à OBS-0177](catalogue/observations.csv) ouvrent P59.
 ## M10 · Le poste de Manzanar · 1er janvier 2027
 
 L’[index photographique HABS CA-2399-B](fonds/M10-manzanar/ca2083cap.pdf), une page lue et conservée, distingue huit vues prises par Brian Grogan à l’été 1994. Les deux planches mesurées et les tirages restent à examiner en fichiers originaux. [Notice M10](fonds/M10-manzanar/README.md) · [P24, OBS-0178](catalogue/observations.csv).
+
+## D13 · Fragments du dossier d’Heqanakht · 1er janvier 2027
+
+Trois JPEG du Met et la notice de l’API conservent les six fragments 22.3.523a–f. Les images ont été examinées. La rédaction et la survie de l’état des créances demandé au verso de la lettre I restent incertaines. [Notice D13](fonds/D13-heqanakht-fragments/README.md) · [P47, OBS-0179](catalogue/observations.csv).

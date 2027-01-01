@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 90 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 91 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -57,6 +57,7 @@ Les 90 unités de l’inventaire principal sont classées par cote. Le titre mè
 | D10 | [Lugano · quatre empreintes de fragments sur une reliure](../fonds/D10-lugano-empreintes/README.md) | XIVᵉ siècle · reliure d’un imprimé de 1588 | [Notice](https://fragmentarium.ms/overview/F-nlzw) |
 | D11 | [Heqanakht à Mérisou · louer des terres à Perhaa](../fonds/D11-heqanakht-lettre-i/README.md) | Vers 1961–1917 av. J.-C. · XIIᵉ dynastie | [Notice](https://www.metmuseum.org/art/collection/search/545445) |
 | D12 | [Papyrus PHerc. Paris. 4, un passage dans deux scans](../fonds/D12-herculanum-pherc-paris-4/README.md) | Antiquité · scans de 2023 et de 2026 | [Notice](https://scrollprize.org/firstscroll) |
+| D13 | [Heqanakht · Six fragments de papyrus comptable](../fonds/D13-heqanakht-fragments/README.md) | Vers 1961–1917 av. J.-C. (datation du Met) | [Notice](https://www.metmuseum.org/art/collection/search/545452) |
 
 ## E
 
