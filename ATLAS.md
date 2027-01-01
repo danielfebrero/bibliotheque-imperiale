@@ -163,6 +163,12 @@ Fixer la version par le DOI **10.26008/1912/bco-dmo.765141.6**. Comparer les en-
 
 **D04 · Témoin localisé et document recherché (S14, OBS-0185).** Le [frontispice de George Milligan (1910)](fonds/D04-hilarion-alis/milligan-frontispice-10.pdf) montre le recto de **P.Oxy. IV 744**, original conservé à la Thomas Fisher Rare Book Library, **MS. Col. 175, M3 75**. La légende a été lue, la salutation et la date repérées avec l’édition et la page copiée en PDF. Une vue du verso reste recherchée. [Notice D04](fonds/D04-hilarion-alis/README.md).
 
+### Le tableau derrière le diagramme de Nightingale
+
+**G04 et G05 · Témoins localisés (P15, OBS-0186).** Le [tableau de 1858](fonds/G04-nightingale-tableau/README.md) et la [transcription moderne du tableau II de 1859](fonds/G05-nightingale-1859/tableau-ii-1859-stdlib.json) concordent sur 24 mois. Les 96 valeurs d’effectifs et de décès coïncident et les 72 taux ont été recalculés. Pour juillet 1854, la reprise Protovis donne 28 772 personnes, contre 28 722 dans les deux séries contrôlées. Avec 359 décès par maladie, cela donne 149,7 ou 150,0 pour mille annualisés, selon l’effectif. [Notice et rapprochement](fonds/G05-nightingale-1859/README.md).
+
+**Document recherché (S13, OBS-0187).** La légende de la planche de Toronto et un extrait de la page 9 ont été lus. Le fac-similé de l’édition de 1859 (16 pages et trois planches) reste à réunir. L’image du tableau II est signalée à la [vue 21 de l’exemplaire Harvard](https://nrs.lib.harvard.edu/urn-3:hms.count:1177146?n=21), dont l’accès reste à confirmer. La planche NLM et le fichier de données sont conservés sous G05.
+
 ### La lettre d’Heqanakht à Mérisou
 
 **D11 · Témoin localisé.** Le papyrus 22.3.516 du Met, vers 1961–1917 av. J.-C., relie une location de terres à Perhaa aux rations d’un employé. La traduction publiée donne à Nakht un sac d’orge pour le mois et un demi-sac à ses dépendants au premier jour du mois. Les colonnes et les lacunes ont été examinées sur les deux faces. Les quatre vues en définition originale et la notice du musée sont conservées. [Fac-similés et provenance](fonds/D11-heqanakht-lettre-i/README.md) · [Notice du Met](https://www.metmuseum.org/art/collection/search/545445)

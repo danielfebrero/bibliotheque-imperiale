@@ -231,3 +231,7 @@ Les deux TIFF originaux de HABS CA-2399-B ont été conservés. Les cartouches d
 ## D02 et D04 · Les lettres de Théon et d’Hilarion · 1er janvier 2027
 
 Les deux vues Digital Bodleian de Théon ont été conservées. Elles montrent la salutation au recto et les traces de l’adresse au verso. Le frontispice de Milligan (1910) a été extrait et comparé à la vue source. Il montre le recto de la lettre d’Hilarion. Le verso reste recherché en image. [D02](fonds/D02-theon/README.md) · [D04](fonds/D04-hilarion-alis/README.md) · [P10 et S14, OBS-0184 et OBS-0185](catalogue/observations.csv).
+
+## G05 · Les chiffres du diagramme de Nightingale · 1er janvier 2027
+
+Les 96 valeurs de la transcription du tableau II de 1859 concordent avec le CSV déjà collationné en G04. Les 72 taux ont été recalculés. Une erreur d’effectif dans Protovis a été quantifiée pour juillet 1854. Le JSON stdlib est conservé. Le fac-similé complet reste recherché. [Notice et données G05](fonds/G05-nightingale-1859/README.md) · [P15 et S13, OBS-0186 et OBS-0187](catalogue/observations.csv).

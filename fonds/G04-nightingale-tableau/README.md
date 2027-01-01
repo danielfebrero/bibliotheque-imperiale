@@ -23,3 +23,8 @@ L’effectif estimé pour janvier 1855 est de 32 393. Le taux de 1 022,8 pour mi
 Page 315 complète dans le JPEG de diffusion IIIF, 2 309 × 3 947 px, 884 094 octets. Crédit · Wellcome Collection. Marque de domaine public. [Fichier institutionnel](https://iiif.wellcomecollection.org/image/b20387118_0527.jp2/full/full/0/default.jpg) · [Manifeste IIIF du volume](https://iiif.wellcomecollection.org/presentation/v2/b20387118)
 
 SHA-256 · `2197a814a25d51a7c26fbd2619bf46fc852b833d12ef029dcc1ba7d3417bf2c6`.
+
+
+## Comparaison avec la transcription du tableau II de 1859
+
+Les 24 mois, 96 valeurs et 72 taux recalculés concordent avec le CSV G01. Le JSON moderne est conservé sous [G05](../G05-nightingale-1859/tableau-ii-1859-stdlib.json). L’image du tableau II de 1859 reste à lire sur l’exemplaire Harvard. [Notice et comparaison des transcriptions](../G05-nightingale-1859/README.md).
