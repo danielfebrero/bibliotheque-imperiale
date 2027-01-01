@@ -175,6 +175,12 @@ Fixer la version par le DOI **10.26008/1912/bco-dmo.765141.6**. Comparer les en-
 
 **Recherche ouverte.** Les autres pages des tables d’éclipses figurent dans le PDF de F03 et leur localisation est connue. Leurs JPEG de pleine définition restent à verser. L’identification de l’édition du fac-similé Förstemann diffusé en 74 vues reste ouverte. [Index de la numérisation](fonds/F04-dresde-tables-de-venus/index-des-vues-HD.csv).
 
+### Le premier poème du Shījīng dans deux imprimés
+
+**D03 · Témoins localisés et conservés (P11, OBS-0189).** Les quatre premiers vers de **關雎** ont été lus sur un [imprimé Ming daté de 1568](fonds/D03-shijing/ming-1568-46.pdf) et dans l’[édition de James Legge](fonds/D03-shijing/legge-1871-guan-ju.pdf), datée de 1871 par sa page de titre. Les deux textes donnent 逑. La glose Ming mentionne aussi 仇. Le corpus moderne simplifie 關 et 鳩. La date 1893 inscrite dans la notice Internet Archive est documentée avec la date imprimée. [Notice et empreintes D03](fonds/D03-shijing/README.md).
+
+La double page Ming et la page de titre suivie des pages imprimées 1–4 de Legge ont été copiées sous forme d’extraits PDF. La suite de l’ode sur l’imprimé Ming reste à collationner.
+
 ### La lettre d’Heqanakht à Mérisou
 
 **D11 · Témoin localisé.** Le papyrus 22.3.516 du Met, vers 1961–1917 av. J.-C., relie une location de terres à Perhaa aux rations d’un employé. La traduction publiée donne à Nakht un sac d’orge pour le mois et un demi-sac à ses dépendants au premier jour du mois. Les colonnes et les lacunes ont été examinées sur les deux faces. Les quatre vues en définition originale et la notice du musée sont conservées. [Fac-similés et provenance](fonds/D11-heqanakht-lettre-i/README.md) · [Notice du Met](https://www.metmuseum.org/art/collection/search/545445)

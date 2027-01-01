@@ -239,3 +239,7 @@ Les 96 valeurs de la transcription du tableau II de 1859 concordent avec le CSV 
 ## F03 · Deux pages du codex de Dresde sur les éclipses · 1er janvier 2027
 
 Les pages 53 et 54 du codex ont été examinées et copiées dans les JPEG ORIGINAL de la SLUB. L’index relie les pages numérotées aux vues 56 et 57 du PDF. Le motif de D54b a été rapproché de la description épigraphique publiée. [Notice et copies F03](fonds/F03-codex-dresde/README.md) · [P20, OBS-0188](catalogue/observations.csv).
+
+## D03 · Les premiers vers du Shījīng · 1er janvier 2027
+
+Quatre vers de 關雎 alignés entre le témoin Ming, Legge et le JSON simplifié. Deux fac-similés partiels ont été conservés. La date de Legge imprimée à la page de titre (1871) est documentée avec celle de la notice Internet Archive (1893). [Notices et copies D03](fonds/D03-shijing/README.md) · [P11, OBS-0189](catalogue/observations.csv).
