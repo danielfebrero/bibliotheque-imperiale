@@ -63,6 +63,8 @@ Le dossier [H05](fonds/H05-trompe-rancie/README.md) réunit la planche VII de la
 | [B07 · Marie-Antoinette à Fersen, la lettre caviardée du 4 janvier 1792](fonds/B07-marie-antoinette-fersen/README.md) | La lettre et les cartes élémentaires se consultent en clair. Le montage complet des cinq lignes est aussi conservé dans la collection personnelle chiffrée. |
 | [I08 · La descente de Huygens sur Titan en trois photographies](fonds/I08-huygens-titan/README.md) | Trois photographies DISR suivent la descente de 16,2 km jusqu’au sol. Un triptyque les réunit sur une page. |
 
+**H06 · P54, OBS-0196.** Les cinq images signalées pour **57.51.23**, objet **451402** au Met, montrent la face illustrée. La seconde photographie conservée, [DT459](fonds/H06-automates-al-jazari/horloge-elephant-DT459.jpg), laisse davantage apparaître les bords du papier et le fond du montage. Le verso reste recherché. Le Smithsonian localise et distingue les deux faces de son feuillet **F1942.10**, dont le verso illustré a été examiné comme témoin de comparaison. [Notice H06](fonds/H06-automates-al-jazari/README.md).
+
 Une vérification a été demandée à la BnF le 1er décembre 2026 pour le microfilm MFILM SG WC-1011 et, si nécessaire, le montage original SG WC-1011. L’existence d’un tirage distinct numéroté 8 reste incertaine. [Notice I07](fonds/I07-tete-rousse-1892/README.md)
 
 ## H07 · Les quatre vols de Kitty Hawk
