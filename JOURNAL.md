@@ -247,3 +247,7 @@ Quatre vers de 關雎 alignés entre le témoin Ming, Legge et le JSON simplifi�
 ## J02 · Les douze vues de la mappemonde de Waldseemüller · 1er janvier 2027
 
 Le PDF pédagogique de la Library of Congress est conservé. Ses douze vues ont été reliées à leurs positions, et AMERICA a été lu sur la vue 3. Le verso de la feuille supérieure gauche documenté au catalogue reste à localiser en image. [Notice et copies J02](fonds/J02-waldseemuller-1507/README.md) · [P19, OBS-0190](catalogue/observations.csv).
+
+## P46 · Registres pour retrouver le dessin de Hodgson · 1er janvier 2027
+
+La Royal Astronomical Society catalogue le volume des séances ordinaires et le registre des soumissions couvrant novembre 1859. Les notices ont été consultées. L’entrée du 11 novembre et l’agrandissement restent à retrouver. [P46, OBS-0191](catalogue/observations.csv) · [Notice I05](fonds/I05-hodgson-soleil-1859/README.md).

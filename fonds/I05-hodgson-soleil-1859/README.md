@@ -7,3 +7,11 @@
 **P46 · Diagramme de Hodgson.** L’auteur distingue son croquis rapide du dessin agrandi. Une note au bas de la page 16 précise que l’agrandissement avait été exposé et pouvait alors être vu dans les locaux de la Société. Le dessin reste recherché. Sa survie matérielle est inconnue. Vérifier les listes d’objets exposés à la séance du 11 novembre 1859 et l’inventaire des dessins de la Royal Astronomical Society. Relever le support, les dimensions et une cote actuelle avant de lui attribuer une image. Cette priorité porte sur le dessin, distinct du compte rendu imprimé conservé.
 
 La sauvegarde du lot `I04-I05` est disponible dans la [Collection personnelle chiffrée](../../collection-personnelle-chiffree/README.md).
+
+## P46 · Registres de la séance du 11 novembre 1859
+
+Le catalogue de la Royal Astronomical Society localise les procès-verbaux des séances ordinaires de mars 1842 à mars 1865 (**RAS Papers 7, vol. 3**) et le registre des articles soumis d’avril 1859 à mars 1877 (**RAS Papers 16, vol. 4**). Les dates couvrent la séance du 11 novembre 1859. Les notices ont été lues. L’entrée de séance, un éventuel dépôt ou retour du dessin et la survie du dessin restent à établir. [Catalogue des RAS Papers](https://ras.ac.uk/library/about-the-library/papers-1)
+
+Le catalogue de la correspondance générale de Hodgson passe de 1855 à 1860. Le volume **RAS Additional Manuscripts 69**, qui contient notamment cinq lettres de Carrington de 1862–1863, est une piste secondaire. Les lettres n’ont pas été lues. [Correspondance générale](https://ras.ac.uk/library/about-the-library/letters-damoiseau-kupffer) · [Volume coté Add. MS 69](https://ras.ac.uk/library/about-the-library/mss-misc).
+
+Vérifier d’abord le procès-verbal et le registre des soumissions. Relever le folio et toute mention de dépôt, restitution ou renvoi vers un dessin coté. L’agrandissement et le croquis initial demeurent deux objets distincts. Aucune nouvelle copie du dessin ni des registres n’a été obtenue. [Observation OBS-0191](../../catalogue/observations.csv).
