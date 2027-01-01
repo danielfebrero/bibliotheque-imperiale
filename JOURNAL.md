@@ -271,3 +271,7 @@ La page 7 de *Trybuna Tygodnia* du 15 février 1948 a été localisée et consul
 ## H06 · L’horloge à l’éléphant, autre photographie du Met · 1er janvier 2027
 
 DT459 donne un second cadrage de la face illustrée, avec ses bords et son fond de montage. Les cinq images du Met ont été vérifiées. Le verso reste à retrouver. [Notice H06](fonds/H06-automates-al-jazari/README.md) · [P54, OBS-0196](catalogue/observations.csv).
+
+## F02 · Vues de la feuille du Stomachion · 2 janvier 2027
+
+Le composite 177r–172v et le montage de la photographie historique de 172v sont conservés en JPEG réassemblables. Les planches de l’édition situent le début du fragment à la colonne 2 de 177r. [Notice F02](fonds/F02-stomachion/README.md) · [P14, OBS-0197](catalogue/observations.csv).
