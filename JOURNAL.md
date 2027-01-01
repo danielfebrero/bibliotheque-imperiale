@@ -219,3 +219,7 @@ La date 822 Śaka (900 apr. J.-C.) est retenue pour le catalogue. La ligne 1 des
 ## I01 · Changement de station de CO₂ · 1er janvier 2027
 
 Cinq fichiers NOAA conservés en plus de l’export mensuel de novembre. Comparaison des dates et des moyennes journalières de juillet 2023. Sur les 21 valeurs publiées par Trends, quatre correspondent à MKO et dix-sept à MLO. [Notice et copies](fonds/I01-mauna-loa/README.md) · [P18, OBS-0181](catalogue/observations.csv).
+
+## P39 · Repères dans les dossiers du procès Mabo · 1er janvier 2027
+
+Les volumes 1, 9 et 13 de la série 1 de MS 9518 et une séquence du fonds GRAHAM_T001 ont été identifiés sur inventaire. Les versions de l’acte de 1982 et les conditions d’accès aux pièces restent à vérifier auprès des dépositaires. [Fiche P39, OBS-0182](catalogue/recherches/mabo.md).

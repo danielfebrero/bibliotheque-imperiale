@@ -213,6 +213,12 @@ Pour retenir un candidat, relever une cote distincte et un passage qui recouvre 
 | **P46 · Diagramme de Hodgson** · Dessin exposé en 1859, localisation actuelle inconnue. | Vérifier les pièces présentées à la séance du 11 novembre et les catalogues de dessins. [Source imprimée](https://doi.org/10.1093/mnras/20.1.15a) | Relever la cote, le support et les annotations. [I05](fonds/I05-hodgson-soleil-1859/README.md) |
 | **P47 · Compte rendu de Perhaa** · Existence incertaine. | Contrôler les mentions de personnes et de créances dans les fragments du même dépôt. [22.3.523a–f](https://www.metmuseum.org/art/collection/search/545452) | Conserver la distinction entre la demande au verso du papyrus et un éventuel document en réponse. [D11](fonds/D11-heqanakht-lettre-i/README.md) |
 
+### Le dossier du procès Mabo
+
+**P39 · Pièces localisées sur inventaire.** Le fonds **MS 9518** de la National Library of Australia signale le *Plaintiffs’ statement of Facts* au [volume 1](https://nla.gov.au/nla.obj-224077217/findingaid#nla-obj-224077351) et les actes de procédure de 1982–1987 au [volume 9](https://nla.gov.au/nla.obj-224077217/findingaid#nla-obj-224077593). Son catalogue d’exposition atteste un *Statement of Claim* daté de 1982. L’exemplaire déposé et la version exposée restent à apparier. Les [cartes du volume 13, item 1x](https://nla.gov.au/nla.obj-224077217/findingaid#nla-obj-224079994) ont une référence propre.
+
+Le guide **GRAHAM_T001** de l’AIATSIS décrit une séquence où Eddie Koiki Mabo montre une carte à un avocat des demandeurs à **00:00:21**, cote **DAC0000256_0003 / DPM0000256_0003**. Les deux inventaires et la notice d’exposition ont été examinés. Les pièces et les images restent à consulter. [Guide AIATSIS, p. 13](https://aiatsis.gov.au/sites/default/files/catalogue_resources/graham_t001_land_bilong_islanders.pdf#page=13) · [Fiche de recherche et OBS-0182](catalogue/recherches/mabo.md)
+
 ## Copies reclassées sur main · 1er décembre 2026
 
 Ces douze notices décrivent des témoins localisés. C11, D09, I03, K02 et M08 reçoivent une cote pour des fichiers conservés depuis le 30 novembre. Les six textes L01 à L06 et la planche P22 gardent leurs cotes. Les dates, les crédits et les conditions de réutilisation figurent dans chaque notice.
