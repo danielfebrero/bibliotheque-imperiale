@@ -81,6 +81,8 @@ Le télégramme reçu à Dayton le 17 décembre 1903 porte 57 secondes pour le p
 
 **Témoins localisés et conservés (P24, OBS-0183).** Les deux planches mesurées de Zoltan Sugar pour le projet de 1994 ont été examinées et copiées en TIFF source. La [première planche](fonds/M10-manzanar/00001a.tif) donne le plan et quatre élévations du poste avec les portes d’entrée. La [seconde](fonds/M10-manzanar/00002a.tif) montre l’ossature de toiture, le plan de plafond et deux coupes. Les cartouches et ces vues ont été lus. [Notice M10 et empreintes](fonds/M10-manzanar/README.md).
 
+**Témoin de comparaison localisé et conservé (P24, OBS-0194).** Les numérisations du négatif et du tirage d’Ansel Adams, [1943], **Library of Congress 2002695960**, montrent l’enseigne de Manzanar, le poste maçonné, une automobile et les montagnes. Les deux TIFF intégraux sont conservés par fragments. La légende CA-2399-B-1 indique que Brian Grogan a repris le cadrage d’une photographie d’Adams en 1994. L’enseigne, le poste et le paysage de la photographie de 1943 permettent le rapprochement. L’identification précise du modèle de Grogan reste à vérifier sur la vue de 1994 ou dans sa référence imprimée. [Photographie](https://www.loc.gov/item/2002695960/) · [Notice M10 et empreintes](fonds/M10-manzanar/README.md).
+
 **Documents recherchés (P24, OBS-0178 et OBS-0183).** Les huit photographies, attestées par la notice du poste, restent à examiner dans leurs fichiers individuels. La notice institutionnelle du [relevé général, CA-2399](https://www.loc.gov/item/ca1969/) décrit un dossier distinct.
 
 ## Périmètre et priorités de recherche

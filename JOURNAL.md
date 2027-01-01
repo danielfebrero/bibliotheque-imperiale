@@ -259,3 +259,7 @@ Les six JPEG du groupe ORIGINAL manquants (pages 51, 52 et 55–58) ont été ex
 ## P20 · Provenance du PDF Förstemann de 74 vues · 1er janvier 2027
 
 Les PDF FAMSI et Wikimedia concordent octet pour octet. Trois planches publiées par la SLUB servent de comparaison. La page de titre de l’exemplaire imprimé reste recherchée. [Notice F03](fonds/F03-codex-dresde/README.md) · [P20, OBS-0193](catalogue/observations.csv).
+
+## M10 · L’entrée de Manzanar photographiée en 1943 · 1er janvier 2027
+
+Les numérisations du négatif et du tirage d’Ansel Adams sont conservées en TIFF source, avec deux JPEG de consultation. La légende de Grogan en fait un point de comparaison avec le relevé de 1994. [Notice M10](fonds/M10-manzanar/README.md) · [P24, OBS-0194](catalogue/observations.csv).

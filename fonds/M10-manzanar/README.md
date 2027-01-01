@@ -25,3 +25,20 @@ Les deux TIFF bitonaux de la Library of Congress, à 400 ppp, ont été copiés 
 ## Documents recherchés
 
 Les huit photographies restent à examiner comme fichiers individuels. La notice les atteste et la feuille de légendes reste conservée. Le [relevé général HABS CA-2399](https://www.loc.gov/item/ca1969/), contrôle `ca1969`, est un dossier distinct, localisé sur notice. Piste **P24**, observations **OBS-0178** et **OBS-0183**.
+
+## P24 · L’entrée de Manzanar en 1943, photographiée par Ansel Adams
+
+**Témoin localisé.** Ansel Adams, *Entrance to Manzanar, Manzanar Relocation Center*, [1943], **Library of Congress, Prints and Photographs Division, 2002695960**. Cette photographie rejoint, à titre de comparaison, le dossier **M10** sur `main`. Les identifiants **LC-DIG-ppprs-00226** (négatif) et **LC-DIG-ppprs-00286** (tirage) désignent deux numérisations d’une même prise de vue. [Notice Adams](https://www.loc.gov/item/2002695960/).
+
+**Ce qui a été examiné.** Le panneau de bois « MANZANAR WAR RELOCATION CENTER » est lisible à droite au premier plan. Le poste maçonné et une automobile sont à gauche, avec les montagnes en arrière-plan. Le fichier du négatif montre la bordure et le repère 3-M-28. Le tirage montre le même cadrage avec des noirs plus denses et sa marge blanche.
+
+**Rapprochement.** La légende CA-2399-B-1 indique que Brian Grogan a repris le cadrage d’une photographie d’Adams en 1994. L’enseigne, le poste et le paysage de la photographie de 1943 permettent le rapprochement. L’identification précise du modèle de Grogan reste à vérifier sur la vue de 1994 ou dans sa référence imprimée. [Légendes HABS](https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca2000/ca2083/data/ca2083cap.pdf).
+
+**Copie et droits.** Les deux TIFF institutionnels ont été décodés et copiés intégralement, sans conversion. Les deux JPEG de consultation diffusés par la LOC sont également conservés. Crédit · Ansel Adams, Library of Congress, Prints and Photographs Division, Ansel Adams’s Photographs of Japanese-American Internment at Manzanar. La notice indique qu’aucune restriction de publication n’est connue. Le guide de la Library of Congress précise que le photographe a dédié au public les droits sur cette collection. [Droits de la collection Adams](https://guides.loc.gov/military-photographs/selected-collections/world-war-ii).
+
+| Numérisation | Aperçu | Original institutionnel | Octets du TIFF | SHA-256 du TIFF réassemblé |
+| --- | --- | --- | ---: | --- |
+| Négatif original · LC-DIG-ppprs-00226 | [JPEG](00226v.jpg) | [TIFF 5 120 × 3 643 px](https://tile.loc.gov/storage-services/master/pnp/ppprs/00200/00226u.tif) | 18654884 | `c321784caf75c713d80e43832a06dc5dbaacf8f23755fbd759cb889a8a310186` |
+| Tirage original · LC-DIG-ppprs-00286 | [JPEG](00286v.jpg) | [TIFF 5 120 × 3 773 px](https://tile.loc.gov/storage-services/master/pnp/ppprs/00200/00286u.tif) | 19320572 | `127832a89ef6274f0e2e93e3f696143c1eecdcacdd532a0618e38b1cc4a846e1` |
+
+**Restitution des TIFF.** Concaténer les cinq fragments `00226u.tif.part-01` à `00226u.tif.part-05` dans cet ordre pour le négatif, puis les cinq fragments `00286u.tif.part-01` à `00286u.tif.part-05` pour le tirage. Comparer les empreintes du tableau et celles des fragments dans le manifeste global. [Registre des réassemblages](../../catalogue/reassemblages.csv) · [P24, OBS-0194](../../catalogue/observations.csv).
