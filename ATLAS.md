@@ -181,6 +181,12 @@ Fixer la version par le DOI **10.26008/1912/bco-dmo.765141.6**. Comparer les en-
 
 La double page Ming et la page de titre suivie des pages imprimées 1–4 de Legge ont été copiées sous forme d’extraits PDF. La suite de l’ode sur l’imprimé Ming reste à collationner.
 
+### Les douze vues de la mappemonde de Waldseemüller
+
+**J02 · Témoins localisés et conservés (P19, OBS-0190).** La Library of Congress, Geography and Map Division, conserve l’exemplaire de 1507 **G3200 1507 .W3**, **LCCN 2003626426**. Les douze vues numérotées du recto ont été examinées et reliées à leur position sur l’assemblage. Le nom **AMERICA** se lit sur la vue 3, en bas à gauche. Le [PDF institutionnel](fonds/J02-waldseemuller-1507/analyzing-maps-loc.pdf) et l’[index des douze vues](fonds/J02-waldseemuller-1507/index-des-douze-feuilles.csv) complètent l’assemblage conservé.
+
+**Document recherché.** Le catalogue atteste deux cachets au dos de la feuille supérieure gauche. Une photographie consultable de ce verso reste à confirmer. [Notice, sources et empreintes J02](fonds/J02-waldseemuller-1507/README.md).
+
 ### La lettre d’Heqanakht à Mérisou
 
 **D11 · Témoin localisé.** Le papyrus 22.3.516 du Met, vers 1961–1917 av. J.-C., relie une location de terres à Perhaa aux rations d’un employé. La traduction publiée donne à Nakht un sac d’orge pour le mois et un demi-sac à ses dépendants au premier jour du mois. Les colonnes et les lacunes ont été examinées sur les deux faces. Les quatre vues en définition originale et la notice du musée sont conservées. [Fac-similés et provenance](fonds/D11-heqanakht-lettre-i/README.md) · [Notice du Met](https://www.metmuseum.org/art/collection/search/545445)

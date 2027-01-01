@@ -243,3 +243,7 @@ Les pages 53 et 54 du codex ont été examinées et copiées dans les JPEG ORIGI
 ## D03 · Les premiers vers du Shījīng · 1er janvier 2027
 
 Quatre vers de 關雎 alignés entre le témoin Ming, Legge et le JSON simplifié. Deux fac-similés partiels ont été conservés. La date de Legge imprimée à la page de titre (1871) est documentée avec celle de la notice Internet Archive (1893). [Notices et copies D03](fonds/D03-shijing/README.md) · [P11, OBS-0189](catalogue/observations.csv).
+
+## J02 · Les douze vues de la mappemonde de Waldseemüller · 1er janvier 2027
+
+Le PDF pédagogique de la Library of Congress est conservé. Ses douze vues ont été reliées à leurs positions, et AMERICA a été lu sur la vue 3. Le verso de la feuille supérieure gauche documenté au catalogue reste à localiser en image. [Notice et copies J02](fonds/J02-waldseemuller-1507/README.md) · [P19, OBS-0190](catalogue/observations.csv).
