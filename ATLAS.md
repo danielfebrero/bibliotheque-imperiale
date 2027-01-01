@@ -143,6 +143,12 @@ Identifier le JPEG de WDL 466 dans la séquence en comparant la mise en page et 
 
 Faire transcrire séparément F1 à F3 par deux lecteurs, en indiquant l’orientation et les lettres douteuses. Chercher une suite distinctive dans une édition, puis éprouver la proposition sur une deuxième suite lisible. F4, presque masquée par de la colle et une étiquette, peut rester illisible. Garder la vue entière, les coordonnées des détails et chaque transcription datée. La vue entière et le manifeste IIIF sont désormais conservés sous [D10 · Empreintes de Lugano](fonds/D10-lugano-empreintes/README.md). L’image a été ouverte, sa taille et son empreinte contrôlées. Le texte reste à identifier. Les droits de la description savante se vérifient séparément. [Conditions de Fragmentarium](https://fragmentarium.ms/pages/terms)
 
+### La série de CO₂ entre Maunakea et Mauna Loa
+
+**I01 · Témoins localisés, P18 · OBS-0181.** Les deux produits NOAA permettent d’attribuer les 21 moyennes quotidiennes publiées de juillet 2023. Quatre correspondent à Maunakea (MKO), du 1 au 4, et dix-sept à Mauna Loa (MLO), à partir du 8. Le journal du producteur date la reprise à Mauna Loa du 5 juillet. Le fichier de cette station signale les 5–7 comme journées sans moyenne valide. [Journal NOAA](https://gml.noaa.gov/ccgg/trends/trends_log.html) · [Notice I01 et copies](fonds/I01-mauna-loa/README.md)
+
+Les cinq nouveaux fichiers préservent les deux séries de station et les exports Trends. Les données journalières de la transition, leurs drapeaux et les valeurs mensuelles de part et d’autre ont été examinés. Les journaux instrumentaux restent recherchés. [Série journalière Trends](fonds/I01-mauna-loa/co2_daily_mlo.csv) · [Série MKO](fonds/I01-mauna-loa/co2_mko_surface-insitu_1_ccgg_DailyData.txt)
+
 ### Observations de plancton dans l’Atlantique Nord-Ouest
 
 La version 6 du jeu **BCO-DMO 765141** rassemble des observations de phytoplancton et de zooplancton de 1958 à 2022. Le producteur publie le fichier de données et la table de référence des taxons sous **CC BY 4.0**. Le versement du 30 novembre comprend le CSV compressé et la table des taxons. [I03 · Données du plancton](fonds/I03-plancton-cpr/README.md). [Notice, protocole et fichiers](https://www.bco-dmo.org/dataset/765141) · [Copie et inventaire](https://github.com/danielfebrero/bibliotheque-imperiale/blob/51db51d995a6d4cbbdfdaf840bfd32379f74be08/fonds/sauvetage-numerique-2026-11-30/09-plancton/README.md)

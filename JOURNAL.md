@@ -215,3 +215,7 @@ Trois JPEG du Met et la notice de l’API conservent les six fragments 22.3.523a
 ## E01 · La date de Laguna · 1er janvier 2027
 
 La date 822 Śaka (900 apr. J.-C.) est retenue pour le catalogue. La ligne 1 des deux états DHARMA, Postma et le National Museum convergent. Le titre 820 Śaka est documenté. Le XML IDENK N. 457 et une photographie originale rejoignent la copie de l’ancien XML. La photographie a été examinée et la lecture indépendante des chiffres gravés reste ouverte. [Notice E01](fonds/E01-laguna/README.md) · [P12, OBS-0180](catalogue/observations.csv).
+
+## I01 · Changement de station de CO₂ · 1er janvier 2027
+
+Cinq fichiers NOAA conservés en plus de l’export mensuel de novembre. Comparaison des dates et des moyennes journalières de juillet 2023. Sur les 21 valeurs publiées par Trends, quatre correspondent à MKO et dix-sept à MLO. [Notice et copies](fonds/I01-mauna-loa/README.md) · [P18, OBS-0181](catalogue/observations.csv).
