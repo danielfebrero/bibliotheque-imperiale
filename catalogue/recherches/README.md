@@ -39,6 +39,7 @@ Ces fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre les f
 | P39 | [Pièces du procès Mabo, Australie](mabo.md) | Fonds Keon-Cohen localisé. Inventaire et description de la décision consultés. Pièces de procédure à examiner. |
 | P38 | [Registres et rapports de la DDS, Tchad](habre-dds.md) | Copies de pièces attestées. Jugement public consulté. L’emplacement de la série intégrale reste à établir. |
 | P43 | [The Prison Letters of Nelson Mandela, édition de 2018](mandela.md) | Édition localisée. Notice consultée et extrait audio identifié. Les originaux des lettres restent à repérer pièce par pièce. |
+| P60 | [Le puits Witold à Gorce dans un reportage de 1948](witold-gorce-1948.md) | Page 7 consultée, métadonnées conservées. Fonds Victoria 84/606/0 identifié. Registres précis de 1946 recherchés. |
 
 ## Inventions et informatique
 

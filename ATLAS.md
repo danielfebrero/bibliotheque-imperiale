@@ -75,6 +75,12 @@ Le télégramme reçu à Dayton le 17 décembre 1903 porte 57 secondes pour le p
 
 **Recherche ouverte.** Les journaux annoncent un logement le deuxième jour. Pour retrouver une décision locale, consulter d’abord les [procès-verbaux de la commission du logement de Gorce, 84/928/0/1.4/12](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/28461412). Trois notices d’archives ont été examinées. Aucune page des délibérations n’a été lue. [Observations OBS-0174 à OBS-0177](catalogue/observations.csv) · [Manifeste des copies](manifest-fichiers.csv)
 
+## P60 · Le puits Witold à Gorce dans un reportage de 1948
+
+**Témoin localisé et consulté (OBS-0195).** Mieczysław Derbień, « Odzyskani ludzie », illustrations de Michał Gierszgał, *Trybuna Tygodnia*, n° 7, 15 février 1948, p. 7 (vue PDF 6). La date a été lue en une et le passage consacré à Gorce sur le fac-similé de la page 7. La notice indique Polskapresse et la licence affiche une diffusion dans la bibliothèque numérique. Le dossier contient les métadonnées et liens du témoin. [Notice ŚBC](https://sbc.org.pl/dlibra/publication/105244/edition/99049/trybuna-tygodnia-1948-nr-7) · [Fac-similé, vue 6](https://sbc.org.pl/Content/99049/PDF/99049.pdf#page=6).
+
+**Documents recherchés.** Les Archives d’État à Kamieniec Ząbkowicki cataloguent le fonds **84/606/0** de la mine Victoria (1945–1993), qui comporte une description du service du personnel. Aucun registre nominatif de 1946 ni dossier de logement du puits n’a été localisé à la cote. Le livre commémoratif de 1945 est signalé au puits Witold. La notice reste à obtenir. [Fonds Victoria](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/85262) · [Fiche P60 et références de comparaison](catalogue/recherches/witold-gorce-1948.md).
+
 ## M10 · Le poste de police militaire de Manzanar
 
 **Témoin localisé et conservé.** La [feuille de légendes HABS CA-2399-B](fonds/M10-manzanar/ca2083cap.pdf) est déposée en entier, une page lue. Elle décrit huit vues de Brian Grogan prises à l’été 1994, dont le poste, l’ancienne enseigne d’entrée et la route. Le dépositaire est la Library of Congress, Prints and Photographs Division. La [référence ca2083](https://www.loc.gov/resource/hhh.ca2083.sheet/?st=pdf) identifie le poste. [Notice M10](fonds/M10-manzanar/README.md).

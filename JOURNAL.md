@@ -263,3 +263,7 @@ Les PDF FAMSI et Wikimedia concordent octet pour octet. Trois planches publiées
 ## M10 · L’entrée de Manzanar photographiée en 1943 · 1er janvier 2027
 
 Les numérisations du négatif et du tirage d’Ansel Adams sont conservées en TIFF source, avec deux JPEG de consultation. La légende de Grogan en fait un point de comparaison avec le relevé de 1994. [Notice M10](fonds/M10-manzanar/README.md) · [P24, OBS-0194](catalogue/observations.csv).
+
+## P60 · Gorce et le puits Witold · 1er janvier 2027
+
+La page 7 de *Trybuna Tygodnia* du 15 février 1948 a été localisée et consultée. Le fonds Victoria, 84/606/0, et deux notices d’unités ont été vérifiés. [Fiche P60](catalogue/recherches/witold-gorce-1948.md) · [Observation OBS-0195](catalogue/observations.csv).
