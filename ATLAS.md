@@ -75,6 +75,12 @@ Le télégramme reçu à Dayton le 17 décembre 1903 porte 57 secondes pour le p
 
 **Recherche ouverte.** Les journaux annoncent un logement le deuxième jour. Pour retrouver une décision locale, consulter d’abord les [procès-verbaux de la commission du logement de Gorce, 84/928/0/1.4/12](https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/28461412). Trois notices d’archives ont été examinées. Aucune page des délibérations n’a été lue. [Observations OBS-0174 à OBS-0177](catalogue/observations.csv) · [Manifeste des copies](manifest-fichiers.csv)
 
+## M10 · Le poste de police militaire de Manzanar
+
+**Témoin localisé et conservé.** La [feuille de légendes HABS CA-2399-B](fonds/M10-manzanar/ca2083cap.pdf) est déposée en entier, une page lue. Elle décrit huit vues de Brian Grogan prises à l’été 1994, dont le poste, l’ancienne enseigne d’entrée et la route. Le dépositaire est la Library of Congress, Prints and Photographs Division. La [référence ca2083](https://www.loc.gov/resource/hhh.ca2083.sheet/?st=pdf) identifie le poste. [Notice M10](fonds/M10-manzanar/README.md).
+
+**Recherche ouverte (P24, OBS-0178).** La notice du poste signale aussi deux planches mesurées. Leurs numérisations et les huit photographies restent à examiner. La notice institutionnelle du [relevé général, CA-2399](https://www.loc.gov/item/ca1969/) décrit un dossier distinct.
+
 ## Périmètre et priorités de recherche
 
 Le premier périmètre couvre les témoins grecs, latins et arabes transmis par des manuscrits, des reliures ou des inventaires, en Méditerranée, en Europe et au Sahel. Le deuxième suit les imprimés et les pièces de procédure des XVIᵉ–XIXᵉ siècles, du Mexique et d’Haïti jusqu’aux dépôts qui les conservent. Le troisième couvre les observations et les enregistrements dont la valeur scientifique dépend aussi du protocole, des dates et du vocabulaire associé. Le registre secondaire ouvre ce périmètre à la Nouvelle-Zélande et au Népal.
@@ -248,7 +254,7 @@ Le fac-similé WDL 9672 de la bibliothèque Mamma Haidara (Library of Congress, 
 
 ## Preuves de découverte et conservation des copies
 
-Au 1er janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **89 cotes** sur `main`. Les cinq PDF de M09 forment un seul dossier comparatif de 42 466 375 octets de fac-similés.
+Au 1er janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **90 cotes** sur `main`. La feuille de légendes de M10 complète le fonds. Les cinq PDF de M09 forment un seul dossier comparatif de 42 466 375 octets de fac-similés.
 
 Au 17 décembre 2026, 88 cotes de `main` ont une copie documentaire dans la version décrite, publique ou vérifiée en collection personnelle. Les entrées D11, I04, I05, I06 et J03 avaient porté le total de 69 à 74. Le versement des contributions N01 à N05 y ajoute cinq cotes et sept fichiers originaux. J04 avait porté ce total à 80. H04, H05, D12, H06, I07, B07, I08 et H07 complètent cet état. Les trois PDF réassemblés de J04 avaient porté à 19 le nombre d’objets documentaires vérifiés après concaténation. Sur la branche complémentaire, les trois PDF réassemblés et la vue conservée de WDL 466 concordent avec les quatre notices. Une vue, un extrait et une édition critique gardent leur portée propre. [État par cote](catalogue/copies-locales.csv) · [Empreintes des originaux fractionnés](catalogue/reassemblages.csv)
 

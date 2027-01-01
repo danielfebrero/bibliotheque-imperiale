@@ -203,3 +203,7 @@ Les quatre fichiers de [H07](fonds/H07-wright-kitty-hawk/README.md) concordent a
 Le [dossier de Wałbrzych](fonds/M09-walbrzych-1946/README.md) réunit cinq fascicules d’août 1946. Les cinq articles ont été lus sur les images et les cinq PDF conservés tels que diffusés. *Gazeta Ludowa* annonce dès le 12 août les 157 familles, deux jours avant *Trybuna Dolnośląska*. La mention PAP du 13 aide à comprendre pourquoi plusieurs textes se ressemblent. La cinquième vue de *Wolność* remplace une indication de page incertaine.
 
 Les [observations OBS-0174 à OBS-0177](catalogue/observations.csv) ouvrent P59. La commission du logement de Gorce est la première piste à examiner pour confronter le calendrier d’accueil annoncé aux décisions locales. Les procès-verbaux restent à lire.
+
+## M10 · Le poste de Manzanar · 1er janvier 2027
+
+L’[index photographique HABS CA-2399-B](fonds/M10-manzanar/ca2083cap.pdf), une page lue et conservée, distingue huit vues prises par Brian Grogan à l’été 1994. Les deux planches mesurées et les tirages restent à examiner en fichiers originaux. [Notice M10](fonds/M10-manzanar/README.md) · [P24, OBS-0178](catalogue/observations.csv).
