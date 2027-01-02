@@ -119,6 +119,10 @@ La valeur est dite **majeure** lorsqu’une pièce éclaire directement un évé
 
 ## Témoins retrouvés ou localisés
 
+### La bibliothèque commune du premier Web
+
+**H02 · P17 · Témoin localisé et conservé (OBS-0199).** L’archive `w3c-libwww-2.14.tar.Z` conserve le code source de la bibliothèque commune du CERN, annoncée le 16 novembre 1993. Son README distingue la bibliothèque, le navigateur en mode ligne et le serveur. Le fichier `Version.make` confirme la version 2.14. L’archive diffusée par le W3C a été copiée intégralement. Le serveur sommaire annoncé par Tim Berners-Lee en août 1991 reste recherché. [Notice H02 et empreinte](fonds/H02-web/README.md) · [Annonce contemporaine](https://lists.w3.org/Archives/Public/www-talk/1993Nov/0163.html) · [Annonce du 6 août 1991](https://www.w3.org/People/Berners-Lee/1991/08/art-6487.txt).
+
 ### La plaque de cuivre de Laguna
 
 **E01 · Témoin localisé, P12.** La plaque conservée au National Museum of the Philippines porte un acte de décharge de dette. La première ligne des deux éditions DHARMA, la lecture de Postma et la date publiée par le musée concordent sur **822 Śaka (900 apr. J.-C.)**. Les deux titres XML indiquent 820 Śaka. [Notice E01](fonds/E01-laguna/README.md) · [Postma, p. 185–186](https://sealang.net/oldmalay/archives/postma1992laguna.pdf#page=4)

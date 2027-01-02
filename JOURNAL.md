@@ -279,3 +279,7 @@ Le composite 177r–172v et le montage de la photographie historique de 172v son
 ## P45 · Les tabelles d’Annecy-le-Vieux · 2 janvier 2027
 
 Les cotes 1 Cd 1197–1198 précisent le fonds de comparaison pour la parcelle 2902. La transcription du placet des Bois de 1739 a été lue aux p. 179–180 de l’édition de Sébastien Savoy. Les originaux et le recueil de 1788 restent à consulter ou à localiser. [Fiche de recherche et références](catalogue/recherches/clarisses-annecy.md) · [P45, OBS-0198](catalogue/observations.csv).
+
+## H02 · La bibliothèque commune libwww 2.14 · 2 janvier 2027
+
+L’archive source de novembre 1993 a été déposée à l’identique. Le README et le fichier de version permettent de la distinguer du serveur et du navigateur annoncés dans les premières distributions. [Notice H02](fonds/H02-web/README.md) · [P17, OBS-0199](catalogue/observations.csv).
