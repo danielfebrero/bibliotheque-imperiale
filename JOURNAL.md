@@ -275,3 +275,7 @@ DT459 donne un second cadrage de la face illustrée, avec ses bords et son fond 
 ## F02 · Vues de la feuille du Stomachion · 2 janvier 2027
 
 Le composite 177r–172v et le montage de la photographie historique de 172v sont conservés en JPEG réassemblables. Les planches de l’édition situent le début du fragment à la colonne 2 de 177r. [Notice F02](fonds/F02-stomachion/README.md) · [P14, OBS-0197](catalogue/observations.csv).
+
+## P45 · Les tabelles d’Annecy-le-Vieux · 2 janvier 2027
+
+Les cotes 1 Cd 1197–1198 précisent le fonds de comparaison pour la parcelle 2902. La transcription du placet des Bois de 1739 a été lue aux p. 179–180 de l’édition de Sébastien Savoy. Les originaux et le recueil de 1788 restent à consulter ou à localiser. [Fiche de recherche et références](catalogue/recherches/clarisses-annecy.md) · [P45, OBS-0198](catalogue/observations.csv).
