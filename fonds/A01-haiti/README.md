@@ -22,3 +22,7 @@ Notice — <https://haitidoi.com/2015/10/28/dessalines-reader-1-january-1804-pri
 | [page-08.jpg](page-08.jpg) | pièce · 2736 × 3648 px | 4335283 | `a3251f387ebd2ed00c620b9454f22f23c301db369a4d1bec734478421958300f` |
 
 [Collection « Droits, traités et sociétés »](../../catalogue/collections/droits-traites-et-societes.md) · [Notice historique](https://github.com/danielfebrero/bibliotheque-imperiale/blob/3cd43a536c6d12579939938fc150c15543918097/Nomenclature-T01.md#L37)
+
+## Ordre de lecture et comparaison P01
+
+L’ordre de lecture des huit photographies de la brochure A01 est `01 → 02 → 05 → 06 → 07 → 08 → 03 → 04` d’après les numéros imprimés et les titres. Les numéros des fichiers suivent l’ordre de diffusion des clichés. La vue `page-05.jpg` ouvre la proclamation au peuple. La vue `page-03.jpg` porte la page imprimée 7 et la vue `page-04.jpg` clôt la brochure avec la nomination, les noms et le colophon. Cette dernière page correspond à la fin des vues 3 et 4 de la [copie manuscrite de Duke, A05](../A05-haiti-longpre/README.md). [Registre, OBS-0201](../../catalogue/observations.csv).

@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 92 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 93 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -12,6 +12,7 @@ Les 92 unités de l’inventaire principal sont classées par cote. Le titre mè
 | A02 | [Te Tiriti o Waitangi · feuille de Waitangi](../fonds/A02-waitangi/README.md) | 1840 | [Notice](https://www.archives.govt.nz/discover-our-stories/the-treaty-of-waitangi/the-sheets-and-signatures-of-te-tiriti-o-waitangi) |
 | A03 | [Te Tiriti o Waitangi · huit feuilles complémentaires](../fonds/A03-waitangi/README.md) | 1840 | [Notice](https://nzhistory.govt.nz/politics/treaty/making-the-treaty/treaty-of-waitangi-signing-locations) |
 | A04 | [Affiche de la déclaration d’indépendance d’Haïti](../fonds/A04-haiti-affiche/README.md) | 1er janvier 1804 (texte) | [Notice](https://haitidoi.com/2015/12/08/dessalines-reader-1-january-1804-4/) |
+| A05 | [Déclaration d’indépendance d’Haïti · Copie manuscrite Longpré](../fonds/A05-haiti-longpre/README.md) | 1er janvier 1804 (texte) · copie contemporaine ou proche | [Notice](https://repository.duke.edu/dc/haitideclaration/hdims01001) |
 
 ## B
 

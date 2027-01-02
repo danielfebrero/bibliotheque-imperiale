@@ -287,3 +287,7 @@ L’archive source de novembre 1993 a été déposée à l’identique. Le READM
 ## I09 · Les courbes de rotation de Vera Rubin · 2 janvier 2027
 
 L’article publié a été conservé en PDF intégral. La galaxie F568-3, visible aux figures 5 et 6, fournit un repère pour le dépouillement de la boîte 199. [Notice I09](fonds/I09-rubin-rotation/README.md) · [P31, OBS-0200](catalogue/observations.csv).
+
+## A05 · La copie manuscrite Longpré de la déclaration d’indépendance d’Haïti · 2 janvier 2027
+
+Les quatre JPEG de diffusion de Duke sont conservés dans l’ordre IIIF. La comparaison de la fin de la copie à la brochure a aussi précisé l’ordre de lecture des clichés A01. [Notice A05](fonds/A05-haiti-longpre/README.md) · [P01 et S10](catalogue/observations.csv).
