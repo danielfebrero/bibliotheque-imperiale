@@ -311,3 +311,9 @@ Une photographie de la face de Canggal D 4 a été conservée dans sa version or
 ## P09 · Deux témoins apparentés au calcul du nīm de Tombouctou · 2 janvier 2027
 
 Le JPEG de F05 sur la branche complémentaire correspond à la première des 24 vues de WDL 466. Le poème de la vue 2 se retrouve, avec variantes, dans deux notices de manuscrits à El Atteuf et au Caire. Aucun raccord à la dernière vue du manuscrit de Tombouctou n’est encore attesté. [Fiche P09](catalogue/recherches/wdl466-calcul-nim.md) · [OBS-0208](catalogue/observations.csv).
+
+## M11 · Les cours pour les mineurs de Wałbrzych · 2 janvier 2027
+
+La chronique de décembre 1946 atteste des cours de polonais déjà en cours à Biały Kamień. Le journal de juillet 1947 donne les effectifs de quatre lieux. Les deux pages sont conservées. Le témoignage d’août, lu, est cité. La cote des dossiers de la commission reste à trouver. [Notice M11](fonds/M11-cours-mineurs-walbrzych/README.md) · [P61, OBS-0209](catalogue/observations.csv).
+
+La taille et les empreintes de la notice locale D11 (Met 22.3.516) ont été corrigées au manifeste d’après les octets déjà publiés. Cette version comporte le renvoi aux trois vues D13.

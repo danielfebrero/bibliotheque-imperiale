@@ -28,10 +28,13 @@
 | M08 | [Canada c. Fontaine · arrêt sur les dossiers des pensionnats](../../fonds/M08-arret-fontaine/README.md) | 6 octobre 2017 | [Notice](https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/16797/1/document.do) |
 | M09 | [Les familles de mineurs arrivées de France dans le bassin de Wałbrzych](../../fonds/M09-walbrzych-1946/README.md) | 4–18 août 1946 | [Notice](https://sbc.org.pl/dlibra/publication/edition/466788) |
 | M10 | [Manzanar · Le poste de police militaire](../../fonds/M10-manzanar/README.md) | 1994 (relevé et photographies légendées) | [Notice](https://www.loc.gov/resource/hhh.ca2083.sheet/?st=pdf) |
+| M11 | [Les cours pour les mineurs revenus de France dans le bassin de Wałbrzych](../../fonds/M11-cours-mineurs-walbrzych/README.md) | 20 décembre 1946 et 17 juillet 1947 | [Notice](https://sbc.org.pl/dlibra/publication/edition/378987) |
 
 <!-- catalogue:fin -->
 
 ## Provenance des versements
+
+[M11](../../fonds/M11-cours-mineurs-walbrzych/README.md) rassemble deux pages de presse en polonais sur les cours proposés aux mineurs revenus de France dans le bassin de Wałbrzych. Les notices de la Śląska Biblioteka Cyfrowa les signalent comme domaine public.
 
 | Cote | Étendue documentée | Référence |
 | --- | --- | --- |

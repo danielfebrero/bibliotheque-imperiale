@@ -99,6 +99,14 @@ Le télégramme reçu à Dayton le 17 décembre 1903 porte 57 secondes pour le p
 
 **Documents recherchés.** Les Archives d’État à Kamieniec Ząbkowicki cataloguent le fonds **84/606/0** de la mine Victoria (1945–1993), qui comporte une description du service du personnel. Aucun registre nominatif de 1946 ni dossier de logement du puits n’a été localisé à la cote. Le livre commémoratif de 1945 est signalé au puits Witold. La notice reste à obtenir. [Fonds Victoria](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/85262) · [Fiche P60 et références de comparaison](catalogue/recherches/witold-gorce-1948.md).
 
+## M11 · Les cours pour les mineurs revenus de France à Wałbrzych
+
+**P61 · OBS-0209. Témoins localisés et lus.** En décembre 1946, *Świat Górnika* atteste que les cours de polonais pour les mineurs revenus de France se poursuivaient à la salle commune de Biały Kamień. En juillet 1947, *Trybuna Dolnośląska* attribue à la commission du syndicat l’organisation de cours pour ces mineurs et leurs familles. Le journal rapporte 32 participants à Biały Kamień, 35 à Mieszko, 30 à Piastów et 28 à Boguszów. Une brève d’août décrit un cours à Biały Kamień destiné à des mineurs revenus de Belgique et de France. Les listes et le lien avec un convoi restent à établir.
+
+**Copies sur `main`.** Deux pages entières, dans le domaine public selon les notices de la Śląska Biblioteka Cyfrowa. [Décembre 1946, p. 22](fonds/M11-cours-mineurs-walbrzych/1946-12-20-swiat-gornika-p22.pdf) · [Juillet 1947, p. 4](fonds/M11-cours-mineurs-walbrzych/1947-07-17-trybuna-dolnoslaska-p4.pdf) · [Comparaison d’août, p. 4, consultée](https://pbc.gda.pl/Content/84851/Nr_221.pdf#page=4).
+
+**Documents recherchés.** Le fonds syndical 84/1441/0 couvre 1958–1972. La série XX du fonds industriel 84/458/0 couvre 1946–1960 et sert de relais. La cote des archives de la commission reste à identifier. L’existence et la conservation d’éventuelles listes de participants demeurent incertaines. [Notice M11, sources et empreintes](fonds/M11-cours-mineurs-walbrzych/README.md).
+
 ## M10 · Le poste de police militaire de Manzanar
 
 **Témoin localisé et conservé.** La [feuille de légendes HABS CA-2399-B](fonds/M10-manzanar/ca2083cap.pdf) est déposée en entier, une page lue. Elle décrit huit vues de Brian Grogan prises à l’été 1994, dont le poste, l’ancienne enseigne d’entrée et la route. Le dépositaire est la Library of Congress, Prints and Photographs Division. La [référence ca2083](https://www.loc.gov/resource/hhh.ca2083.sheet/?st=pdf) identifie le poste. [Notice M10](fonds/M10-manzanar/README.md).
@@ -355,6 +363,8 @@ Le [lot J04](fonds/J04-douze-sources-a-acces-encadre/README.md) rejoint le fonds
 Le fac-similé WDL 9672 de la bibliothèque Mamma Haidara (Library of Congress, 2021667260) compte 1 263 972 octets. Son SHA-256 recalculé est `48b71c73631a61d6f506be7eafb462081a65e98f1588beca9ce30942d8f95302`. [Relevé de la collecte initiale](catalogue/integrite-J04.csv) · [Bordereau du versement](fonds/J04-douze-sources-a-acces-encadre/integrite.csv)
 
 ## Preuves de découverte et conservation des copies
+
+Au 2 janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **94 cotes** sur `main`. M11 rassemble deux pages de la presse polonaise sur les cours du bassin minier de Wałbrzych. [Notice M11](fonds/M11-cours-mineurs-walbrzych/README.md).
 
 Au 1er janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **91 cotes** sur `main`. Les trois vues de D13 s’ajoutent aux copies publiques. La feuille de légendes et les deux planches mesurées de M10 sont conservées. Les cinq PDF de M09 forment un seul dossier comparatif de 42 466 375 octets de fac-similés.
 
