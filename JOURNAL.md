@@ -307,3 +307,7 @@ Les sept vues du mémorandum américain ont été extraites du dossier Matlock e
 ## E02 et E03 · Du texte édité aux pierres de Canggal et de Kalasan · 2 janvier 2027
 
 Une photographie de la face de Canggal D 4 a été conservée dans sa version originale de diffusion. La planche de Bosch et la légende d’OD 7466 précisent les témoins photographiques de Kalasan D 147. [Notices E02](fonds/E02-canggal/README.md) · [E03](fonds/E03-kalasan/README.md) · [P13, OBS-0207](catalogue/observations.csv).
+
+## P09 · Deux témoins apparentés au calcul du nīm de Tombouctou · 2 janvier 2027
+
+Le JPEG de F05 sur la branche complémentaire correspond à la première des 24 vues de WDL 466. Le poème de la vue 2 se retrouve, avec variantes, dans deux notices de manuscrits à El Atteuf et au Caire. Aucun raccord à la dernière vue du manuscrit de Tombouctou n’est encore attesté. [Fiche P09](catalogue/recherches/wdl466-calcul-nim.md) · [OBS-0208](catalogue/observations.csv).

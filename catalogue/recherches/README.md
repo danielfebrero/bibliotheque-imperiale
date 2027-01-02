@@ -54,6 +54,7 @@ Ces fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre les f
 
 | Piste | Document | Lecture et conservation |
 | --- | --- | --- |
+| P09 | [Calcul du nīm, WDL 466](wdl466-calcul-nim.md) | Le JPEG conservé correspond à la vue 1. Deux témoins apparentés sont localisés par catalogue. La suite après la vue 24 reste recherchée. |
 | P47 | [Compte rendu de Perhaa demandé par Heqanakht](../../fonds/D11-heqanakht-lettre-i/README.md) | Demande lue au verso. La rédaction du document reste incertaine. |
 | P31 | [Brouillons de Vera Rubin sur la rotation des galaxies](vera-rubin.md) | Brouillons localisés dans l’inventaire, boîte 199. Inventaire consulté, feuillets à examiner. |
 | P28 | [Correspondance de recherche d’Alexandre Grothendieck](grothendieck.md) | Copies de lettres localisées dans la liasse 134-2. Inventaire consulté, correspondance à examiner. |
