@@ -295,3 +295,7 @@ Les quatre JPEG de diffusion de Duke sont conservés dans l’ordre IIIF. La com
 ## H04 · Les premières vues de l’Album n° 8 de Deloule · 2 janvier 2027
 
 Les photographies de la couverture et de trois pages ont été lues. L’index du fonds 130 W identifie un dossier d’entreprise Deloule à Lyon. Le sommaire de l’album, le contenu du dossier et le plan de pose de Passy restent à vérifier. [Notice H04](fonds/H04-beliers-hydrauliques/README.md) · [P50 et P51, OBS-0203 et OBS-0204](catalogue/observations.csv).
+
+## H01 · Les 31 pages du listing de guidage d’Apollo 11 · 2 janvier 2027
+
+L’impression du 14 juillet 1969 porte la révision 001 de LMY99. Les vues des p. 798–828 ont été extraites du fac-similé Virtual AGC et contrôlées par comparaison de rendu avec le PDF source. [Notice H01](fonds/H01-apollo11/README.md) · [P16, OBS-0205](catalogue/observations.csv).

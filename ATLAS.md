@@ -43,6 +43,10 @@ Dani a remis les sept fichiers de cette [collection](catalogue/collections/contr
 
 Les pistes [P48 et P49](catalogue/pistes.csv) concernent six fichiers cités dans les contributions. P48 recherche `plaque.txt`, `dessin.svg`, `planche.png` et `planter.py`, mentionnés à la page 4 du fascicule Globe Tree. P49 recherche `modele.py` et `modele.json`, mentionnés à la page 4 de *Quatre faces, ou rien*. Leur conservation comme fichiers autonomes reste à établir.
 
+## Apollo 11 · Le listing papier du guidage lunaire
+
+**H01 et P16 · Témoin localisé et conservé.** Les 31 vues des p. 798–828 du tirage Luminary 99 révision 1 du MIT Museum accompagnent désormais le fichier assembleur. L’en-tête du tirage porte NASA 2021112-061 et la date du 14 juillet 1969. Le rapprochement porte sur la table des quatre phases pilotée par WCHPHASE (p. 798), les routines d’affichage et d’alarme du calcul du temps restant (p. 799), des constantes de fin de module (p. 827) et l’en-tête de clôture (p. 828). [Notice H01](fonds/H01-apollo11/README.md) · [PDF des p. 798–828](fonds/H01-apollo11/luminary99-rev1-p798-828.pdf) · [Tirage intégral, Internet Archive](https://archive.org/details/Luminary99001J2k60)
+
 ## Béliers hydrauliques en Haute-Savoie
 
 Le bélier Deloule des Ayères d’en Bas, à Passy, remontait l’eau sur environ 80 m selon le témoignage publié par Culture, Histoire et Patrimoine de Passy. L’achat vers 1912 est rapporté à travers une correspondance de 1955. Le plan coté et les mesures de débit de cette installation restent à retrouver sous P50. Le catalogue Deloule d’environ 1900–1910 est localisé par sa notice sous P51. [Témoignage de Passy](https://www.histoire-passy-montblanc.fr/nos-publications/notre-revue-vatusium-10-a-13/vatusium-n%C2%B0-14/leau-en-ahier-den-bas-et-le-belier/) · [Pistes P50 et P51](catalogue/pistes.csv)
