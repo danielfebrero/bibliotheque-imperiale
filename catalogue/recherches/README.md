@@ -8,7 +8,7 @@ Ces fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre les f
 
 | Piste | Document | Lecture et conservation |
 | --- | --- | --- |
-| P45 | [Recueil des biens des clarisses d’Annecy, 1788](clarisses-annecy.md) | Six cartes signalées par Mercier. Le répertoire imprimé et la parcelle 2902 sont vérifiés en [J03](../../fonds/J03-mercier-clarisses-annecy/README.md). |
+| P45 | [Recueil des biens des clarisses d’Annecy, 1788](clarisses-annecy.md) | Six cartes recherchées. Mention du nº 2902 lue dans [J03](../../fonds/J03-mercier-clarisses-annecy/README.md). Mappe n° 15 citée par Broise. Atlas cadastral de 2003 localisé à la BnF, notice seule lue. |
 | P42 | [Bandes d’Alan Lomax, Caraïbes orientales, 1962](alan-lomax.md) | Copie institutionnelle des bandes localisée à Trinidad. Catalogues consultés. Aucune bande versée. |
 | P41 | [Diapositives de Segregation Story, Gordon Parks](gordon-parks.md) | Diapositives localisées par la fondation. Catalogue et légendes d’exposition consultés. Aucune diapositive versée. |
 | P27 | [Huit vidéos de terrain en kusunda, Népal](kusunda.md) | Huit vidéos localisées sur Zenodo. Seule leur notice publique est conservée. Trois lexiques distincts sont copiés en [K02](../../fonds/K02-lexiques-kusunda/README.md). |

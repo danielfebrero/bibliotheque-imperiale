@@ -317,3 +317,7 @@ Le JPEG de F05 sur la branche complémentaire correspond à la première des 24 
 La chronique de décembre 1946 atteste des cours de polonais déjà en cours à Biały Kamień. Le journal de juillet 1947 donne les effectifs de quatre lieux. Les deux pages sont conservées. Le témoignage d’août, lu, est cité. La cote des dossiers de la commission reste à trouver. [Notice M11](fonds/M11-cours-mineurs-walbrzych/README.md) · [P61, OBS-0209](catalogue/observations.csv).
 
 La taille et les empreintes de la notice locale D11 (Met 22.3.516) ont été corrigées au manifeste d’après les octets déjà publiés. Cette version comporte le renvoi aux trois vues D13.
+
+## P45 · L’atlas cadastral d’Annecy-le-Vieux repéré à la BnF · 2 janvier 2027
+
+Pierre Broise cite la mappe de 1732 sous le n° 15, p. 874. La BnF localise un atlas cartographique sur la commune, publié en 2003, en version électronique **NUMAV-865839**. La notice a été lue. La vérification de la parcelle nº 2902 et la localisation du recueil des clarisses de 1788 restent ouvertes. [Notice BnF](https://catalogue.bnf.fr/ark:/12148/cb390185213) · [Fiche P45](catalogue/recherches/clarisses-annecy.md) · [OBS-0210](catalogue/observations.csv).
