@@ -299,3 +299,7 @@ Les photographies de la couverture et de trois pages ont été lues. L’index d
 ## H01 · Les 31 pages du listing de guidage d’Apollo 11 · 2 janvier 2027
 
 L’impression du 14 juillet 1969 porte la révision 001 de LMY99. Les vues des p. 798–828 ont été extraites du fac-similé Virtual AGC et contrôlées par comparaison de rendu avec le PDF source. [Notice H01](fonds/H01-apollo11/README.md) · [P16, OBS-0205](catalogue/observations.csv).
+
+## B02 · Le fac-similé du premier entretien privé de Genève · 2 janvier 2027
+
+Les sept vues du mémorandum américain ont été extraites du dossier Matlock et contrôlées contre les rendus de diffusion. La divergence de chronologie entre les mémoires de Gorbatchev et la trace américaine sur l’Afghanistan est signalée sous P05. [Notice B02](fonds/B02-geneve/README.md) · [OBS-0206](catalogue/observations.csv).

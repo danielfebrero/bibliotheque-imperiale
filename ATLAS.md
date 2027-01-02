@@ -43,6 +43,10 @@ Dani a remis les sept fichiers de cette [collection](catalogue/collections/contr
 
 Les pistes [P48 et P49](catalogue/pistes.csv) concernent six fichiers cités dans les contributions. P48 recherche `plaque.txt`, `dessin.svg`, `planche.png` et `planter.py`, mentionnés à la page 4 du fascicule Globe Tree. P49 recherche `modele.py` et `modele.json`, mentionnés à la page 4 de *Quatre faces, ou rien*. Leur conservation comme fichiers autonomes reste à établir.
 
+## Genève · Le premier tête-à-tête du 19 novembre 1985
+
+**B02 et P05 · Le mémorandum américain et la trace soviétique.** Le fac-similé de sept pages du dossier Matlock complète l’édition FRUS d150 déjà conservée. La première page nomme les deux interprètes et porte les marques de déclassification. La dernière attribue la rédaction à Dimitri Zarechnak. Dans ses mémoires, Gorbatchev dit avoir relu une trace écrite et situe dans les premières minutes une déclaration sur l’Afghanistan. Le mémorandum du tête-à-tête ne nomme pas l’Afghanistan. Le sujet est attesté dans le compte rendu américain de la plénière de 14 h 30. La mention dans les mémoires reste à vérifier par un compte rendu soviétique contemporain du tête-à-tête, dont le dépositaire, la cote et le rédacteur restent à établir. [Fac-similé conservé](fonds/B02-geneve/geneve-1985-premier-entretien-matlock.pdf) · [Notice B02](fonds/B02-geneve/README.md)
+
 ## Apollo 11 · Le listing papier du guidage lunaire
 
 **H01 et P16 · Témoin localisé et conservé.** Les 31 vues des p. 798–828 du tirage Luminary 99 révision 1 du MIT Museum accompagnent désormais le fichier assembleur. L’en-tête du tirage porte NASA 2021112-061 et la date du 14 juillet 1969. Le rapprochement porte sur la table des quatre phases pilotée par WCHPHASE (p. 798), les routines d’affichage et d’alarme du calcul du temps restant (p. 799), des constantes de fin de module (p. 827) et l’en-tête de clôture (p. 828). [Notice H01](fonds/H01-apollo11/README.md) · [PDF des p. 798–828](fonds/H01-apollo11/luminary99-rev1-p798-828.pdf) · [Tirage intégral, Internet Archive](https://archive.org/details/Luminary99001J2k60)
