@@ -325,3 +325,7 @@ Pierre Broise cite la mappe de 1732 sous le n° 15, p. 874. La BnF localise un a
 ## M12 · La brochure du discours de Frederick Douglass · 2 janvier 2027
 
 Le tirage de Rochester de 1852 est conservé en 46 vues. La lettre imprimée de Susan F. Porter demande cent exemplaires à distribuer. L’exemplaire annoté par Susan B. Anthony est localisé par inventaire à la Library of Congress. Le verso en image reste à examiner. [Notice M12](fonds/M12-douglass-rochester-1852/README.md) · [P62, OBS-0211](catalogue/observations.csv).
+
+## I06 · Les trois planches de Kew de 1861 · 2 janvier 2027
+
+Le mémoire de Balfour Stewart est conservé en 12 vues. Les planches IX à XI montrent la déclinaison, la force horizontale et la force verticale. La citation de Carrington à la p. 428 donne « Holloway », là où l’édition de 1859 donne « Highgate ». [Notice I06](fonds/I06-kew-greenwich-1859/README.md) · [P46, OBS-0212](catalogue/observations.csv).

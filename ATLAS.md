@@ -254,7 +254,7 @@ La double page Ming et la page de titre suivie des pages imprimées 1–4 de Leg
 | [B07 · Marie-Antoinette à Fersen](fonds/B07-marie-antoinette-fersen/README.md) | Montage du CRC, cinq lignes de la lettre du 4 janvier 1792. |
 | [I04 · Carrington](fonds/I04-carrington-soleil-1859/README.md) | P. 13–15. Il fait bouger l’image pour tester une fuite de lumière et note la disparition des plages blanches à 11 h 23, heure de Greenwich. | Trois pages en privé. Reproduction USGS du dessin en accès public. |
 | [I05 · Hodgson](fonds/I05-hodgson-soleil-1859/README.md) | P. 15–16. À Highgate, il estime la durée à cinq minutes et l’extinction vers 11 h 25. Son agrandissement est mentionné en note. | Deux pages en privé. Le dessin exposé reste recherché sous P46. |
-| [I06 · Kew et Greenwich](fonds/I06-kew-greenwich-1859/README.md) | En-têtes et lignes du 1er septembre. À 11 h 20, H vaut 17 265,3 nT à Kew et 17 357,4 nT à Greenwich. | Les six fichiers de l’édition numérique v1.0 de 2023 sont conservés avec leurs empreintes. |
+| [I06 · Kew et Greenwich](fonds/I06-kew-greenwich-1859/README.md) | En-têtes et lignes du 1er septembre. À 11 h 20, H vaut 17 265,3 nT à Kew et 17 357,4 nT à Greenwich. | Les six fichiers de l’édition numérique v1.0 de 2023 sont conservés avec leurs empreintes. Le [mémoire de Stewart de 1861 et ses trois planches](fonds/I06-kew-greenwich-1859/stewart-kew-1861.pdf) sont conservés en 12 vues. |
 
 Les deux heures d’extinction restent attribuées à leurs observateurs. Les données géomagnétiques sont une reconstruction publiée en 2023 à partir des tracés historiques. [Carrington](https://doi.org/10.1093/mnras/20.1.13) · [Hodgson](https://doi.org/10.1093/mnras/20.1.15a) · [Édition des mesures](https://doi.org/10.5285/c03ec758-d74d-4267-97fe-1be409f4c366)
 
@@ -287,6 +287,8 @@ Pour authentifier un exemplaire retrouvé, comparer la page de titre, l’adress
 **P46 · Dessin recherché.** L’article de Hodgson, p. 16, atteste que son agrandissement de l’éclat solaire a été exposé le 11 novembre 1859. La note éditoriale le situait alors dans les locaux de la Royal Astronomical Society. Chercher une cote de dessin dans les archives de la séance et distinguer l’agrandissement du croquis initial. [Témoignage conservé en I05](fonds/I05-hodgson-soleil-1859/README.md)
 
 **P46 · Registres localisés sur catalogue (OBS-0191).** Le catalogue de la Royal Astronomical Society localise les procès-verbaux des séances ordinaires de mars 1842 à mars 1865 (**RAS Papers 7, vol. 3**) et le registre des articles soumis d’avril 1859 à mars 1877 (**RAS Papers 16, vol. 4**). Les dates couvrent la séance du 11 novembre 1859. Les notices ont été lues. L’entrée de séance, un éventuel dépôt ou retour du dessin et la survie du dessin restent à établir. [Catalogue des RAS Papers](https://ras.ac.uk/library/about-the-library/papers-1)
+
+**P46 · Deux leçons de lieu (OBS-0212).** La p. 14 de Carrington (1859) donne « Highgate ». La p. 428 de Stewart (1861) cite le même passage avec « Holloway ». Ces pages ont été lues. Le mémoire de Stewart contient trois planches des tracés de Kew, désormais conservées avec le texte sous I06. Le catalogue de la Royal Society signale la destruction du manuscrit de Stewart sous PT/62/i. Le croquis et l’agrandissement de Hodgson restent recherchés. [Notice I06](fonds/I06-kew-greenwich-1859/README.md) · [Source de 1859](https://academic.oup.com/mnras/article-pdf/20/1/13/3059054/mnras20-0013.pdf#page=2).
 
 ## Témoin dont l’existence reste incertaine
 

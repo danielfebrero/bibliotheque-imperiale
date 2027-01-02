@@ -15,3 +15,7 @@ Le catalogue de la Royal Astronomical Society localise les procès-verbaux des s
 Le catalogue de la correspondance générale de Hodgson passe de 1855 à 1860. Le volume **RAS Additional Manuscripts 69**, qui contient notamment cinq lettres de Carrington de 1862–1863, est une piste secondaire. Les lettres n’ont pas été lues. [Correspondance générale](https://ras.ac.uk/library/about-the-library/letters-damoiseau-kupffer) · [Volume coté Add. MS 69](https://ras.ac.uk/library/about-the-library/mss-misc).
 
 Vérifier d’abord le procès-verbal et le registre des soumissions. Relever le folio et toute mention de dépôt, restitution ou renvoi vers un dessin coté. L’agrandissement et le croquis initial demeurent deux objets distincts. Aucune nouvelle copie du dessin ni des registres n’a été obtenue. [Observation OBS-0191](../../catalogue/observations.csv).
+
+## P46 · Deux localisations imprimées et le mémoire de Stewart
+
+La p. 14 du [texte de Carrington en 1859](https://academic.oup.com/mnras/article-pdf/20/1/13/3059054/mnras20-0013.pdf#page=2) situe le domicile de Hodgson à « Highgate ». Stewart donne « Holloway » en citant ce passage à la p. 428 de son mémoire de 1861. Les deux pages ont été lues. L’origine de cette variante reste inconnue. Le [mémoire de Stewart avec les trois planches de Kew](../I06-kew-greenwich-1859/stewart-kew-1861.pdf#page=7) est conservé sous I06. Ces planches donnent les relevés magnétiques. Le croquis et l’agrandissement de Hodgson restent recherchés. [Observation OBS-0212](../../catalogue/observations.csv).
