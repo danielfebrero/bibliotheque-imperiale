@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 94 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 95 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -156,6 +156,7 @@ Les 94 unités de l’inventaire principal sont classées par cote. Le titre mè
 | M09 | [Les familles de mineurs arrivées de France dans le bassin de Wałbrzych](../fonds/M09-walbrzych-1946/README.md) | 4–18 août 1946 | [Notice](https://sbc.org.pl/dlibra/publication/edition/466788) |
 | M10 | [Manzanar · Le poste de police militaire](../fonds/M10-manzanar/README.md) | 1994 (relevé et photographies légendées) | [Notice](https://www.loc.gov/resource/hhh.ca2083.sheet/?st=pdf) |
 | M11 | [Les cours pour les mineurs revenus de France dans le bassin de Wałbrzych](../fonds/M11-cours-mineurs-walbrzych/README.md) | 20 décembre 1946 et 17 juillet 1947 | [Notice](https://sbc.org.pl/dlibra/publication/edition/378987) |
+| M12 | [Frederick Douglass · Discours du 5 juillet 1852 à Rochester](../fonds/M12-douglass-rochester-1852/README.md) | 1852 (discours du 5 juillet) | [Notice](https://dlg.usg.edu/record/geusc_afamlit_b689t) |
 
 ## N
 

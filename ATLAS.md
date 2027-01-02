@@ -107,6 +107,12 @@ Le télégramme reçu à Dayton le 17 décembre 1903 porte 57 secondes pour le p
 
 **Documents recherchés.** Le fonds syndical 84/1441/0 couvre 1958–1972. La série XX du fonds industriel 84/458/0 couvre 1946–1960 et sert de relais. La cote des archives de la commission reste à identifier. L’existence et la conservation d’éventuelles listes de participants demeurent incertaines. [Notice M11, sources et empreintes](fonds/M11-cours-mineurs-walbrzych/README.md).
 
+## M12 · Frederick Douglass, le discours de Rochester
+
+**P62 · OBS-0211. Témoin localisé, lu aux repères et conservé.** La brochure de 1852 imprime au verso du titre la demande de cent exemplaires à distribuer de Susan F. Porter. La p. 20 confronte la célébration du 4 Juillet à l’esclavage, la p. 37 défend une lecture antiesclavagiste de la Constitution et la p. 39 porte les vers finaux de Garrison. Les deux faces du titre et ces passages ont été lus. Le PDF de diffusion de l’exemplaire Emory, anciennement dans la bibliothèque de C. T. Vivian, est conservé en 46 vues. [Notice et empreintes](fonds/M12-douglass-rochester-1852/README.md) · [PDF, p. 20](fonds/M12-douglass-rochester-1852/douglass-oration-rochester-1852.pdf#page=23).
+
+**Témoin distinct localisé par inventaire.** La Library of Congress signale, sous **HQ1114 .T7 no. 10 (Anthony Coll)**, le tirage de 1852 annoté par Susan B. Anthony. Sa note du 1er janvier 1902 est transcrite par le dépositaire. L’image du verso reste recherchée. [Bibliographie de la collection Anthony](https://www.loc.gov/rr/rarebook/coll/AnthonyBib.html).
+
 ## M10 · Le poste de police militaire de Manzanar
 
 **Témoin localisé et conservé.** La [feuille de légendes HABS CA-2399-B](fonds/M10-manzanar/ca2083cap.pdf) est déposée en entier, une page lue. Elle décrit huit vues de Brian Grogan prises à l’été 1994, dont le poste, l’ancienne enseigne d’entrée et la route. Le dépositaire est la Library of Congress, Prints and Photographs Division. La [référence ca2083](https://www.loc.gov/resource/hhh.ca2083.sheet/?st=pdf) identifie le poste. [Notice M10](fonds/M10-manzanar/README.md).
@@ -365,6 +371,8 @@ Le [lot J04](fonds/J04-douze-sources-a-acces-encadre/README.md) rejoint le fonds
 Le fac-similé WDL 9672 de la bibliothèque Mamma Haidara (Library of Congress, 2021667260) compte 1 263 972 octets. Son SHA-256 recalculé est `48b71c73631a61d6f506be7eafb462081a65e98f1588beca9ce30942d8f95302`. [Relevé de la collecte initiale](catalogue/integrite-J04.csv) · [Bordereau du versement](fonds/J04-douze-sources-a-acces-encadre/integrite.csv)
 
 ## Preuves de découverte et conservation des copies
+
+Au 2 janvier 2027, après le versement [M12](fonds/M12-douglass-rochester-1852/README.md), le [registre des copies](catalogue/copies-locales.csv) compte **95 cotes** sur `main`. Le PDF de la brochure de Douglass est conservé en 46 vues.
 
 Au 2 janvier 2027, le [registre des copies](catalogue/copies-locales.csv) compte **94 cotes** sur `main`. M11 rassemble deux pages de la presse polonaise sur les cours du bassin minier de Wałbrzych. [Notice M11](fonds/M11-cours-mineurs-walbrzych/README.md).
 

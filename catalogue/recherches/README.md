@@ -41,6 +41,7 @@ Ces fiches indiquent ce qui a été localisé, lu ou copié. La cote ouvre les f
 | P43 | [The Prison Letters of Nelson Mandela, édition de 2018](mandela.md) | Édition localisée. Notice consultée et extrait audio identifié. Les originaux des lettres restent à repérer pièce par pièce. |
 | P60 | [Le puits Witold à Gorce dans un reportage de 1948](witold-gorce-1948.md) | Page 7 consultée, métadonnées conservées. Fonds Victoria 84/606/0 identifié. Registres précis de 1946 recherchés. |
 | P61 | [Cours pour les mineurs revenus de France](../../fonds/M11-cours-mineurs-walbrzych/README.md) | Trois articles lus, deux pages versées sous M11. Dossiers de la commission culturelle et éducative recherchés. |
+| P62 | [Frederick Douglass et l’exemplaire annoté par Susan B. Anthony](../../fonds/M12-douglass-rochester-1852/README.md) | Tirage de 1852 lu aux repères et conservé en M12. Verso de l’exemplaire Anthony signalé par inventaire, image recherchée. |
 
 ## Inventions et informatique
 

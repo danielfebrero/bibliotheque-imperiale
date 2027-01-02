@@ -321,3 +321,7 @@ La taille et les empreintes de la notice locale D11 (Met 22.3.516) ont été cor
 ## P45 · L’atlas cadastral d’Annecy-le-Vieux repéré à la BnF · 2 janvier 2027
 
 Pierre Broise cite la mappe de 1732 sous le n° 15, p. 874. La BnF localise un atlas cartographique sur la commune, publié en 2003, en version électronique **NUMAV-865839**. La notice a été lue. La vérification de la parcelle nº 2902 et la localisation du recueil des clarisses de 1788 restent ouvertes. [Notice BnF](https://catalogue.bnf.fr/ark:/12148/cb390185213) · [Fiche P45](catalogue/recherches/clarisses-annecy.md) · [OBS-0210](catalogue/observations.csv).
+
+## M12 · La brochure du discours de Frederick Douglass · 2 janvier 2027
+
+Le tirage de Rochester de 1852 est conservé en 46 vues. La lettre imprimée de Susan F. Porter demande cent exemplaires à distribuer. L’exemplaire annoté par Susan B. Anthony est localisé par inventaire à la Library of Congress. Le verso en image reste à examiner. [Notice M12](fonds/M12-douglass-rochester-1852/README.md) · [P62, OBS-0211](catalogue/observations.csv).
