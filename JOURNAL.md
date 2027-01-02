@@ -291,3 +291,7 @@ L’article publié a été conservé en PDF intégral. La galaxie F568-3, visib
 ## A05 · La copie manuscrite Longpré de la déclaration d’indépendance d’Haïti · 2 janvier 2027
 
 Les quatre JPEG de diffusion de Duke sont conservés dans l’ordre IIIF. La comparaison de la fin de la copie à la brochure a aussi précisé l’ordre de lecture des clichés A01. [Notice A05](fonds/A05-haiti-longpre/README.md) · [P01 et S10](catalogue/observations.csv).
+
+## H04 · Les premières vues de l’Album n° 8 de Deloule · 2 janvier 2027
+
+Les photographies de la couverture et de trois pages ont été lues. L’index du fonds 130 W identifie un dossier d’entreprise Deloule à Lyon. Le sommaire de l’album, le contenu du dossier et le plan de pose de Passy restent à vérifier. [Notice H04](fonds/H04-beliers-hydrauliques/README.md) · [P50 et P51, OBS-0203 et OBS-0204](catalogue/observations.csv).

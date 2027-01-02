@@ -49,6 +49,8 @@ Le bélier Deloule des Ayères d’en Bas, à Passy, remontait l’eau sur envir
 
 [H04](fonds/H04-beliers-hydrauliques/README.md) conserve quatre PDF historiques de comparaison, dont la planche II de Montgolfier, un compte rendu de trois essais et le catalogue d’Ernest Bollée fils. La notice recalcule les rapports des essais publiés en 1805 et donne des ordres de grandeur pour Globe Tree.
 
+**P50 et P51 · Deux sources Deloule.** L’index du fonds 130 W localise le dossier d’entreprise n° 1944 dans l’article 130 W 80. La couverture et les p. 29, 83 et 99 de l’*Album n° 8* ont été lues sur les photographies de l’exemplaire Alain Brieux. La table de la p. 83 donne les débits d’une pompe à chapelet. Le dossier, le sommaire complet de l’album et les mesures de Passy restent à consulter ou à localiser. [Dossier H04](fonds/H04-beliers-hydrauliques/README.md#premières-vues-du-tarif-et-dossier-dentreprise)
+
 ## La trompe hydraulique de Rancié
 
 Le dossier [H05](fonds/H05-trompe-rancie/README.md) réunit la planche VII de la galerie Becquey, la description de l’appareil dans le tome III et les essais du tome IV des *Annales des mines* (1828). Le rapprochement des deux tomes restitue la coupe à l’échelle et les conditions du relevé. L’essai en sortie directe donne environ 100 L/s d’air calculés pour 36 L/s d’eau motrice, avec 8,61 m de chute. [Vues du mémoire des essais](fonds/H05-trompe-rancie/rancie-memoire-essais-1828.pdf#page=12) · [Piste P52](catalogue/pistes.csv)
