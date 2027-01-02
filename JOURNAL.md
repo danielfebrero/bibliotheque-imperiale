@@ -283,3 +283,7 @@ Les cotes 1 Cd 1197–1198 précisent le fonds de comparaison pour la parcelle 2
 ## H02 · La bibliothèque commune libwww 2.14 · 2 janvier 2027
 
 L’archive source de novembre 1993 a été déposée à l’identique. Le README et le fichier de version permettent de la distinguer du serveur et du navigateur annoncés dans les premières distributions. [Notice H02](fonds/H02-web/README.md) · [P17, OBS-0199](catalogue/observations.csv).
+
+## I09 · Les courbes de rotation de Vera Rubin · 2 janvier 2027
+
+L’article publié a été conservé en PDF intégral. La galaxie F568-3, visible aux figures 5 et 6, fournit un repère pour le dépouillement de la boîte 199. [Notice I09](fonds/I09-rubin-rotation/README.md) · [P31, OBS-0200](catalogue/observations.csv).

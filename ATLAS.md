@@ -224,6 +224,10 @@ La double page Ming et la page de titre suivie des pages imprimées 1–4 de Leg
 
 Les deux heures d’extinction restent attribuées à leurs observateurs. Les données géomagnétiques sont une reconstruction publiée en 2023 à partir des tracés historiques. [Carrington](https://doi.org/10.1093/mnras/20.1.13) · [Hodgson](https://doi.org/10.1093/mnras/20.1.15a) · [Édition des mesures](https://doi.org/10.5285/c03ec758-d74d-4267-97fe-1be409f4c366)
 
+### Les courbes de rotation de Vera Rubin
+
+**I09 · Témoin publié et conservé. P31 · Brouillons recherchés (OBS-0200).** Les figures 5 et 6 de l’article de 2001 montrent comment trois jeux de mesures optiques et une courbe radio documentent la rotation de F568-3. Le PDF de 15 pages a été copié intégralement. La boîte 199 de la collection MSS84805 à la Library of Congress reste à consulter pour apparier d’éventuels brouillons aux figures publiées. [Article et notice I09](fonds/I09-rubin-rotation/README.md) · [Fiche P31](catalogue/recherches/vera-rubin.md).
+
 ## Œuvres attestées dont un exemplaire reste recherché
 
 ### Abbon de Fleury et le commentaire sur les Évangiles

@@ -1,6 +1,6 @@
 # Index des cotes
 
-Les 91 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
+Les 92 unités de l’inventaire principal sont classées par cote. Le titre mène à la notice locale et la dernière colonne à la référence citée dans l’inventaire.
 
 [Collections par sujet](README.md) · [Inventaire détaillé](../inventaire-documents.csv) · [Pistes](pistes.csv)
 
@@ -111,6 +111,7 @@ Les 91 unités de l’inventaire principal sont classées par cote. Le titre mè
 | I06 | [Tempête géomagnétique de 1859 · mesures de Kew et de Greenwich](../fonds/I06-kew-greenwich-1859/README.md) | 25 août–5 septembre 1859 · édition numérique v1.0, novembre 2023 | [Notice](https://doi.org/10.5285/c03ec758-d74d-4267-97fe-1be409f4c366) |
 | I07 | [La catastrophe de Saint-Gervais et le plan du glacier de Tête-Rousse](../fonds/I07-tete-rousse-1892/README.md) | Juillet 1892 | [Notice](https://catalogue.bnf.fr/ark:/12148/cb405894128) |
 | I08 | [La descente de Huygens sur Titan en trois photographies](../fonds/I08-huygens-titan/README.md) | 14 janvier 2005 | [Notice](https://science.nasa.gov/resource/first-images-from-titan/) |
+| I09 | [Vera C. Rubin et ses collègues · Courbes de rotation des galaxies](../fonds/I09-rubin-rotation/README.md) | novembre 2001 | [Notice](https://commons.case.edu/facultyworks/784/) |
 
 ## J
 
