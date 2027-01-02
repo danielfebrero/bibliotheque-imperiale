@@ -303,3 +303,7 @@ L’impression du 14 juillet 1969 porte la révision 001 de LMY99. Les vues des 
 ## B02 · Le fac-similé du premier entretien privé de Genève · 2 janvier 2027
 
 Les sept vues du mémorandum américain ont été extraites du dossier Matlock et contrôlées contre les rendus de diffusion. La divergence de chronologie entre les mémoires de Gorbatchev et la trace américaine sur l’Afghanistan est signalée sous P05. [Notice B02](fonds/B02-geneve/README.md) · [OBS-0206](catalogue/observations.csv).
+
+## E02 et E03 · Du texte édité aux pierres de Canggal et de Kalasan · 2 janvier 2027
+
+Une photographie de la face de Canggal D 4 a été conservée dans sa version originale de diffusion. La planche de Bosch et la légende d’OD 7466 précisent les témoins photographiques de Kalasan D 147. [Notices E02](fonds/E02-canggal/README.md) · [E03](fonds/E03-kalasan/README.md) · [P13, OBS-0207](catalogue/observations.csv).

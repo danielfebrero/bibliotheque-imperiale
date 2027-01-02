@@ -43,6 +43,12 @@ Dani a remis les sept fichiers de cette [collection](catalogue/collections/contr
 
 Les pistes [P48 et P49](catalogue/pistes.csv) concernent six fichiers cités dans les contributions. P48 recherche `plaque.txt`, `dessin.svg`, `planche.png` et `planter.py`, mentionnés à la page 4 du fascicule Globe Tree. P49 recherche `modele.py` et `modele.json`, mentionnés à la page 4 de *Quatre faces, ou rien*. Leur conservation comme fichiers autonomes reste à établir.
 
+## Java · Les inscriptions de Canggal et de Kalasan
+
+**E02 et P13 · Témoin localisé et photographié.** La stèle de Canggal est conservée au Museum Nasional Indonesia, cote **D 4**. Le JPEG original de Gunawan Kartapranata complète le XML DHARMA. L’annexe de la décision décrit 12 lignes. L’édition DHARMA compte 12 strophes et numérote les lignes de 1 à 25. Ces deux décomptes sont consignés. La correspondance avec les rangées visibles doit être contrôlée sur une vue uniformément éclairée. [Photographie](fonds/E02-canggal/canggal-kartapranata-2010.jpg) · [Notice E02](fonds/E02-canggal/README.md)
+
+**E03 et P13 · Témoin localisé, fac-similés référencés.** La planche II de Bosch (1928) confirme la cote **D 147**. Lue à côté de la notice DHARMA, elle laisse ouverte la nature du support photographié. La photo OD 7466 est signalée dans le fonds Kern à Leiden. [Planche II](https://kitlv-docs.library.leiden.edu/open/Metamorfoze/TBG/MMKITLV01_PDF_TS2332_1928_68.pdf#page=72) · [Notice E03](fonds/E03-kalasan/README.md)
+
 ## Genève · Le premier tête-à-tête du 19 novembre 1985
 
 **B02 et P05 · Le mémorandum américain et la trace soviétique.** Le fac-similé de sept pages du dossier Matlock complète l’édition FRUS d150 déjà conservée. La première page nomme les deux interprètes et porte les marques de déclassification. La dernière attribue la rédaction à Dimitri Zarechnak. Dans ses mémoires, Gorbatchev dit avoir relu une trace écrite et situe dans les premières minutes une déclaration sur l’Afghanistan. Le mémorandum du tête-à-tête ne nomme pas l’Afghanistan. Le sujet est attesté dans le compte rendu américain de la plénière de 14 h 30. La mention dans les mémoires reste à vérifier par un compte rendu soviétique contemporain du tête-à-tête, dont le dépositaire, la cote et le rédacteur restent à établir. [Fac-similé conservé](fonds/B02-geneve/geneve-1985-premier-entretien-matlock.pdf) · [Notice B02](fonds/B02-geneve/README.md)
